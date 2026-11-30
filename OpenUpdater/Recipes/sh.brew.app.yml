@@ -1,0 +1,19 @@
+id: sh.brew.app
+name: Homebrew
+homepage: https://github.com/Homebrew/brewui
+
+check:
+  type: github_releases
+  repo: Homebrew/brewui
+  prereleases: false
+  asset_pattern: '^Homebrew-[0-9.]+\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/Homebrew/brewui/releases/download/{tag}/Homebrew-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/Homebrew/brewui/releases/tag/{tag}
