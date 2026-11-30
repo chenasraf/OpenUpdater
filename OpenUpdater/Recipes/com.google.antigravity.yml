@@ -1,0 +1,16 @@
+id: com.google.antigravity
+name: Antigravity
+homepage: https://antigravity.google
+
+arch:
+  arm64: arm
+  x86_64: x64
+
+check:
+  type: html
+  url: https://antigravity.google/download
+  pattern: 'antigravity-hub/([0-9][0-9.]*)-\d+/darwin-{arch}/Antigravity\.dmg'
+  download_pattern: '(https://storage\.googleapis\.com/antigravity-public/antigravity-hub/[0-9.]+-\d+/darwin-{arch}/Antigravity\.dmg)'
+
+download:
+  format: dmg
