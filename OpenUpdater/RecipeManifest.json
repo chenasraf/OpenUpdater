@@ -1,5 +1,5 @@
 {
-  "hash": "4b458f1b48907571550a071a905defc76949af35c535bbc15fc405c334417bac",
+  "hash": "db4a41c6323ea267d1d684f499660705350e8c2e0e3120556805bc06f6c3ab23",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -160,6 +160,11 @@
       "file": "com.google.android.studio.yml",
       "minApp": "0.9.0",
       "sha": "cfaafb24556da26ceca4249c15ef85088b7e69ba234e5123acdd46ad8827eb6e"
+    },
+    {
+      "file": "com.google.antigravity.yml",
+      "minApp": "0.0.0",
+      "sha": "dd79e5b81bfa70ac894301e56cb8814e332ed3b6efabb938b50294a568218064"
     },
     {
       "file": "com.hankinsoft.osx.SQLProPostgres.yml",
@@ -590,6 +595,11 @@
       "file": "org.wireshark.Wireshark.yml",
       "minApp": "0.0.0",
       "sha": "d2bab80b9bd2e3a0c88835d26b73ff0944cb2ae83e0b7357b31b0c27f276a431"
+    },
+    {
+      "file": "sh.brew.app.yml",
+      "minApp": "0.19.0",
+      "sha": "fdd67e91c9f633d9dc5330c688c9e7a79cca5608a5c42dbe84cbb4ec3bcca100"
     },
     {
       "file": "uk.whatcable.whatcable.yml",
