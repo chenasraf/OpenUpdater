@@ -53,7 +53,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     // Create the popover. It sizes to the SwiftUI content's preferred size, so the
     // in-popover resize handle (which persists width/height) drives it.
     popover = NSPopover()
-    popover.behavior = .transient  // closes when clicking away
+    // Dismissal is handled by our own click monitors (see showPopover()). `.transient`
+    // closes on the mouse-down that lands on the status button, so the button's
+    // mouse-up then reopens it; and for an accessory app that isn't active it often
+    // misses clicks in other apps entirely.
+    popover.behavior = .applicationDefined
+    popover.delegate = self
     popover.animates = false  // immediate, so live-resize doesn't jitter
     let savedWidth = UserDefaults.standard.double(forKey: "popoverWidth")
     let savedHeight = UserDefaults.standard.double(forKey: "popoverHeight")
@@ -114,6 +119,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     center.addObserver(
       self, selector: #selector(windowWillClose(_:)),
       name: NSWindow.willCloseNotification, object: nil)
+    center.addObserver(
+      self, selector: #selector(appDidResignActive(_:)),
+      name: NSApplication.didResignActiveNotification, object: nil)
 
     // Kick off the initial check at launch so the popover, main window, and
     // (later) the menubar badge all reflect available updates immediately.
@@ -267,13 +275,62 @@ class AppDelegate: NSObject, NSApplicationDelegate {
   }
 
   @objc func togglePopover() {
-    guard let button = statusItem.button else { return }
     if popover.isShown {
       popover.performClose(nil)
     } else {
-      popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
-      popover.contentViewController?.view.window?.makeKey()
+      showPopover()
     }
+  }
+
+  /// Click monitors that dismiss the popover while it's shown; removed when it closes.
+  private var popoverMonitors: [Any] = []
+
+  private func showPopover() {
+    guard let button = statusItem.button else { return }
+    // Activate so the popover takes keyboard focus and the app gets a resign-active
+    // when the user switches away.
+    NSApp.activate(ignoringOtherApps: true)
+    popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
+    popover.contentViewController?.view.window?.makeKey()
+    startPopoverMonitors()
+  }
+
+  private func startPopoverMonitors() {
+    stopPopoverMonitors()
+    let clicks: NSEvent.EventTypeMask = [.leftMouseDown, .rightMouseDown, .otherMouseDown]
+    // Clicks delivered to other apps (desktop, other windows, other menubar items).
+    if let global = NSEvent.addGlobalMonitorForEvents(
+      matching: clicks,
+      handler: { [weak self] _ in
+        MainActor.assumeIsolated { self?.popover.performClose(nil) }
+      })
+    {
+      popoverMonitors.append(global)
+    }
+    // Clicks in this app's own titled windows. Clicks on the status button are left to
+    // its action (toggle), and clicks in the popover or its menus pass through.
+    if let local = NSEvent.addLocalMonitorForEvents(
+      matching: clicks,
+      handler: { [weak self] event in
+        MainActor.assumeIsolated {
+          if let self, let window = event.window, self.isAppWindow(window) {
+            self.popover.performClose(nil)
+          }
+        }
+        return event
+      })
+    {
+      popoverMonitors.append(local)
+    }
+  }
+
+  private func stopPopoverMonitors() {
+    popoverMonitors.forEach(NSEvent.removeMonitor)
+    popoverMonitors.removeAll()
+  }
+
+  @objc private func appDidResignActive(_ note: Notification) {
+    if popover.isShown { popover.performClose(nil) }
   }
 
   // MARK: - Right-click menu
@@ -397,5 +454,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
       window.center()
     }
     window.makeKeyAndOrderFront(nil)
+  }
+}
+
+extension AppDelegate: NSPopoverDelegate {
+  func popoverDidClose(_ notification: Notification) {
+    stopPopoverMonitors()
   }
 }
