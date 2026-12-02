@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.30.2](https://github.com/chenasraf/OpenUpdater/compare/v0.30.1...v0.30.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **menubar:** close popover on outside click and single icon click ([b32fa50](https://github.com/chenasraf/OpenUpdater/commit/b32fa505704ecb45a0501b22ca6332b435a5ea2d))
+
 ## [0.30.1](https://github.com/chenasraf/OpenUpdater/compare/v0.30.0...v0.30.1) (2026-11-30)
 
 
