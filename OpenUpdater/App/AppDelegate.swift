@@ -53,10 +53,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     // Create the popover. It sizes to the SwiftUI content's preferred size, so the
     // in-popover resize handle (which persists width/height) drives it.
     popover = NSPopover()
-    // Dismissal is handled by our own click monitors (see showPopover()). `.transient`
-    // closes on the mouse-down that lands on the status button, so the button's
-    // mouse-up then reopens it; and for an accessory app that isn't active it often
-    // misses clicks in other apps entirely.
+    // Dismissal is handled by our own click monitors (see startPopoverMonitors()).
+    // `.transient` closes on the mouse-down that lands on the status button, so the
+    // button's mouse-up then reopens it; and for an accessory app that isn't active it
+    // often misses clicks in other apps entirely.
     popover.behavior = .applicationDefined
     popover.delegate = self
     popover.animates = false  // immediate, so live-resize doesn't jitter
@@ -122,6 +122,11 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     center.addObserver(
       self, selector: #selector(appDidResignActive(_:)),
       name: NSApplication.didResignActiveNotification, object: nil)
+    // Another app coming to the front (⌘-Tab, Dock) dismisses the popover even when
+    // this app never became active, so no resign-active arrives.
+    NSWorkspace.shared.notificationCenter.addObserver(
+      self, selector: #selector(otherAppDidActivate(_:)),
+      name: NSWorkspace.didActivateApplicationNotification, object: nil)
 
     // Kick off the initial check at launch so the popover, main window, and
     // (later) the menubar badge all reflect available updates immediately.
@@ -285,14 +290,55 @@ class AppDelegate: NSObject, NSApplicationDelegate {
   /// Click monitors that dismiss the popover while it's shown; removed when it closes.
   private var popoverMonitors: [Any] = []
 
+  /// Screen rect of the status item while the popover is shown. Clicks inside it are
+  /// left to the button's toggle action instead of dismissing the popover.
+  private var statusItemScreenRect: NSRect?
+
   private func showPopover() {
     guard let button = statusItem.button else { return }
+    statusItemScreenRect = currentStatusItemScreenRect(button)
     // Activate so the popover takes keyboard focus and the app gets a resign-active
     // when the user switches away.
     NSApp.activate(ignoringOtherApps: true)
     popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
     popover.contentViewController?.view.window?.makeKey()
     startPopoverMonitors()
+  }
+
+  /// Where the status item sits on screen. On macOS 26+ the menu bar draws status
+  /// items in a separate process (MenuBarAgent): the button's window is a zero-size
+  /// placeholder, and a click on the icon reaches this app as a click in another app.
+  /// The popover only opens from a click on the icon, so the mouse is over it right
+  /// now; the rect is the menu bar strip around that point.
+  private func currentStatusItemScreenRect(_ button: NSStatusBarButton) -> NSRect? {
+    if let window = button.window, window.frame.width > 1, window.frame.height > 1 {
+      return window.convertToScreen(button.convert(button.bounds, to: nil))
+    }
+    let mouse = NSEvent.mouseLocation
+    guard let screen = NSScreen.screens.first(where: { $0.frame.contains(mouse) }) else {
+      return nil
+    }
+    let barHeight = max(
+      NSStatusBar.system.thickness, screen.frame.maxY - screen.visibleFrame.maxY)
+    let width = max(button.bounds.width, 24)
+    return NSRect(
+      x: mouse.x - width, y: screen.frame.maxY - barHeight, width: width * 2, height: barHeight)
+  }
+
+  /// True when the mouse is on the status item, whose own action handles the click.
+  private func isMouseOnStatusItem() -> Bool {
+    statusItemScreenRect?.contains(NSEvent.mouseLocation) == true
+  }
+
+  /// True while a mouse button is held on the status item. Focus changes carry no
+  /// event, so this tells a click on the icon apart from the pointer merely resting
+  /// there while the user ⌘-Tabs away.
+  private func isClickingStatusItem() -> Bool {
+    NSEvent.pressedMouseButtons != 0 && isMouseOnStatusItem()
+  }
+
+  private func dismissPopoverOnFocusLoss() {
+    if popover.isShown, !isClickingStatusItem() { popover.performClose(nil) }
   }
 
   private func startPopoverMonitors() {
@@ -302,7 +348,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     if let global = NSEvent.addGlobalMonitorForEvents(
       matching: clicks,
       handler: { [weak self] _ in
-        MainActor.assumeIsolated { self?.popover.performClose(nil) }
+        MainActor.assumeIsolated {
+          guard let self, !self.isMouseOnStatusItem() else { return }
+          self.popover.performClose(nil)
+        }
       })
     {
       popoverMonitors.append(global)
@@ -330,7 +379,13 @@ class AppDelegate: NSObject, NSApplicationDelegate {
   }
 
   @objc private func appDidResignActive(_ note: Notification) {
-    if popover.isShown { popover.performClose(nil) }
+    dismissPopoverOnFocusLoss()
+  }
+
+  @objc private func otherAppDidActivate(_ note: Notification) {
+    let app = note.userInfo?[NSWorkspace.applicationUserInfoKey] as? NSRunningApplication
+    guard app?.processIdentifier != ProcessInfo.processInfo.processIdentifier else { return }
+    dismissPopoverOnFocusLoss()
   }
 
   // MARK: - Right-click menu
@@ -460,5 +515,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 extension AppDelegate: NSPopoverDelegate {
   func popoverDidClose(_ notification: Notification) {
     stopPopoverMonitors()
+    statusItemScreenRect = nil
   }
 }
