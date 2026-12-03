@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.30.3](https://github.com/chenasraf/OpenUpdater/compare/v0.30.2...v0.30.3) (2026-12-03)
+
+
+### Bug Fixes
+
+* **menubar:** dismiss popover reliably with out-of-process status items ([7bb4a4f](https://github.com/chenasraf/OpenUpdater/commit/7bb4a4fdee7008da615a1f93c3b40b24447213b5)), closes [#49](https://github.com/chenasraf/OpenUpdater/issues/49)
+
 ## [0.30.2](https://github.com/chenasraf/OpenUpdater/compare/v0.30.1...v0.30.2) (2026-12-02)
 
 
