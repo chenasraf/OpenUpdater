@@ -2,11 +2,16 @@ id: org.freecad.FreeCAD
 name: FreeCAD
 homepage: https://www.freecad.org
 
+arch:
+  arm64: macOS11-arm64
+  x86_64: macOS10-x86_64
+
 check:
   type: github_releases
   repo: FreeCAD/FreeCAD
   prereleases: false
+  asset_pattern: '-macOS\d+-(arm64|x86_64)\.dmg$'
 
 download:
-  url: https://github.com/FreeCAD/FreeCAD/releases/download/{tag}/FreeCAD_{version}-macOS-{arch}-py311.dmg
+  url: https://github.com/FreeCAD/FreeCAD/releases/download/{tag}/FreeCAD_{version}-{arch}.dmg
   format: dmg
