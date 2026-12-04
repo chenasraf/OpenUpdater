@@ -1,5 +1,5 @@
 {
-  "hash": "db4a41c6323ea267d1d684f499660705350e8c2e0e3120556805bc06f6c3ab23",
+  "hash": "8042fb1be3d9b6c5aefa851fb031212461b71c8514255e59409d0a53d3bc5712",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -523,8 +523,8 @@
     },
     {
       "file": "org.freecad.FreeCAD.yml",
-      "minApp": "0.0.0",
-      "sha": "73c2679257c92e48f3296fc9ebce01d0fef30236fb3eef3252bcb3340682440e"
+      "minApp": "0.19.0",
+      "sha": "77515f0138d07c2c72abf909bc01baaa90cb2e7e5ff57d0a436957c8beaec485"
     },
     {
       "file": "org.godotengine.godot.yml",
