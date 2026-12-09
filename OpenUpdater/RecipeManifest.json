@@ -1,5 +1,5 @@
 {
-  "hash": "8042fb1be3d9b6c5aefa851fb031212461b71c8514255e59409d0a53d3bc5712",
+  "hash": "4af9c8408e78f7a9ff082ce494af389bc229b03f52080eeedba58ce0d7fef751",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -137,6 +137,11 @@
       "sha": "8655f9eb74df49604d2f6d02aff264eee9e9536914acc34c99d4b352135f54e9"
     },
     {
+      "file": "com.garnetpdf.app.yml",
+      "minApp": "0.19.0",
+      "sha": "bca8fc3e813a9f704f695f98f5915d0c8b01d69d773da825b299fd6b4c96136d"
+    },
+    {
       "file": "com.github.GitHubClient.yml",
       "minApp": "0.19.0",
       "sha": "f52e0e37135031e43f9512ab27eeca3008ce03754fa6c8fb0e7066d59efdd96e"
@@ -195,6 +200,11 @@
       "file": "com.install4j.0526-4458-1435-8154.837.yml",
       "minApp": "0.0.0",
       "sha": "33395c63c8b0dc76db8482ac4704e770f7d437eb0cef26b1e2ad49706cc23fcf"
+    },
+    {
+      "file": "com.interversehq.qView.yml",
+      "minApp": "0.0.0",
+      "sha": "60c29aa8c128c98ba727d7b59fc07d06836e2a8c3ad78ba630afa7b339fe689e"
     },
     {
       "file": "com.itaysoft.CameraController.yml",
@@ -352,6 +362,11 @@
       "sha": "29b4cd3427c376bd7c63d1f5d7058a3d807d75a54228189a16c93e9283b4031b"
     },
     {
+      "file": "com.sejda.sejda-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "9797796479c4470c8bb461d786b9bd5b1faef470b7be14242c406a994b5b0339"
+    },
+    {
       "file": "com.srikanthnani.pluely.yml",
       "minApp": "0.0.0",
       "sha": "91535d859201d7a11e5f1bb20e623ca40c43cdfd19340afd41706a163b9cd4f3"
@@ -385,6 +400,16 @@
       "file": "com.tmog.taskmanager.yml",
       "minApp": "0.0.0",
       "sha": "35e30201a0ae9c2ea93e96050bcfb58b873e69c85dad1982083192b30cb215cf"
+    },
+    {
+      "file": "com.trueclose.app.yml",
+      "minApp": "0.0.0",
+      "sha": "b698d2cb45d615e65069335a9924eec751162775c3c4930d0cfb4b8994a5da8b"
+    },
+    {
+      "file": "com.updater.app.yml",
+      "minApp": "0.0.0",
+      "sha": "a0b6f0c9b7244cf1d94d060ff8232b88bbae1df9e9aa1fcd87d3811895b3e66d"
     },
     {
       "file": "com.usebruno.app.yml",
@@ -437,6 +462,11 @@
       "sha": "0fed0e7d0cb73e3183ee89d5c3c9c55f785932364dd7d4a3c8b71d8a19383568"
     },
     {
+      "file": "eu.exelban.Stats.yml",
+      "minApp": "0.0.0",
+      "sha": "a8ad928a33ee46446b4eb99fc723d384ea797af5c75d6bb20cbbf4b8b6e27543"
+    },
+    {
       "file": "io.balena.etcher.yml",
       "minApp": "0.0.0",
       "sha": "3d78897f73ba8f8af304132669c39b2655f4f6d96ec1c73c35622fb4779ed187"
@@ -450,6 +480,16 @@
       "file": "io.ganeshrvel.openmtp.yml",
       "minApp": "0.0.0",
       "sha": "688cd2df1f244c7545ce7192af4f8e96ec468f56d7af7780f72c745e585e9f75"
+    },
+    {
+      "file": "io.github.henrydennis.petal.yml",
+      "minApp": "0.0.0",
+      "sha": "2e5fe2b4d688b1b6b9484809c7926d497d5c021878cd5713432349aff100ba37"
+    },
+    {
+      "file": "io.github.jblcontrol.yml",
+      "minApp": "0.0.0",
+      "sha": "e6d3785c88d78ec1ab1e96afb1a5d912b654d962f09155d82abb6bb823e2fc03"
     },
     {
       "file": "io.mpv.yml",
