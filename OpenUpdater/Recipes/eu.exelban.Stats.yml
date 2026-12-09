@@ -1,0 +1,18 @@
+id: eu.exelban.Stats
+name: Stats
+homepage: https://github.com/exelban/stats
+
+check:
+  type: github_releases
+  repo: exelban/stats
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/exelban/stats/releases/download/{tag}/Stats.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/exelban/stats/releases/tag/{tag}
