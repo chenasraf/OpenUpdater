@@ -1,0 +1,18 @@
+id: io.github.henrydennis.petal
+name: Petal
+homepage: https://github.com/henrydennis/petal
+
+check:
+  type: github_releases
+  repo: henrydennis/petal
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/henrydennis/petal/releases/download/{tag}/Petal-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/henrydennis/petal/releases/tag/{tag}
