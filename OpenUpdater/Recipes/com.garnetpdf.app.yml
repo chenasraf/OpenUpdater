@@ -1,0 +1,19 @@
+id: com.garnetpdf.app
+name: Garnet PDF
+homepage: https://github.com/garnetpdf/garnet-pdf
+
+check:
+  type: github_releases
+  repo: garnetpdf/garnet-pdf
+  prereleases: false
+  asset_pattern: '-mac\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/garnetpdf/garnet-pdf/releases/download/{tag}/Garnet-PDF-{version}-mac.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/garnetpdf/garnet-pdf/releases/tag/{tag}
