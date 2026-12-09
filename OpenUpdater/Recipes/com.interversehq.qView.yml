@@ -1,0 +1,15 @@
+id: com.interversehq.qView
+name: qView
+homepage: https://interversehq.com/qview/
+
+check:
+  type: github_releases
+  repo: jurplel/qView
+  prereleases: false
+
+download:
+  url: https://github.com/jurplel/qView/releases/download/{tag}/qView-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/jurplel/qView/releases/tag/{tag}
