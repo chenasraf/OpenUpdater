@@ -1,0 +1,18 @@
+id: io.github.jblcontrol
+name: JBLControl
+homepage: https://github.com/ffrafat/JBLControl
+
+check:
+  type: github_releases
+  repo: ffrafat/JBLControl
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/ffrafat/JBLControl/releases/download/{tag}/JBLControl-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ffrafat/JBLControl/releases/tag/{tag}
