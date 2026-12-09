@@ -1,0 +1,18 @@
+id: com.trueclose.app
+name: TrueClose
+homepage: https://github.com/nhatnam7kz/TrueClose
+
+check:
+  type: github_releases
+  repo: nhatnam7kz/TrueClose
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/nhatnam7kz/TrueClose/releases/download/{tag}/TrueClose.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/nhatnam7kz/TrueClose/releases/tag/{tag}
