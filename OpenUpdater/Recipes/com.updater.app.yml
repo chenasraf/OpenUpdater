@@ -1,0 +1,18 @@
+id: com.updater.app
+name: Updater
+homepage: https://github.com/lu-zhengda/updater
+
+check:
+  type: github_releases
+  repo: lu-zhengda/updater
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/lu-zhengda/updater/releases/download/{tag}/Updater-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/lu-zhengda/updater/releases/tag/{tag}
