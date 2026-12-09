@@ -1,0 +1,19 @@
+id: com.sejda.sejda-desktop
+name: Sejda PDF Desktop
+homepage: https://www.sejda.com/desktop
+
+arch:
+  arm64: _arm64
+  x86_64: ''
+
+check:
+  type: html
+  url: https://www.sejda.com/desktop
+  pattern: 'sejda-desktop_([0-9.]+){arch}\.dmg'
+
+download:
+  url: https://sejda-cdn.com/downloads/sejda-desktop_{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://www.sejda.com/desktop-release-notes
