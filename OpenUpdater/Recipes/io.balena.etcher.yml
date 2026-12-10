@@ -15,5 +15,5 @@ arch:
   x86_64: x64
 
 download:
-  url: https://github.com/balena-io/etcher/releases/download/{tag}/balenaEtcher-{version}-{arch}.dmg
+  url: https://github.com/balena-io/etcher/releases/download/{tag}/Etcher-{version}-{arch}.dmg
   format: dmg
