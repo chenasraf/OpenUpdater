@@ -1,5 +1,5 @@
 {
-  "hash": "4af9c8408e78f7a9ff082ce494af389bc229b03f52080eeedba58ce0d7fef751",
+  "hash": "5abe6901c92caef0f3b6dafe29ae47766e808e8b9246b6b6e8e614be46388e2c",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -469,7 +469,7 @@
     {
       "file": "io.balena.etcher.yml",
       "minApp": "0.0.0",
-      "sha": "3d78897f73ba8f8af304132669c39b2655f4f6d96ec1c73c35622fb4779ed187"
+      "sha": "27bf1b2ae508ec3bc4bf25573d0401142523d6862e5bfeb870cf344e22c42f3f"
     },
     {
       "file": "io.danqing.Pinch.yml",
