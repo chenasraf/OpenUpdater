@@ -1,5 +1,5 @@
 {
-  "hash": "08195479bfbfacb3beb6038119716d50d4077a0371b20e3b1bbe5f2647091677",
+  "hash": "a1a0b7f87dfd4daefe87a0f04fa0d76b2e4ff372935be810798fc946a129ce2f",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -225,6 +225,11 @@
       "file": "com.kruszoneq.macUSB.yml",
       "minApp": "0.19.0",
       "sha": "688b9fd8af0bddb49ffef03c905b97f2ca42cab110e849268fdfd57b037d6af8"
+    },
+    {
+      "file": "com.lab421.forel.yml",
+      "minApp": "0.0.0",
+      "sha": "961a448a9dbdfd5dc47d42c7aee7651b02ac58a782cc868c7f4c90ef457b076f"
     },
     {
       "file": "com.loom.desktop.yml",
