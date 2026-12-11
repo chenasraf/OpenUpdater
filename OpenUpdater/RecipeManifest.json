@@ -1,5 +1,5 @@
 {
-  "hash": "5abe6901c92caef0f3b6dafe29ae47766e808e8b9246b6b6e8e614be46388e2c",
+  "hash": "08195479bfbfacb3beb6038119716d50d4077a0371b20e3b1bbe5f2647091677",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -569,7 +569,7 @@
     {
       "file": "org.godotengine.godot.yml",
       "minApp": "0.0.0",
-      "sha": "5f0c291d0a8ab91f151aa4e377031d56229bed2f64ee554e629f0cd6b231f9e3"
+      "sha": "b9700e21a1b0af7ea85bf61b94ff14cefacf268a9336626056394829d45525dd"
     },
     {
       "file": "org.inkscape.Inkscape.yml",
