@@ -11,5 +11,5 @@ version:
   pattern: '(\d+\.\d+(?:\.\d+)?)'
 
 download:
-  url: https://github.com/godotengine/godot/releases/download/{tag}/Godot_v{tag}_macos.universal.zip
+  url: https://github.com/godotengine/godot/releases/download/{tag}/Godot_v{tag}_macos.{arch}.zip
   format: zip
