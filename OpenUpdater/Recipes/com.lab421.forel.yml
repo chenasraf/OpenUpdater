@@ -1,0 +1,18 @@
+id: com.lab421.forel
+name: Forel
+homepage: https://forel-app.github.io/
+
+check:
+  type: github_releases
+  repo: lab421/forel
+  prereleases: false
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/lab421/forel/releases/download/{tag}/Forel-{tag}-darwin-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/lab421/forel/releases/tag/{tag}
