@@ -1,5 +1,5 @@
 {
-  "hash": "a1a0b7f87dfd4daefe87a0f04fa0d76b2e4ff372935be810798fc946a129ce2f",
+  "hash": "52ac1ed5b59e3591497fb8ed3b2ec004444b05d5c80170b4e4e1b713c7190ea2",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -338,8 +338,8 @@
     },
     {
       "file": "com.raspberrypi.rpi-imager.yml",
-      "minApp": "0.0.0",
-      "sha": "b65928a77f4aefd0ec5c259285f7e7c223cb681eae8cf5069ebd3bffad4679be"
+      "minApp": "0.19.0",
+      "sha": "4a0372fa52545f48ddf95432f4777234fe1732e288c8c03584915a8464454e3b"
     },
     {
       "file": "com.readdle.PDFExpert-Mac.yml",
