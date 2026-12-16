@@ -1,5 +1,5 @@
 {
-  "hash": "52ac1ed5b59e3591497fb8ed3b2ec004444b05d5c80170b4e4e1b713c7190ea2",
+  "hash": "45cc275e1447eab01f768fffe2c6fb464c6d04cfd7700ca6a983ae5cf491d2fa",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -580,6 +580,11 @@
       "file": "org.inkscape.Inkscape.yml",
       "minApp": "0.9.0",
       "sha": "b77dd96156b39ae3a9c6bc952b7b0a566c2ae43c4245cb17b56a9df4e7d6f136"
+    },
+    {
+      "file": "org.kde.kdeconnect.yml",
+      "minApp": "0.0.0",
+      "sha": "0ec24089b9514d426888cf05994d58873436f3576aca66d150cc3279828da492"
     },
     {
       "file": "org.keepassxc.keepassxc.yml",
