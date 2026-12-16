@@ -1,0 +1,15 @@
+id: org.kde.kdeconnect
+name: KDE Connect
+homepage: https://kdeconnect.kde.org
+
+check:
+  type: html
+  url: https://kdeconnect.kde.org/download.html
+  pattern: 'release-service/([0-9][0-9.]*)/macos/kdeconnect-kde-macos-'
+  download_pattern: 'href="([^"]*/release-service/[0-9][0-9.]*/macos/kdeconnect-kde-macos-clang-{arch}\.dmg)"'
+
+download:
+  format: dmg
+
+changelog:
+  url: https://kde.org/announcements/gear/{version}/
