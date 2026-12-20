@@ -1,0 +1,16 @@
+id: com.wiztreemac.app
+name: WizTreeMac
+homepage: https://www.diskanalyzer.com/
+
+check:
+  type: html
+  url: https://www.diskanalyzer.com/download
+  pattern: '<h4 class="log-macos">WizTreeMac (\d+\.\d+) <span>\(\d'
+  select: latest
+  download_pattern: 'href="(files/WizTreeMac_\d+_\d+\.dmg)"'
+
+download:
+  format: dmg
+
+changelog:
+  url: https://www.diskanalyzer.com/whats-new
