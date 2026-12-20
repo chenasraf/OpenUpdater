@@ -1,10 +1,15 @@
 {
-  "hash": "45cc275e1447eab01f768fffe2c6fb464c6d04cfd7700ca6a983ae5cf491d2fa",
+  "hash": "ca0e2a4e69fd10088e0b3f6908a7ee7303cd9a814d8bbdc42fc062e06f4aea79",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
       "minApp": "0.0.0",
       "sha": "e5bbafa586a477f76bd2a8fe019fa531b7aecd03a6e07374fb64163cc0e47170"
+    },
+    {
+      "file": "ai.storyteller.artcraft-launcher.yml",
+      "minApp": "0.19.0",
+      "sha": "aac53fa272f667335ab7a4f87e096c0bd6a0e50a507a437e6b8c0c74d66a5f49"
     },
     {
       "file": "app.dungeonPaper.yml",
@@ -442,6 +447,11 @@
       "sha": "e41fb30b762869cf898ece45eeec4e5fb641bfeb8e37c81d7661fae0c050fff3"
     },
     {
+      "file": "com.wiztreemac.app.yml",
+      "minApp": "0.0.0",
+      "sha": "ccd42a9d99d5c5c3370d00ad3bc6cfb153ac46dcbd6ba2c677d81c25c90ce871"
+    },
+    {
       "file": "com.yourcompany.converseen.yml",
       "minApp": "0.0.0",
       "sha": "0c84da8be1349fc1a896ff1355ed22dc727ee05b836aae256d5b821f05809d13"
@@ -565,6 +575,11 @@
       "file": "org.blenderfoundation.blender.yml",
       "minApp": "0.0.0",
       "sha": "310c778d75acb6a550570eae0b5f078f556374fce4091c625f90734f8511d4ce"
+    },
+    {
+      "file": "org.filezilla-project.filezilla.yml",
+      "minApp": "0.0.0",
+      "sha": "71f55e671e95059bd726134fffbe8a53fe2a5d9aa0965f0be1ed68d8dc69d300"
     },
     {
       "file": "org.freecad.FreeCAD.yml",
