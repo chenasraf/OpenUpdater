@@ -1,0 +1,11 @@
+id: org.filezilla-project.filezilla
+name: FileZilla
+homepage: https://filezilla-project.org/
+
+check:
+  type: html
+  url: https://filezilla-project.org/download.php?platform=osx
+  pattern: 'Download FileZilla Client (\d+\.\d+\.\d+) for macOS'
+
+changelog:
+  url: https://filezilla-project.org/versions.php
