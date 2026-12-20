@@ -1,0 +1,19 @@
+id: ai.storyteller.artcraft-launcher
+name: ArtCraft Launcher
+homepage: https://getartcraft.com/
+
+check:
+  type: github_releases
+  repo: storytold/craft-launcher
+  prereleases: false
+  asset_pattern: '-macos-universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/storytold/craft-launcher/releases/download/{tag}/artcraft-launcher-{version}-macos-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/storytold/craft-launcher/releases/tag/{tag}
