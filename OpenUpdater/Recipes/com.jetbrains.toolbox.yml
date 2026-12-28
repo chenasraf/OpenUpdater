@@ -1,0 +1,16 @@
+id: com.jetbrains.toolbox
+name: JetBrains Toolbox
+homepage: https://www.jetbrains.com/toolbox-app/
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=TBA&latest=true&type=release
+  path: TBA.0.build
+  download_path: TBA.0.downloads.{arch}.link
+
+download:
+  format: dmg
