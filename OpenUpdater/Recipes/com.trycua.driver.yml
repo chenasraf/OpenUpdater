@@ -1,0 +1,11 @@
+id: com.trycua.driver
+name: Cua Driver
+homepage: https://cua.ai/cua-driver
+
+check:
+  type: html
+  url: https://raw.githubusercontent.com/trycua/cua/main/.github/release-state/cua-driver-rs-published-version
+  pattern: '^\s*(\d+\.\d+\.\d+)\s*$'
+
+changelog:
+  url: https://github.com/trycua/cua/releases/tag/cua-driver-rs-v{version}
