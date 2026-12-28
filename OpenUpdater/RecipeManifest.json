@@ -1,5 +1,5 @@
 {
-  "hash": "ca0e2a4e69fd10088e0b3f6908a7ee7303cd9a814d8bbdc42fc062e06f4aea79",
+  "hash": "0c34c078a976f6610082a435d8ca71b592ef43e0bad77e9b46c9a23223cb0d77",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -197,9 +197,19 @@
       "sha": "dcb7deb7cedf46eff1b82daa581c48e3b6a4e44cf7a230b62a74bc813064d73e"
     },
     {
+      "file": "com.holst.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "74d96dcdca6a666225cf0fd397242c8e3b89bf809b37e83916e309b1e5a106ad"
+    },
+    {
       "file": "com.hughhowey.neo.yml",
       "minApp": "0.0.0",
       "sha": "bd09c547cb53346eda70602ca943446c3c7b5e647efe0c320e890c912c434c6f"
+    },
+    {
+      "file": "com.initex.proxifier.v3.macos.yml",
+      "minApp": "0.0.0",
+      "sha": "da937158f175a6c529c87fefed5291d0e44a6dba2ea407854b84f4ba0df92084"
     },
     {
       "file": "com.install4j.0526-4458-1435-8154.837.yml",
@@ -220,6 +230,11 @@
       "file": "com.itsytv.app.yml",
       "minApp": "0.19.0",
       "sha": "f6df1869996114fb5530c2b1a9551a93a6be9fddc10b4f7b1afde8edc2091c80"
+    },
+    {
+      "file": "com.jetbrains.toolbox.yml",
+      "minApp": "0.0.0",
+      "sha": "a5a13e08dd5d2a66d29a7856a402b796762eff530daa10a88b34062089d708a1"
     },
     {
       "file": "com.jgraph.drawio.desktop.yml",
@@ -322,6 +337,11 @@
       "sha": "d10a1c12cc3a365fa43b21df61fc6f26fa5d8f33f8ca595e8a397e12e97f0130"
     },
     {
+      "file": "com.openai.codex.yml",
+      "minApp": "0.0.0",
+      "sha": "668eb0cab0fc259471afab99f5749766e3b90ec0be550564281f9f7f460125f6"
+    },
+    {
       "file": "com.p5sys.jump.connect.yml",
       "minApp": "0.0.0",
       "sha": "e0af473b097c562a13c8d8ca18fc0ea4337faa7e6291bbd129a41f9e930d503d"
@@ -387,6 +407,11 @@
       "sha": "0f50fb5cd2f6330e81307678e4d838ac425e268d24a860dddc2afd104b124472"
     },
     {
+      "file": "com.t3tools.t3code.yml",
+      "minApp": "0.0.0",
+      "sha": "88b2262fdca2479aba3f6b2cd27cdec31d8c8378308fbbb571ce4ff3bd80713d"
+    },
+    {
       "file": "com.teamviewer.TeamViewer.yml",
       "minApp": "0.0.0",
       "sha": "113592412f2367b13073da9304aae443c4fbd5bb73d8fbcccf0aa970cf886d85"
@@ -415,6 +440,11 @@
       "file": "com.trueclose.app.yml",
       "minApp": "0.0.0",
       "sha": "b698d2cb45d615e65069335a9924eec751162775c3c4930d0cfb4b8994a5da8b"
+    },
+    {
+      "file": "com.trycua.driver.yml",
+      "minApp": "0.0.0",
+      "sha": "ff1f5ab582ab80d82044ab27b135fdaf7e0e68aa63785aa7040001199c4b8b1b"
     },
     {
       "file": "com.updater.app.yml",
@@ -477,6 +507,11 @@
       "sha": "0fed0e7d0cb73e3183ee89d5c3c9c55f785932364dd7d4a3c8b71d8a19383568"
     },
     {
+      "file": "dev.zed.Zed.yml",
+      "minApp": "0.19.0",
+      "sha": "60d4f745f68ae26708447c44fa17f055b38c8551fa9528c5d0cfc0f6b87068e8"
+    },
+    {
       "file": "eu.exelban.Stats.yml",
       "minApp": "0.0.0",
       "sha": "a8ad928a33ee46446b4eb99fc723d384ea797af5c75d6bb20cbbf4b8b6e27543"
@@ -530,6 +565,11 @@
       "file": "mm.skylum.luminarneo.yml",
       "minApp": "0.0.0",
       "sha": "c2e03644dc5c1aaa30d74e5ed4463c315be7797c6f71c5601f0cba228bdaf444"
+    },
+    {
+      "file": "moe.Throne.macosx.yml",
+      "minApp": "0.19.0",
+      "sha": "906f5837c74fa735444c495b48437b8443683ee186dfa5a32cc953f2c80d8b5f"
     },
     {
       "file": "net.kovidgoyal.calibre.yml",
