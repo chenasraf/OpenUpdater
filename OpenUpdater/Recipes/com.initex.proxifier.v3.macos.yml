@@ -1,0 +1,17 @@
+id: com.initex.proxifier.v3.macos
+name: Proxifier
+homepage: https://www.proxifier.com/
+manual_major_upgrades: true
+manual_major_upgrades_reason: paid_license
+
+check:
+  type: html
+  url: https://www.proxifier.com/changelog/mac.html
+  pattern: 'changelog-version">\s*Version\s+(\d+(?:\.\d+)+)'
+
+download:
+  url: https://www.proxifier.com/download/ProxifierMac.dmg
+  format: dmg
+
+changelog:
+  url: https://www.proxifier.com/changelog/mac.html
