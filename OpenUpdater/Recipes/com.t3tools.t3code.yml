@@ -1,0 +1,19 @@
+id: com.t3tools.t3code
+name: T3 Code (Beta)
+homepage: https://t3.codes/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/pingdotgg/t3code/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/pingdotgg/t3code/releases/download/v{version}/T3-Code-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/pingdotgg/t3code/releases/tag/v{version}
