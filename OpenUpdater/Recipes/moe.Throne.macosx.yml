@@ -1,0 +1,19 @@
+id: moe.Throne.macosx
+name: Throne
+homepage: https://throneproj.github.io/
+
+check:
+  type: github_releases
+  repo: throneproj/Throne
+  tag_pattern: '^\d+\.\d+\.\d+$'
+  asset_pattern: '^Throne-[\d.]+-macos-(arm64|amd64)\.zip$'
+
+installed_version:
+  command: Contents/MacOS/Throne
+  args:
+    - --headless
+    - --version
+  pattern: 'Throne\s+v?(\d+(?:\.\d+)+)'
+
+changelog:
+  url: https://github.com/throneproj/Throne/releases/tag/{tag}
