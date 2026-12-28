@@ -1,0 +1,23 @@
+id: dev.zed.Zed
+name: Zed
+homepage: https://zed.dev/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: zed-industries/zed
+  tag_pattern: '^v\d+\.\d+\.\d+$'
+  asset_pattern: '^Zed-(aarch64|x86_64)\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/zed-industries/zed/releases/download/{tag}/Zed-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zed-industries/zed/releases/tag/{tag}
