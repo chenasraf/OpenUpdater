@@ -1,0 +1,11 @@
+id: com.openai.codex
+name: ChatGPT
+homepage: https://chatgpt.com/
+
+arch:
+  arm64: appcast
+  x86_64: appcast-x64
+
+check:
+  type: sparkle
+  feed: https://persistent.oaistatic.com/codex-app-prod/{arch}.xml
