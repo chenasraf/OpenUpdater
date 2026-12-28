@@ -1,0 +1,12 @@
+id: com.holst.desktop
+name: Holst
+homepage: https://holst.so/
+
+check:
+  type: yaml
+  url: https://storage.yandexcloud.net/holst-desktop-application/mac/latest-mac.yml
+  path: version
+
+download:
+  url: https://storage.yandexcloud.net/holst-desktop-application/mac/Holst-{version}-universal.dmg
+  format: dmg
