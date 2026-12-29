@@ -1,0 +1,19 @@
+id: com.vcg.meshlab
+name: MeshLab
+homepage: https://www.meshlab.net/
+
+check:
+  type: github_releases
+  repo: cnr-isti-vclab/meshlab
+  tag_pattern: '^MeshLab\-\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:MeshLab\d+(?:\.\d+)+\-macos_arm64\.dmg|MeshLab\d+(?:\.\d+)+\-macos_x86_64\.dmg)$'
+
+version:
+  strip_prefix: MeshLab-
+
+download:
+  url: https://github.com/cnr-isti-vclab/meshlab/releases/download/{tag}/MeshLab{version}-macos_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/cnr-isti-vclab/meshlab/releases/tag/{tag}

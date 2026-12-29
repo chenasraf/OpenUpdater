@@ -1,0 +1,23 @@
+id: com.catvinci.textus
+name: Textus
+homepage: https://textus.md/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: CatVinci-Studio/Textus
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Textus_\d+(?:\.\d+)+_aarch64\.dmg|Textus_\d+(?:\.\d+)+_x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/CatVinci-Studio/Textus/releases/download/{tag}/Textus_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/CatVinci-Studio/Textus/releases/tag/{tag}

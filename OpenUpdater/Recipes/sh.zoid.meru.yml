@@ -1,0 +1,23 @@
+id: sh.zoid.meru
+name: Meru
+homepage: https://meru.so/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: zoidsh/meru
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Meru\-\d+(?:\.\d+)+\-arm64\.dmg|Meru\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/zoidsh/meru/releases/download/{tag}/Meru-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zoidsh/meru/releases/tag/{tag}

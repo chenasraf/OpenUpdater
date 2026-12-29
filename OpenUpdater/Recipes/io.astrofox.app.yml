@@ -1,0 +1,23 @@
+id: io.astrofox.app
+name: Astrofox
+homepage: https://astrofox.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: astrofox-io/astrofox
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Astrofox\-mac\-arm64\.dmg|Astrofox\-mac\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/astrofox-io/astrofox/releases/download/{tag}/Astrofox-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/astrofox-io/astrofox/releases/tag/{tag}

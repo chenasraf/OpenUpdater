@@ -1,0 +1,23 @@
+id: io.phcode
+name: Phoenix Code
+homepage: https://phcode.io/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: phcode-dev/phoenix-desktop
+  tag_pattern: '^prod\-app\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Phoenix\.Code_\d+(?:\.\d+)+_aarch64\.dmg|Phoenix\.Code_\d+(?:\.\d+)+_x64\.dmg)$'
+
+version:
+  strip_prefix: prod-app-v
+
+download:
+  url: https://github.com/phcode-dev/phoenix-desktop/releases/download/{tag}/Phoenix.Code_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/phcode-dev/phoenix-desktop/releases/tag/{tag}

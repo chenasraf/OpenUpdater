@@ -1,0 +1,19 @@
+id: com.insomnia.app
+name: Insomnia
+homepage: https://insomnia.rest/
+
+check:
+  type: github_releases
+  repo: Kong/insomnia
+  tag_pattern: '^core@\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Insomnia\.Core\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: core@
+
+download:
+  url: https://github.com/Kong/insomnia/releases/download/{tag}/Insomnia.Core-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Kong/insomnia/releases/tag/{tag}

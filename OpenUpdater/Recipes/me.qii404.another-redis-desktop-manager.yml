@@ -1,0 +1,23 @@
+id: me.qii404.another-redis-desktop-manager
+name: Another Redis Desktop Manager
+homepage: https://github.com/qishibo/AnotherRedisDesktopManager/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: qishibo/AnotherRedisDesktopManager
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Another\-Redis\-Desktop\-Manager\-mac\-\d+(?:\.\d+)+\-arm64\.dmg|Another\-Redis\-Desktop\-Manager\-mac\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/{tag}/Another-Redis-Desktop-Manager-mac-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/qishibo/AnotherRedisDesktopManager/releases/tag/{tag}

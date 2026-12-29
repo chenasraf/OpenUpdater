@@ -1,0 +1,20 @@
+id: cc.avogadro
+name: Avogadro 2
+homepage: https://avogadro.cc/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: OpenChemistry/avogadrolibs
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Avogadro2\-\d+(?:\.\d+)+\-Darwin\-arm64\.dmg|Avogadro2\-\d+(?:\.\d+)+\-Darwin\.dmg)$'
+
+download:
+  url: https://github.com/OpenChemistry/avogadrolibs/releases/download/{tag}/Avogadro2-{version}-Darwin{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/OpenChemistry/avogadrolibs/releases/tag/{tag}

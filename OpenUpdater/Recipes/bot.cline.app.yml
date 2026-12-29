@@ -1,0 +1,19 @@
+id: bot.cline.app
+name: Cline
+homepage: https://cline.bot/
+
+check:
+  type: github_releases
+  repo: cline/cline
+  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Cline_\d+(?:\.\d+)+_universal\.dmg)$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/cline/cline/releases/download/{tag}/Cline_{version}_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/cline/cline/releases/tag/{tag}

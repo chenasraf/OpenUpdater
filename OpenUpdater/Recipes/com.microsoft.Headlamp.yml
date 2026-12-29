@@ -1,0 +1,23 @@
+id: com.microsoft.Headlamp
+name: Headlamp
+homepage: https://headlamp.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: kubernetes-sigs/headlamp
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Headlamp\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|Headlamp\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/{tag}/Headlamp-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/kubernetes-sigs/headlamp/releases/tag/{tag}

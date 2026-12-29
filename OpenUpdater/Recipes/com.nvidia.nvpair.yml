@@ -1,0 +1,23 @@
+id: com.nvidia.nvpair
+name: NVIDIA Personal AI Router
+homepage: https://github.com/NVIDIA/Personal-AI-Router
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: NVIDIA/Personal-AI-Router
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:NVPAIR\-Setup\-\d+(?:\.\d+)+\-arm64\.dmg|NVPAIR\-Setup\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/NVIDIA/Personal-AI-Router/releases/download/{tag}/NVPAIR-Setup-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/NVIDIA/Personal-AI-Router/releases/tag/{tag}

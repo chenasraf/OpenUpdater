@@ -1,0 +1,16 @@
+id: network.mysterium.mysterium-vpn-desktop
+name: Mysterium VPN
+homepage: https://www.mysteriumvpn.com/
+
+check:
+  type: github_releases
+  repo: mysteriumnetwork/mysterium-vpn-desktop
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:MysteriumDark\-\d+(?:\.\d+)+\-universal\.dmg)$'
+
+download:
+  url: https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/download/{tag}/MysteriumDark-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/tag/{tag}

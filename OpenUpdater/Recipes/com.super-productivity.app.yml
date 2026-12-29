@@ -1,0 +1,23 @@
+id: com.super-productivity.app
+name: Super Productivity
+homepage: https://super-productivity.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: super-productivity/super-productivity
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:superProductivity\-arm64\.dmg|superProductivity\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/super-productivity/super-productivity/releases/download/{tag}/superProductivity-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/super-productivity/super-productivity/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: com.stashpad.app
+name: Stashpad
+homepage: https://www.stashpad.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: stashpad/sp-desktop-release
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Stashpad\-\d+(?:\.\d+)+\-arm64\.dmg|Stashpad\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/stashpad/sp-desktop-release/releases/download/{tag}/Stashpad-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/stashpad/sp-desktop-release/releases/tag/{tag}

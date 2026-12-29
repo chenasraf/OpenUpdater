@@ -1,0 +1,23 @@
+id: moe.tls.pixivbiu
+name: PixivBiu
+homepage: https://biu.tls.moe/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: txperl/PixivBiu
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:PixivBiu\-Desktop\-\d+(?:\.\d+)+\-darwin\-arm64\.dmg|PixivBiu\-Desktop\-\d+(?:\.\d+)+\-darwin\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/txperl/PixivBiu/releases/download/{tag}/PixivBiu-Desktop-{version}-darwin-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/txperl/PixivBiu/releases/tag/{tag}

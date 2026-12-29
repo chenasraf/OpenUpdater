@@ -1,0 +1,20 @@
+id: com.carriez.rustdesk
+name: RustDesk
+homepage: https://rustdesk.com/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: rustdesk/rustdesk
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:rustdesk\-\d+(?:\.\d+)+\-aarch64\.dmg|rustdesk\-\d+(?:\.\d+)+\-x86_64\.dmg)$'
+
+download:
+  url: https://github.com/rustdesk/rustdesk/releases/download/{tag}/rustdesk-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/rustdesk/rustdesk/releases/tag/{tag}

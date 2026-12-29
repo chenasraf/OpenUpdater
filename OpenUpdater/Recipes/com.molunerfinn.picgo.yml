@@ -1,0 +1,23 @@
+id: com.molunerfinn.picgo
+name: PicGo
+homepage: https://picgo.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: Molunerfinn/PicGo
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:PicGo\-\d+(?:\.\d+)+\-arm64\.dmg|PicGo\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/Molunerfinn/PicGo/releases/download/{tag}/PicGo-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Molunerfinn/PicGo/releases/tag/{tag}

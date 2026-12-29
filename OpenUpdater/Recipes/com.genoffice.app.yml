@@ -1,0 +1,23 @@
+id: com.genoffice.app
+name: GenOffice
+homepage: https://genoffice.ai/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: genspark-ai/genoffice
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:GenOffice\-\d+(?:\.\d+)+\-arm64\.dmg|GenOffice\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/genspark-ai/genoffice/releases/download/{tag}/GenOffice-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/genspark-ai/genoffice/releases/tag/{tag}

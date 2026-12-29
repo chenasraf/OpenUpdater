@@ -1,0 +1,23 @@
+id: com.rotki.app
+name: Rotki
+homepage: https://rotki.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: rotki/rotki
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:rotki\-darwin_arm64\-v\d+(?:\.\d+)+\.dmg|rotki\-darwin_x64\-v\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/rotki/rotki/releases/download/{tag}/rotki-darwin_{arch}-v{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/rotki/rotki/releases/tag/{tag}

@@ -1,0 +1,19 @@
+id: ai.storyteller.cadcraft
+name: CADCraft
+homepage: https://github.com/storytold/cadcraft
+
+check:
+  type: github_releases
+  repo: storytold/cadcraft
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:cadcraft\-\d+(?:\.\d+)+\-macos\-universal\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/storytold/cadcraft/releases/download/{tag}/cadcraft-{version}-macos-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/storytold/cadcraft/releases/tag/{tag}

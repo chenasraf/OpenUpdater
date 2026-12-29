@@ -1,0 +1,23 @@
+id: com.meshaon.devtoolsapp
+name: DevTools
+homepage: https://github.com/me-shaon/devtools
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: me-shaon/devtools
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:DevToolsApp\-macos\-arm64\.dmg|DevToolsApp\-macos\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/me-shaon/devtools/releases/download/{tag}/DevToolsApp-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/me-shaon/devtools/releases/tag/{tag}

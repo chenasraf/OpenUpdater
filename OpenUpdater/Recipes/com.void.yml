@@ -1,0 +1,20 @@
+id: com.void
+name: Void
+homepage: https://voideditor.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: voideditor/binaries
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Void\.arm64\.\d+(?:\.\d+)+\.dmg|Void\.x64\.\d+(?:\.\d+)+\.dmg)$'
+
+download:
+  url: https://github.com/voideditor/binaries/releases/download/{tag}/Void.{arch}.{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/voideditor/binaries/releases/tag/{tag}

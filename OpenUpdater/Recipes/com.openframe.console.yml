@@ -1,0 +1,16 @@
+id: com.openframe.console
+name: OpenFrame Console
+homepage: https://openframe.ai/
+
+check:
+  type: github_releases
+  repo: flamingo-stack/openframe-oss-frontend
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:OpenFrame\-Console_\d+(?:\.\d+)+_universal\.dmg)$'
+
+download:
+  url: https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/{tag}/OpenFrame-Console_{version}_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/flamingo-stack/openframe-oss-frontend/releases/tag/{tag}

@@ -1,0 +1,20 @@
+id: dev.cloudash.cloudash
+name: Cloudash
+homepage: https://cloudash.dev/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: cloudashdev/cloudash
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Cloudash\-\d+(?:\.\d+)+\-arm64\.dmg|Cloudash\-\d+(?:\.\d+)+\.dmg)$'
+
+download:
+  url: https://github.com/cloudashdev/cloudash/releases/download/{tag}/Cloudash-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/cloudashdev/cloudash/releases/tag/{tag}

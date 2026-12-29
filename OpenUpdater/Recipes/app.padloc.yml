@@ -1,0 +1,23 @@
+id: app.padloc
+name: Padloc
+homepage: https://padloc.app/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: padloc/padloc
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:padloc_\d+(?:\.\d+)+_macos_tauri_aarch64\.dmg|padloc_\d+(?:\.\d+)+_macos_tauri_x86_64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/padloc/padloc/releases/download/{tag}/padloc_{version}_macos_tauri_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/padloc/padloc/releases/tag/{tag}

@@ -1,0 +1,19 @@
+id: com.smoothcsv.desktop
+name: SmoothCSV
+homepage: https://smoothcsv.com/
+
+check:
+  type: github_releases
+  repo: kohii/smoothcsv3
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:SmoothCSV_\d+(?:\.\d+)+_universal\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/kohii/smoothcsv3/releases/download/{tag}/SmoothCSV_{version}_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/kohii/smoothcsv3/releases/tag/{tag}

@@ -1,0 +1,19 @@
+id: re.rizin.cutter
+name: Cutter
+homepage: https://cutter.re/
+
+check:
+  type: github_releases
+  repo: rizinorg/cutter
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Cutter\-v\d+(?:\.\d+)+\-macOS\-arm64\.dmg|Cutter\-v\d+(?:\.\d+)+\-macOS\-x86_64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/rizinorg/cutter/releases/download/{tag}/Cutter-v{version}-macOS-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/rizinorg/cutter/releases/tag/{tag}

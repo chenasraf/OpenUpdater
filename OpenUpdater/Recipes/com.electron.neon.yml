@@ -1,0 +1,23 @@
+id: com.electron.neon
+name: Neon Wallet
+homepage: https://github.com/CityOfZion/neon-wallet
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: CityOfZion/neon-wallet
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Neon\.\d+(?:\.\d+)+\.arm64\.dmg|Neon\.\d+(?:\.\d+)+\.x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/CityOfZion/neon-wallet/releases/download/{tag}/Neon.{version}.{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/CityOfZion/neon-wallet/releases/tag/{tag}

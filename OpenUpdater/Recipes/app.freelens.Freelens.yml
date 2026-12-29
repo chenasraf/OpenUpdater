@@ -1,0 +1,23 @@
+id: app.freelens.Freelens
+name: Freelens
+homepage: https://freelens.app/
+
+arch:
+  arm64: arm64
+  x86_64: amd64
+
+check:
+  type: github_releases
+  repo: freelensapp/freelens
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Freelens\-\d+(?:\.\d+)+\-macos\-arm64\.dmg|Freelens\-\d+(?:\.\d+)+\-macos\-amd64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/freelensapp/freelens/releases/download/{tag}/Freelens-{version}-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/freelensapp/freelens/releases/tag/{tag}

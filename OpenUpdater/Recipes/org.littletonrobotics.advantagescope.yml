@@ -1,0 +1,23 @@
+id: org.littletonrobotics.advantagescope
+name: AdvantageScope
+homepage: https://docs.advantagescope.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: Mechanical-Advantage/AdvantageScope
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:advantagescope\-mac\-arm64\-v\d+(?:\.\d+)+\.dmg|advantagescope\-mac\-x64\-v\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/Mechanical-Advantage/AdvantageScope/releases/download/{tag}/advantagescope-mac-{arch}-v{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/{tag}

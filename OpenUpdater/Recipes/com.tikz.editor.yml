@@ -1,0 +1,23 @@
+id: com.tikz.editor
+name: TikZ Editor
+homepage: https://tikz.dev/editor/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: DominikPeters/tikz-editor
+  tag_pattern: '^app\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:TikZ\.Editor_\d+(?:\.\d+)+_aarch64\.dmg|TikZ\.Editor_\d+(?:\.\d+)+_x64\.dmg)$'
+
+version:
+  strip_prefix: app-v
+
+download:
+  url: https://github.com/DominikPeters/tikz-editor/releases/download/{tag}/TikZ.Editor_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/DominikPeters/tikz-editor/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: com.electron.neat
+name: Neat
+homepage: https://neat.run/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: neat-run/activity-feed-public
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Neat\-\d+(?:\.\d+)+\-arm64\.dmg|Neat\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/neat-run/activity-feed-public/releases/download/{tag}/Neat-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/neat-run/activity-feed-public/releases/tag/{tag}
