@@ -6,3 +6,7 @@ check:
   type: yaml
   url: https://vkcalls-native-ac.vk-apps.com/latest/latest-mac.yml
   path: version
+  download_path: path
+
+download:
+  format: dmg

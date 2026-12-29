@@ -9,3 +9,7 @@ check:
 
 version:
   pattern: '^gimp-(\d+(?:\.\d+)+)-'
+
+download:
+  url: https://download.gimp.org/gimp/v{major}.{minor}/macos/{tag}
+  format: dmg

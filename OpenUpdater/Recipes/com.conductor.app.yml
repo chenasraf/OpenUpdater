@@ -10,3 +10,7 @@ check:
   type: json
   url: https://cdn.crabnebula.app/update/melty/conductor/darwin-{arch}/latest
   path: version
+  download_path: url
+
+download:
+  format: tar

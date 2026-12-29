@@ -4,5 +4,13 @@ homepage: https://lmstudio.ai/
 
 check:
   type: json
-  url: https://versions-prod.lmstudio.ai/update/darwin/arm64/0.0.0
+  url: https://versions-prod.lmstudio.ai/update/darwin/{arch}/0.0.0
   path: version
+
+installed_version:
+  key: CFBundleShortVersionString
+  pattern: '^(\d+(?:\.\d+)+)(?:\+\d+)?$'
+
+download:
+  url: https://lmstudio.ai/download/latest/darwin/{arch}
+  format: dmg

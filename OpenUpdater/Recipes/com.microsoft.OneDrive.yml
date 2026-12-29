@@ -6,3 +6,7 @@ check:
   type: xml
   url: https://g.live.com/0USSDMC_W5T/StandaloneProductManifest
   pattern: '<key>CFBundleShortVersionString</key>\s*<string>(\d+(?:\.\d+)+)</string>'
+  download_pattern: '<key>UniversalBinaryURL</key>\s*<string>(https://oneclient\.sfx\.ms/Mac/Apps/[\d.]+/universal/OneDrive\.zip)</string>'
+
+download:
+  format: zip

@@ -6,3 +6,7 @@ check:
   type: yaml
   url: https://asset.noovolari.com/latest/latest-mac.yml
   path: version
+  download_path: files.[url~{arch},url~.dmg].url
+
+download:
+  format: dmg

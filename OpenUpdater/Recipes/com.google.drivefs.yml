@@ -1,6 +1,6 @@
 id: com.google.drivefs
 name: Google Drive
-homepage: https://www.google.com/drive/
+homepage: https://www.google.com/drive/download/
 
 check:
   type: html

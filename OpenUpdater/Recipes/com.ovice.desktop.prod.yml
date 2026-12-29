@@ -10,3 +10,7 @@ check:
   type: json
   url: https://assets.ovice.io/desktop-apps/stable/darwin/{arch}/RELEASES.json
   path: currentRelease
+
+download:
+  url: https://assets.ovice.io/desktop-apps/staging/darwin/{arch}/ovice-darwin-{arch}-{version}.zip
+  format: zip

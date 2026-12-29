@@ -6,3 +6,7 @@ check:
   type: json
   url: https://api.mockoon.com/releases/desktop/stable.json
   path: tag
+
+download:
+  url: https://github.com/mockoon/mockoon/releases/download/v{version}/mockoon.setup.{version}.{arch}.dmg
+  format: dmg

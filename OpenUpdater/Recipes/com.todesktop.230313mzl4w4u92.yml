@@ -10,3 +10,7 @@ check:
   type: json
   url: https://api2.cursor.sh/updates/api/update/darwin-{arch}/cursor/0.0.0/stable
   path: name
+  download_path: url
+
+download:
+  format: zip

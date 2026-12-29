@@ -10,3 +10,7 @@ check:
   type: json
   url: https://cdn.posit.co/positron/releases/mac/{arch}/releases.json
   path: codeoss_version
+  download_path: url
+
+download:
+  format: zip

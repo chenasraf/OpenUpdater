@@ -10,3 +10,7 @@ check:
   type: yaml
   url: https://api.eu.apidog.com/api/v1/configs/client-updates/latest/mac{arch}/latest-mac.yml
   path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip
