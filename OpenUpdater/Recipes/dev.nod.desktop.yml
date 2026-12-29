@@ -1,0 +1,23 @@
+id: dev.nod.desktop
+name: Nod
+homepage: https://nod.n8n.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: n8n-io/nod
+  tag_pattern: '^nod\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:nod\-arm64\.dmg|nod\-x64\.dmg)$'
+
+version:
+  strip_prefix: nod-v
+
+download:
+  url: https://github.com/n8n-io/nod/releases/download/{tag}/nod-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/n8n-io/nod/releases/tag/{tag}

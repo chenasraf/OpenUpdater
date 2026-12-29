@@ -1,0 +1,19 @@
+id: jan.ai.app
+name: Jan
+homepage: https://jan.ai/
+
+check:
+  type: github_releases
+  repo: janhq/jan
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:jan\-mac\-universal\-\d+(?:\.\d+)+\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/janhq/jan/releases/download/{tag}/jan-mac-universal-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/janhq/jan/releases/tag/{tag}

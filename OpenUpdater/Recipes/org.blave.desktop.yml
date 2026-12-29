@@ -1,0 +1,19 @@
+id: org.blave.desktop
+name: Blave
+homepage: https://blave.org/
+
+check:
+  type: github_releases
+  repo: Blave-TW/blave-agent
+  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Blave\-\d+(?:\.\d+)+\-universal\.dmg)$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/Blave-TW/blave-agent/releases/download/{tag}/Blave-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Blave-TW/blave-agent/releases/tag/{tag}

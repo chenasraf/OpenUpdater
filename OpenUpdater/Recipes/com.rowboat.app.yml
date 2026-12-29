@@ -1,0 +1,23 @@
+id: com.rowboat.app
+name: Rowboat
+homepage: https://www.rowboatlabs.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: rowboatlabs/rowboat
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Rowboat\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|Rowboat\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/rowboatlabs/rowboat/releases/download/{tag}/Rowboat-darwin-{arch}-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/rowboatlabs/rowboat/releases/tag/{tag}

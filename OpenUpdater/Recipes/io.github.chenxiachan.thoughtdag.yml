@@ -1,0 +1,23 @@
+id: io.github.chenxiachan.thoughtdag
+name: ThoughtDAG
+homepage: https://chenxiachan.github.io/thoughtdag/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: chenxiachan/thoughtdag
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:ThoughtDAG\-\d+(?:\.\d+)+\-arm64\.dmg|ThoughtDAG\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/chenxiachan/thoughtdag/releases/download/{tag}/ThoughtDAG-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/chenxiachan/thoughtdag/releases/tag/{tag}

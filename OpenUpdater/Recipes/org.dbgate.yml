@@ -1,0 +1,19 @@
+id: org.dbgate
+name: DbGate
+homepage: https://dbgate.org/
+
+check:
+  type: github_releases
+  repo: dbgate/dbgate
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:dbgate\-\d+(?:\.\d+)+\-mac_universal\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/dbgate/dbgate/releases/download/{tag}/dbgate-{version}-mac_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/dbgate/dbgate/releases/tag/{tag}

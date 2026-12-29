@@ -1,0 +1,19 @@
+id: computer.zo.desktop
+name: Zo
+homepage: https://www.zo.computer/
+
+check:
+  type: github_releases
+  repo: zocomputer/Zo
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Zo\-\d+(?:\.\d+)+\-universal\-mac\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/zocomputer/Zo/releases/download/{tag}/Zo-{version}-universal-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/zocomputer/Zo/releases/tag/{tag}

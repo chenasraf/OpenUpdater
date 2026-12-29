@@ -1,0 +1,23 @@
+id: sh.kettu.app
+name: Kettu
+homepage: https://www.kettu.sh/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: KettuAI/Kettu
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Kettu\-\d+(?:\.\d+)+\-arm64\.dmg|Kettu\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/KettuAI/Kettu/releases/download/{tag}/Kettu-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/KettuAI/Kettu/releases/tag/{tag}

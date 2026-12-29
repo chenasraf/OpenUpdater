@@ -1,0 +1,23 @@
+id: ai.marswave.colamd
+name: ColaMD
+homepage: https://colamd.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: marswaveai/ColaMD
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:ColaMD\-\d+(?:\.\d+)+\-arm64\.dmg|ColaMD\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/marswaveai/ColaMD/releases/download/{tag}/ColaMD-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/marswaveai/ColaMD/releases/tag/{tag}

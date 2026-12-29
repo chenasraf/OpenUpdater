@@ -1,0 +1,19 @@
+id: xemu.app.0
+name: Xemu
+homepage: https://xemu.app/
+
+check:
+  type: github_releases
+  repo: xemu-project/xemu
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:xemu\-\d+(?:\.\d+)+\-macos\-universal\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/xemu-project/xemu/releases/download/{tag}/xemu-{version}-macos-universal.zip
+  format: zip
+
+changelog:
+  url: https://github.com/xemu-project/xemu/releases/tag/{tag}

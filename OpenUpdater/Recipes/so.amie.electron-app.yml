@@ -1,0 +1,23 @@
+id: so.amie.electron-app
+name: Amie
+homepage: https://amie.so/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: amieso/electron-releases
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Amie\-\d+(?:\.\d+)+\-arm64\-mac\.zip|Amie\-\d+(?:\.\d+)+\-mac\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/amieso/electron-releases/releases/download/{tag}/Amie-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/amieso/electron-releases/releases/tag/{tag}

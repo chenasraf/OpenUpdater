@@ -1,0 +1,20 @@
+id: com.logseq.logseq
+name: Logseq
+homepage: https://github.com/logseq/logseq
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: logseq/logseq
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Logseq\-darwin\-arm64\-\d+(?:\.\d+)+\.dmg|Logseq\-darwin\-x64\-\d+(?:\.\d+)+\.dmg)$'
+
+download:
+  url: https://github.com/logseq/logseq/releases/download/{tag}/Logseq-darwin-{arch}-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/logseq/logseq/releases/tag/{tag}

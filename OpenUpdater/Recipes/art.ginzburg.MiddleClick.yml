@@ -1,0 +1,16 @@
+id: art.ginzburg.MiddleClick
+name: MiddleClick
+homepage: https://github.com/artginzburg/MiddleClick
+
+check:
+  type: github_releases
+  repo: artginzburg/MiddleClick
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:MiddleClick\.zip)$'
+
+download:
+  url: https://github.com/artginzburg/MiddleClick/releases/download/{tag}/MiddleClick.zip
+  format: zip
+
+changelog:
+  url: https://github.com/artginzburg/MiddleClick/releases/tag/{tag}

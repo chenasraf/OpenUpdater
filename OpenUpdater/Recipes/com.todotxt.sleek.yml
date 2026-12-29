@@ -1,0 +1,23 @@
+id: com.todotxt.sleek
+name: sleek
+homepage: https://github.com/ransome1/sleek
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: ransome1/sleek
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:sleek\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|sleek\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/ransome1/sleek/releases/download/{tag}/sleek-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ransome1/sleek/releases/tag/{tag}

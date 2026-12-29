@@ -1,0 +1,23 @@
+id: com.electron.plasticity
+name: Plasticity
+homepage: https://www.plasticity.xyz/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: nkallen/plasticity
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Plasticity\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|Plasticity\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/nkallen/plasticity/releases/download/{tag}/Plasticity-darwin-{arch}-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/nkallen/plasticity/releases/tag/{tag}

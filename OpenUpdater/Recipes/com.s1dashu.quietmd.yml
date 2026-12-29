@@ -1,0 +1,19 @@
+id: com.s1dashu.quietmd
+name: Quiet
+homepage: https://quiet.md/
+
+check:
+  type: github_releases
+  repo: s1dashu/quiet-md
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:quiet\-md\-\d+(?:\.\d+)+\-macos\-arm64\.dmg|quiet\-md\-\d+(?:\.\d+)+\-macos\-x86_64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/s1dashu/quiet-md/releases/download/{tag}/quiet-md-{version}-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/s1dashu/quiet-md/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: io.beekeeperstudio.desktop
+name: Beekeeper Studio
+homepage: https://www.beekeeperstudio.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: beekeeper-studio/beekeeper-studio
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Beekeeper\-Studio\-\d+(?:\.\d+)+\-arm64\.dmg|Beekeeper\-Studio\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/{tag}/Beekeeper-Studio-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/{tag}

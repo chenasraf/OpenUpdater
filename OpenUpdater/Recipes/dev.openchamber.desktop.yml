@@ -1,0 +1,23 @@
+id: dev.openchamber.desktop
+name: OpenChamber
+homepage: https://openchamber.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: openchamber/openchamber
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:OpenChamber\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|OpenChamber\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/openchamber/openchamber/releases/download/{tag}/OpenChamber-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/openchamber/openchamber/releases/tag/{tag}

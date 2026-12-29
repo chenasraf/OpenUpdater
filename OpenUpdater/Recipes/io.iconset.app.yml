@@ -1,0 +1,23 @@
+id: io.iconset.app
+name: Iconset
+homepage: https://iconset.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: IconsetApp/iconset
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Iconset\-\d+(?:\.\d+)+\-arm64\-mac\.zip|Iconset\-\d+(?:\.\d+)+\-mac\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/IconsetApp/iconset/releases/download/{tag}/Iconset-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/IconsetApp/iconset/releases/tag/{tag}

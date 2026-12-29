@@ -1,0 +1,19 @@
+id: com.lutzroeder.netron
+name: Netron
+homepage: https://github.com/lutzroeder/netron
+
+check:
+  type: github_releases
+  repo: lutzroeder/netron
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Netron\-\d+(?:\.\d+)+\-mac\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/lutzroeder/netron/releases/download/{tag}/Netron-{version}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/lutzroeder/netron/releases/tag/{tag}

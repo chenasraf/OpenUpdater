@@ -1,0 +1,23 @@
+id: com.numara.app
+name: Numara
+homepage: https://numara.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: bornova/numara-calculator
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Numara\-\d+(?:\.\d+)+\-arm64\.dmg|Numara\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/bornova/numara-calculator/releases/download/{tag}/Numara-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/bornova/numara-calculator/releases/tag/{tag}

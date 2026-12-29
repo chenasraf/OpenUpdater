@@ -1,0 +1,23 @@
+id: com.openwebui.desktop
+name: Open WebUI
+homepage: https://openwebui.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: open-webui/desktop
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:open\-webui\-arm64\.dmg|open\-webui\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/open-webui/desktop/releases/download/{tag}/open-webui-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/open-webui/desktop/releases/tag/{tag}

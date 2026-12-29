@@ -1,0 +1,23 @@
+id: com.microsoft.StorageExplorer
+name: Microsoft Azure Storage Explorer
+homepage: https://azure.microsoft.com/en-us/features/storage-explorer/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: microsoft/AzureStorageExplorer
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:StorageExplorer\-darwin\-arm64\.zip|StorageExplorer\-darwin\-x64\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/{tag}/StorageExplorer-darwin-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: org.zulip.zulip-electron
+name: Zulip
+homepage: https://zulip.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: zulip/zulip-desktop
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Zulip\-\d+(?:\.\d+)+\-arm64\.dmg|Zulip\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/zulip/zulip-desktop/releases/download/{tag}/Zulip-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zulip/zulip-desktop/releases/tag/{tag}

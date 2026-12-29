@@ -1,0 +1,23 @@
+id: dev.pencil.desktop
+name: Pen
+homepage: https://pen.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: highagency/pen-desktop-releases
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Pen\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|Pen\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/highagency/pen-desktop-releases/releases/download/{tag}/Pen-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/highagency/pen-desktop-releases/releases/tag/{tag}

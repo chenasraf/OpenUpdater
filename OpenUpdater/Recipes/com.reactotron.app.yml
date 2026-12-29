@@ -1,0 +1,23 @@
+id: com.reactotron.app
+name: Reactotron
+homepage: https://github.com/infinitered/reactotron
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: infinitered/reactotron
+  tag_pattern: '^reactotron\-app@\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Reactotron\-\d+(?:\.\d+)+\-arm64\-mac\.zip|Reactotron\-\d+(?:\.\d+)+\-mac\.zip)$'
+
+version:
+  strip_prefix: reactotron-app@
+
+download:
+  url: https://github.com/infinitered/reactotron/releases/download/{tag}/Reactotron-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/infinitered/reactotron/releases/tag/{tag}

@@ -1,0 +1,19 @@
+id: com.parallel-code.app
+name: Parallel Code
+homepage: https://parallelcode.app/
+
+check:
+  type: github_releases
+  repo: johannesjo/parallel-code
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Parallel\-Code\-\d+(?:\.\d+)+\-universal\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/johannesjo/parallel-code/releases/download/{tag}/Parallel-Code-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/johannesjo/parallel-code/releases/tag/{tag}

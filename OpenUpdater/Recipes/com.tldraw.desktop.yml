@@ -1,0 +1,19 @@
+id: com.tldraw.desktop
+name: tldraw office
+homepage: https://github.com/tldraw/tldraw-office
+
+check:
+  type: github_releases
+  repo: tldraw/tldraw-office
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:tldraw\-office\-mac\-universal\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/tldraw/tldraw-office/releases/download/{tag}/tldraw-office-mac-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tldraw/tldraw-office/releases/tag/{tag}

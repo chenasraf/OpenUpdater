@@ -1,0 +1,23 @@
+id: org.agentseal.codeburn-desktop
+name: CodeBurn
+homepage: https://codeburn.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: getagentseal/codeburn
+  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:CodeBurn\-\d+(?:\.\d+)+\-arm64\.dmg|CodeBurn\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/getagentseal/codeburn/releases/download/{tag}/CodeBurn-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/getagentseal/codeburn/releases/tag/{tag}

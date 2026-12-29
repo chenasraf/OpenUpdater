@@ -1,0 +1,19 @@
+id: digital.twisted.noTunes
+name: noTunes
+homepage: https://github.com/tombonez/noTunes
+
+check:
+  type: github_releases
+  repo: tombonez/noTunes
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:noTunes\-\d+(?:\.\d+)+\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/tombonez/noTunes/releases/download/{tag}/noTunes-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/tombonez/noTunes/releases/tag/{tag}

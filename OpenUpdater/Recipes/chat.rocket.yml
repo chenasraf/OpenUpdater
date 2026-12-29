@@ -1,0 +1,16 @@
+id: chat.rocket
+name: Rocket.Chat
+homepage: https://rocket.chat/
+
+check:
+  type: github_releases
+  repo: RocketChat/Rocket.Chat.Electron
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:rocketchat\-\d+(?:\.\d+)+\-mac\.dmg)$'
+
+download:
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/{tag}/rocketchat-{version}-mac.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: io.httpie.desktop
+name: HTTPie for Desktop
+homepage: https://httpie.io/product
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: httpie/desktop
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:HTTPie\-\d+(?:\.\d+)+\-arm64\.dmg|HTTPie\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/httpie/desktop/releases/download/{tag}/HTTPie-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/httpie/desktop/releases/tag/{tag}

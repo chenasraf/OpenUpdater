@@ -1,0 +1,23 @@
+id: com.nordicsemi.nrfconnect
+name: nRF Connect for Desktop
+homepage: https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-Desktop
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: nordicsemi/pc-nrfconnect-launcher
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:nrfconnect\-\d+(?:\.\d+)+\-arm64\.dmg|nrfconnect\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/nordicsemi/pc-nrfconnect-launcher/releases/download/{tag}/nrfconnect-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/nordicsemi/pc-nrfconnect-launcher/releases/tag/{tag}

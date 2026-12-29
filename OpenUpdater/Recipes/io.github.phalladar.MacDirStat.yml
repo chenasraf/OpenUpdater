@@ -1,0 +1,19 @@
+id: io.github.phalladar.MacDirStat
+name: MacDirStat
+homepage: https://github.com/phalladar/MacDirStat
+
+check:
+  type: github_releases
+  repo: phalladar/MacDirStat
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:MacDirStat\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/phalladar/MacDirStat/releases/download/{tag}/MacDirStat.zip
+  format: zip
+
+changelog:
+  url: https://github.com/phalladar/MacDirStat/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: com.electron.dyad
+name: Dyad
+homepage: https://dyad.sh/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: dyad-sh/dyad
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:dyad\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|dyad\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/dyad-sh/dyad/releases/download/{tag}/dyad-darwin-{arch}-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/dyad-sh/dyad/releases/tag/{tag}

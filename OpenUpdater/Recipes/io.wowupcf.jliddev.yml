@@ -1,0 +1,23 @@
+id: io.wowupcf.jliddev
+name: WowUp-CF
+homepage: https://wowup.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: WowUp/WowUp.CF
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:WowUp\-CF\-\d+(?:\.\d+)+\-arm64\.dmg|WowUp\-CF\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/WowUp/WowUp.CF/releases/download/{tag}/WowUp-CF-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/WowUp/WowUp.CF/releases/tag/{tag}

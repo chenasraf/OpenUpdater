@@ -1,0 +1,19 @@
+id: email.paperweight
+name: Paperweight
+homepage: https://www.paperweight.email/
+
+check:
+  type: github_releases
+  repo: wslyvh/paperweight
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Paperweight\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/wslyvh/paperweight/releases/download/{tag}/Paperweight-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/wslyvh/paperweight/releases/tag/{tag}

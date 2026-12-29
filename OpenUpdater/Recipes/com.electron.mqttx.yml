@@ -1,0 +1,23 @@
+id: com.electron.mqttx
+name: MQTTX
+homepage: https://mqttx.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: emqx/MQTTX
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:MQTTX\-\d+(?:\.\d+)+\-arm64\.dmg|MQTTX\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/emqx/MQTTX/releases/download/{tag}/MQTTX-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/emqx/MQTTX/releases/tag/{tag}

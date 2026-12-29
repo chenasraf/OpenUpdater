@@ -1,0 +1,20 @@
+id: com.eatbiscult.biscult
+name: Biscuit
+homepage: https://eatbiscuit.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: agata/dl.biscuit
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Biscuit\-\d+(?:\.\d+)+\-arm64\.dmg|Biscuit\-\d+(?:\.\d+)+\.dmg)$'
+
+download:
+  url: https://github.com/agata/dl.biscuit/releases/download/{tag}/Biscuit-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/agata/dl.biscuit/releases/tag/{tag}

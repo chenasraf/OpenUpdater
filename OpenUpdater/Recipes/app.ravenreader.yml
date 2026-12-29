@@ -1,0 +1,23 @@
+id: app.ravenreader
+name: Raven Reader
+homepage: https://ravenreader.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: mrgodhani/raven-reader
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:raven\-reader\-\d+(?:\.\d+)+\-arm64\.dmg|raven\-reader\-\d+(?:\.\d+)+\-x64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/mrgodhani/raven-reader/releases/download/{tag}/raven-reader-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/mrgodhani/raven-reader/releases/tag/{tag}

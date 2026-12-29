@@ -1,0 +1,23 @@
+id: com.differentai.openwork
+name: OpenWork
+homepage: https://openworklabs.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: different-ai/openwork
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:openwork\-mac\-arm64\-\d+(?:\.\d+)+\.dmg|openwork\-mac\-x64\-\d+(?:\.\d+)+\.dmg)$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/different-ai/openwork/releases/download/{tag}/openwork-mac-{arch}-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/different-ai/openwork/releases/tag/{tag}
