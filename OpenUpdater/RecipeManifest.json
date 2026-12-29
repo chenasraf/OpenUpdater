@@ -1,5 +1,5 @@
 {
-  "hash": "0c34c078a976f6610082a435d8ca71b592ef43e0bad77e9b46c9a23223cb0d77",
+  "hash": "b8168972da27e40ca7e852fb7b98d68098affb873ec21589766f6e7b18f000f4",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -10,6 +10,11 @@
       "file": "ai.storyteller.artcraft-launcher.yml",
       "minApp": "0.19.0",
       "sha": "aac53fa272f667335ab7a4f87e096c0bd6a0e50a507a437e6b8c0c74d66a5f49"
+    },
+    {
+      "file": "app.aeroftp.AeroFTP.yml",
+      "minApp": "0.19.0",
+      "sha": "3e442a36bca798f89c5b637b5afe082a36f895e2ffd8a22bc15bde9d15259a8a"
     },
     {
       "file": "app.dungeonPaper.yml",
