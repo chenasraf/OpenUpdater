@@ -8,7 +8,7 @@
 //  and extracts the result to confirm the download URL yields the expected app.
 //
 //  Usage:
-//    recipe-check <bundle-id> [--prereleases] [--download] [--recipes-dir DIR]
+//    recipe-check <bundle-id> [--prereleases] [--download [--keep]] [--recipes-dir DIR]
 //
 
 import Foundation
@@ -31,7 +31,10 @@ func usage() -> Never {
     options:
       -p, --prereleases    include pre-release/beta tags (github_releases)
       -d, --download       also download + extract the result and verify the
-                           extracted bundle id matches the recipe
+                           extracted bundle id matches the recipe, then
+                           report its signature and Gatekeeper verdict
+      -k, --keep           keep the downloaded archive and extracted app
+                           (deleted after --download by default)
       -c, --channel ID     for multi-channel recipes (ESR/LTS/Still/…), resolve
                            this channel instead of the default (first) one
           --recipes-dir D  directory holding the .yml recipes
@@ -55,6 +58,7 @@ struct Options {
   var id: String
   var prereleases = false
   var download = false
+  var keep = false
   var channel: String?
   var recipesDir = "OpenUpdater/Recipes"
 }
@@ -63,6 +67,7 @@ func parseOptions() -> Options {
   var id: String?
   var prereleases = false
   var download = false
+  var keep = false
   var channel: String?
   var recipesDir = "OpenUpdater/Recipes"
 
@@ -73,6 +78,7 @@ func parseOptions() -> Options {
     switch arg {
     case "-p", "--prereleases": prereleases = true
     case "-d", "--download": download = true
+    case "-k", "--keep": keep = true
     case "-c", "--channel":
       index += 1
       guard index < args.count else { fail("--channel needs a value") }
@@ -91,7 +97,7 @@ func parseOptions() -> Options {
 
   guard let id else { usage() }
   return Options(
-    id: id, prereleases: prereleases, download: download, channel: channel,
+    id: id, prereleases: prereleases, download: download, keep: keep, channel: channel,
     recipesDir: recipesDir)
 }
 
@@ -130,7 +136,54 @@ func bundleShortVersion(_ app: URL) -> String? {
   return object["CFBundleShortVersionString"] as? String
 }
 
-func verifyDownload(recipe: UpdateRecipe, result: ReleaseResult) async -> Int32 {
+/// Run a tool and return its merged output and exit status.
+func shell(_ tool: String, _ arguments: [String]) -> (status: Int32, output: String) {
+  let process = Process()
+  process.executableURL = URL(fileURLWithPath: tool)
+  process.arguments = arguments
+  let pipe = Pipe()
+  process.standardOutput = pipe
+  process.standardError = pipe
+  do { try process.run() } catch { return (-1, "\(error)") }
+  let data = pipe.fileHandleForReading.readDataToEndOfFile()
+  process.waitUntilExit()
+  return (process.terminationStatus, String(decoding: data, as: UTF8.self))
+}
+
+/// The Gatekeeper verdict line ("accepted" / "rejected") plus its `source=` line.
+func gatekeeper(_ path: URL, type: String) -> String {
+  let (status, output) = shell("/usr/sbin/spctl", ["-a", "-t", type, "-vv", path.path])
+  let source = output.split(separator: "\n").first { $0.hasPrefix("source=") }
+  return (status == 0 ? "accepted" : "rejected") + (source.map { " (\($0.dropFirst(7)))" } ?? "")
+}
+
+func reportSignature(app: URL) {
+  let authority = shell("/usr/bin/codesign", ["-dvv", app.path]).output
+    .split(separator: "\n").first { $0.hasPrefix("Authority=") }?.dropFirst("Authority=".count)
+  out("signer:  \(authority.map(String.init) ?? "unsigned")")
+  out("team:    \(Installer.teamIdentifier(app) ?? "—")")
+  out("valid:   \(Installer.signatureIsValid(app) ? "yes" : "NO")")
+  out("gate:    \(gatekeeper(app, type: "exec"))")
+}
+
+func reportSignature(package pkg: URL) {
+  out("team:    \(Installer.packageTeamIdentifier(pkg) ?? "— (unsigned or untrusted)")")
+  out("gate:    \(gatekeeper(pkg, type: "install"))")
+}
+
+/// The directory under the temp dir that holds `url` (the extractor's work dir), or
+/// `url` itself when it sits directly in the temp dir (the downloaded archive).
+func tempRoot(of url: URL) -> URL? {
+  let temp = FileManager.default.temporaryDirectory.resolvingSymlinksInPath().path
+  var current = url.resolvingSymlinksInPath()
+  while current.path.count > temp.count {
+    if current.deletingLastPathComponent().path == temp { return current }
+    current = current.deletingLastPathComponent()
+  }
+  return nil
+}
+
+func verifyDownload(recipe: UpdateRecipe, result: ReleaseResult, keep: Bool) async -> Int32 {
   section("Download")
   guard let url = result.downloadURL else {
     out("no download URL (check-only recipe) — nothing to verify")
@@ -154,13 +207,29 @@ func verifyDownload(recipe: UpdateRecipe, result: ReleaseResult) async -> Int32 
     return 3
   }
   out("size:    \(byteString(downloaded))")
+  var leftovers = [downloaded]
+  defer {
+    if keep {
+      out("kept:    \(leftovers.map(\.path).joined(separator: ", "))")
+    } else {
+      leftovers.forEach { try? FileManager.default.removeItem(at: $0) }
+    }
+  }
+
+  if format == .pkg {
+    out("pkg:     \(downloaded.path)")
+    reportSignature(package: downloaded)
+    return 0
+  }
 
   do {
     let app = try Installer.extractApp(
       from: downloaded, format: format,
       acceptedBundleIDs: recipe.allBundleIDs, expectedName: recipe.name ?? recipe.id)
+    if let root = tempRoot(of: app) { leftovers.append(root) }
     out("app:     \(app.path)")
     if let version = bundleShortVersion(app) { out("bundle:  \(version)") }
+    reportSignature(app: app)
     out("OK — extracted app's bundle id matches \(recipe.allBundleIDs.joined(separator: " or "))")
   } catch {
     errLine("extract/verify failed: \(error)")
@@ -252,7 +321,7 @@ func run() async -> Int32 {
   result.appStoreURL.map { out("appstore:  \($0.absoluteString)") }
 
   if options.download {
-    let code = await verifyDownload(recipe: recipe, result: result)
+    let code = await verifyDownload(recipe: recipe, result: result, keep: options.keep)
     if code != 0 { return code }
   }
 
