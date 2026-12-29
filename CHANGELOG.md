@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.31.0](https://github.com/chenasraf/OpenUpdater/compare/v0.30.3...v0.31.0) (2026-12-29)
+
+
+### Features
+
+* **installer:** refuse updates signed by a different developer ([42b7ee1](https://github.com/chenasraf/OpenUpdater/commit/42b7ee1d7c2aad40b2d1461c22dcfd9ec50f4427))
+* **recipe-check:** report download signature and clean up downloads ([d237f3e](https://github.com/chenasraf/OpenUpdater/commit/d237f3e8f6b395328d8642edbec007af3c736e30))
+
 ## [0.30.3](https://github.com/chenasraf/OpenUpdater/compare/v0.30.2...v0.30.3) (2026-12-03)
 
 
