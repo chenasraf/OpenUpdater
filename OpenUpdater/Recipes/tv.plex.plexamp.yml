@@ -1,0 +1,8 @@
+id: tv.plex.plexamp
+name: Plexamp
+homepage: https://plexamp.com/
+
+check:
+  type: json
+  url: https://plexamp.plex.tv/desktop/tauri-update.json
+  path: version

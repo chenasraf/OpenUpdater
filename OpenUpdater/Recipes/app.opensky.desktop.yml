@@ -1,0 +1,8 @@
+id: app.opensky.desktop
+name: Opensky
+homepage: https://github.com/saadkamal/opensky
+
+check:
+  type: yaml
+  url: https://github.com/saadkamal/opensky/releases/latest/download/latest-mac.yml
+  path: version

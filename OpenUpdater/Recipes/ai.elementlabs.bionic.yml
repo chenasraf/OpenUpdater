@@ -1,0 +1,8 @@
+id: ai.elementlabs.bionic
+name: LM Studio Bionic
+homepage: https://lmstudio.ai/
+
+check:
+  type: json
+  url: https://versions-prod.lmstudio.ai/update/bionic/darwin/arm64
+  path: version

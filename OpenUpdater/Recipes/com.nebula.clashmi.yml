@@ -1,0 +1,16 @@
+id: com.nebula.clashmi
+name: Clash Mi
+homepage: https://github.com/KaringX/clashmi
+
+check:
+  type: github_releases
+  repo: KaringX/clashmi
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:clashmi_\d+(?:\.\d+)+_macos_universal\.dmg)$'
+
+version:
+  strip_prefix: v
+  pattern: '^(\d+\.\d+\.\d+)\.'
+
+changelog:
+  url: https://github.com/KaringX/clashmi/releases/tag/{tag}

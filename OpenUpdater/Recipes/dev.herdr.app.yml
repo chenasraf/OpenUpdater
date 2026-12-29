@@ -1,0 +1,8 @@
+id: dev.herdr.app
+name: Herdr
+homepage: https://herdr.dev/
+
+check:
+  type: json
+  url: https://releases.herdr.dev/app/latest.json
+  path: version

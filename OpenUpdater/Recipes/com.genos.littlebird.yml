@@ -1,0 +1,12 @@
+id: com.genos.littlebird
+name: Littlebird
+homepage: https://littlebird.ai/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://downloads.littlebird.ai/{arch}/latest-mac.yml
+  path: version

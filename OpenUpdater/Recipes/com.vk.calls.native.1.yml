@@ -1,0 +1,8 @@
+id: com.vk.calls.native.1
+name: VK Calls
+homepage: https://calls.vk.com/
+
+check:
+  type: yaml
+  url: https://vkcalls-native-ac.vk-apps.com/latest/latest-mac.yml
+  path: version

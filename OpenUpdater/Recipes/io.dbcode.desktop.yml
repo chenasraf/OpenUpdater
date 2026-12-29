@@ -1,0 +1,15 @@
+id: io.dbcode.desktop
+name: DBCode
+homepage: https://dbcode.io/
+
+check:
+  type: github_releases
+  repo: dbcodeio/public
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:DBCode\-\d+(?:\.\d+)+\-arm64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+changelog:
+  url: https://github.com/dbcodeio/public/releases/tag/{tag}

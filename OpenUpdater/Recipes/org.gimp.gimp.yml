@@ -1,0 +1,11 @@
+id: org.gimp.gimp
+name: GIMP
+homepage: https://www.gimp.org/
+
+check:
+  type: json
+  url: https://www.gimp.org/gimp_versions.json
+  path: STABLE.0.macos.[build-id=org.gimp.GIMP_official.{arch}].filename
+
+version:
+  pattern: '^gimp-(\d+(?:\.\d+)+)-'

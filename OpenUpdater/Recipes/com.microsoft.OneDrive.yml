@@ -1,0 +1,8 @@
+id: com.microsoft.OneDrive
+name: OneDrive
+homepage: https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage
+
+check:
+  type: xml
+  url: https://g.live.com/0USSDMC_W5T/StandaloneProductManifest
+  pattern: '<key>CFBundleShortVersionString</key>\s*<string>([0-9.]+)</string>'

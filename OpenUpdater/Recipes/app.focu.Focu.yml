@@ -1,0 +1,15 @@
+id: app.focu.Focu
+name: Focu
+homepage: https://focu.app/
+
+check:
+  type: github_releases
+  repo: focu-app/focu-app
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:Focu_\d+(?:\.\d+)+_aarch64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+changelog:
+  url: https://github.com/focu-app/focu-app/releases/tag/{tag}

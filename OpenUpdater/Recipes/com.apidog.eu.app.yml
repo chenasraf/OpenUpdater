@@ -1,0 +1,12 @@
+id: com.apidog.eu.app
+name: Apidog Europe
+homepage: https://apidog.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://api.eu.apidog.com/api/v1/configs/client-updates/latest/mac{arch}/latest-mac.yml
+  path: version

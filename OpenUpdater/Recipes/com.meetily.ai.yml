@@ -1,0 +1,15 @@
+id: com.meetily.ai
+name: Meetily
+homepage: https://meetily.ai/
+
+check:
+  type: github_releases
+  repo: Zackriya-Solutions/meetily
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:meetily_\d+(?:\.\d+)+_aarch64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+changelog:
+  url: https://github.com/Zackriya-Solutions/meetily/releases/tag/{tag}

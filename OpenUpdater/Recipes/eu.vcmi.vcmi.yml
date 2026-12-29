@@ -1,0 +1,12 @@
+id: eu.vcmi.vcmi
+name: VCMI
+homepage: https://vcmi.eu/
+
+check:
+  type: github_releases
+  repo: vcmi/vcmi
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:VCMI\-macOS\-arm\.dmg|VCMI\-macOS\-intel\.dmg)$'
+
+changelog:
+  url: https://github.com/vcmi/vcmi/releases/tag/{tag}

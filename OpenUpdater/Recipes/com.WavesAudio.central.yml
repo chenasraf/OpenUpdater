@@ -1,0 +1,8 @@
+id: com.WavesAudio.central
+name: Waves Central
+homepage: https://www.waves.com/
+
+check:
+  type: yaml
+  url: https://register.waves.com/Autoupdate/Updates/ByProductId/1/latest-mac.yml
+  path: version

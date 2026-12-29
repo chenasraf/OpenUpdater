@@ -1,0 +1,8 @@
+id: io.github.aandrewme.ytdn
+name: YTDownloader
+homepage: https://github.com/aandrew-me/ytDownloader
+
+check:
+  type: yaml
+  url: https://github.com/aandrew-me/ytDownloader/releases/latest/download/latest-mac.yml
+  path: version

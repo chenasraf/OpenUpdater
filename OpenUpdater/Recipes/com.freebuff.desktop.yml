@@ -1,0 +1,8 @@
+id: com.freebuff.desktop
+name: Freebuff
+homepage: https://freebuff.com/
+
+check:
+  type: yaml
+  url: https://freebuff.com/api/desktop/updates/mac-arm64/latest-mac.yml
+  path: version

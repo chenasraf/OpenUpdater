@@ -1,0 +1,12 @@
+id: eclipse.theia
+name: TheiaIDE
+homepage: https://theia-ide.org/
+
+arch:
+  arm64: -arm
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://download.eclipse.org/theia/ide/latest/macos{arch}/latest-mac.yml
+  path: version

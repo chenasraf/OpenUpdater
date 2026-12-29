@@ -1,0 +1,8 @@
+id: ai.elementlabs.lmstudio
+name: LM Studio
+homepage: https://lmstudio.ai/
+
+check:
+  type: json
+  url: https://versions-prod.lmstudio.ai/update/darwin/arm64/0.0.0
+  path: version

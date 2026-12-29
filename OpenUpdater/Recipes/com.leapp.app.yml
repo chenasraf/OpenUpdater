@@ -1,0 +1,8 @@
+id: com.leapp.app
+name: Leapp
+homepage: https://www.leapp.cloud/
+
+check:
+  type: yaml
+  url: https://asset.noovolari.com/latest/latest-mac.yml
+  path: version

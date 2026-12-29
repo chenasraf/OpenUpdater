@@ -1,0 +1,15 @@
+id: com.cmtrace.open
+name: CMTrace Open
+homepage: https://cmtraceopen.com/
+
+check:
+  type: github_releases
+  repo: adamgell/cmtraceopen
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:CMTrace\.Open_\d+(?:\.\d+)+_aarch64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+changelog:
+  url: https://github.com/adamgell/cmtraceopen/releases/tag/{tag}

@@ -1,0 +1,8 @@
+id: ModrinthApp
+name: Modrinth App
+homepage: https://modrinth.com/
+
+check:
+  type: json
+  url: https://launcher-files.modrinth.com/updates.json
+  path: version

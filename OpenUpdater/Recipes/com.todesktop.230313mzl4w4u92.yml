@@ -1,0 +1,12 @@
+id: com.todesktop.230313mzl4w4u92
+name: Grok Build (Cursor)
+homepage: https://www.cursor.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://api2.cursor.sh/updates/api/update/darwin-{arch}/cursor/0.0.0/stable
+  path: name

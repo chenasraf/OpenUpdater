@@ -1,0 +1,8 @@
+id: com.gingerlabs.bagel
+name: Twobird
+homepage: https://www.twobird.com/
+
+check:
+  type: yaml
+  url: https://dl.twobird.com/latest-mac.yml
+  path: version

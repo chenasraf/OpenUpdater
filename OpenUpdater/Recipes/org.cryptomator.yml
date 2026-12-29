@@ -1,0 +1,8 @@
+id: org.cryptomator
+name: Cryptomator
+homepage: https://cryptomator.org/
+
+check:
+  type: json
+  url: https://api.cryptomator.org/desktop/latest-version.json
+  path: mac

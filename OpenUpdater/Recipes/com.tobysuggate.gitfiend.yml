@@ -1,0 +1,8 @@
+id: com.tobysuggate.gitfiend
+name: GitFiend
+homepage: https://gitfiend.com/
+
+check:
+  type: json
+  url: https://gitfiend.com/app-info
+  path: version

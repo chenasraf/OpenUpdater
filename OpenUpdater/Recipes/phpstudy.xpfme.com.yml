@@ -1,0 +1,8 @@
+id: phpstudy.xpfme.com
+name: FlyEnv
+homepage: https://www.macphpstudy.com/
+
+check:
+  type: yaml
+  url: https://raw.githubusercontent.com/xpf0000/FlyEnv/master/latest-mac.yml
+  path: version

@@ -1,0 +1,12 @@
+id: com.google.drivefs
+name: Google Drive
+homepage: https://www.google.com/drive/
+
+check:
+  type: html
+  url: https://support.google.com/a/answer/7577057?hl=en
+  pattern: '(?i)(?:Windows and macOS|macOS):.{0,70}?Version\s+(\d+\.\d+)'
+
+installed_version:
+  key: CFBundleShortVersionString
+  pattern: '^(\d+\.\d+)'

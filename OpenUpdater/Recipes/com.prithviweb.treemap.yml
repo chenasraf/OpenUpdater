@@ -1,0 +1,8 @@
+id: com.prithviweb.treemap
+name: TreeMap
+homepage: https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer
+
+check:
+  type: yaml
+  url: https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer/releases/latest/download/latest-mac.yml
+  path: version
