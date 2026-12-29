@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: colinlienard/gitlight
-  tag_pattern: '^gitlight\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:GitLight_\d+(?:\.\d+)+_aarch64\.dmg|GitLight_\d+(?:\.\d+)+_x64\.dmg)$'
+  tag_pattern: '^gitlight-v\d+(?:\.\d+)+$'
+  asset_pattern: '^GitLight_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: gitlight-v

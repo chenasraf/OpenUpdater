@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: MiniZinc/MiniZincIDE
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:MiniZincIDE\-\d+(?:\.\d+)+\-aarch64\-apple\-darwin\.dmg|MiniZincIDE\-\d+(?:\.\d+)+\-x86_64\-apple\-darwin\.dmg)$'
+  asset_pattern: '^MiniZincIDE-\d+(?:\.\d+)+-aarch64-apple-darwin\.dmg$'
 
 download:
   url: https://github.com/MiniZinc/MiniZincIDE/releases/download/{tag}/MiniZincIDE-{version}-{arch}-apple-darwin.dmg

@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: Kong/insomnia
   tag_pattern: '^core@\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Insomnia\.Core\-\d+(?:\.\d+)+\.dmg)$'
+  asset_pattern: '^Insomnia\.Core-\d+(?:\.\d+)+\.dmg$'
 
 version:
   strip_prefix: core@

@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: Dygmalab/Bazecor
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Bazecor\-\d+(?:\.\d+)+\-arm64\.dmg|Bazecor\-\d+(?:\.\d+)+\-x64\.dmg)$'
+  asset_pattern: '^Bazecor-\d+(?:\.\d+)+-arm64\.dmg$'
 
 version:
   strip_prefix: v

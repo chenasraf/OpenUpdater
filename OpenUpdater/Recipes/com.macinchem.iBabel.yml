@@ -5,7 +5,7 @@ homepage: https://macinchem.org/ibabel/
 check:
   type: redirect
   url: https://macinchem.org/?sdm_process_download=1&download_id=3339
-  pattern: '/iBabel\-(\d+(?:\.\d+)+)\.zip'
+  pattern: '/iBabel-(\d+(?:\.\d+)+)\.zip(?:[?#]|$)'
 
 download:
   format: zip

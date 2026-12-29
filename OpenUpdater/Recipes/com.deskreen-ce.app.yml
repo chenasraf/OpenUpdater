@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: pavlobu/deskreen
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:deskreen\-ce\-\d+(?:\.\d+)+\-arm64\.dmg|deskreen\-ce\-\d+(?:\.\d+)+\-x64\.dmg)$'
+  asset_pattern: '^deskreen-ce-\d+(?:\.\d+)+-arm64\.dmg$'
 
 version:
   strip_prefix: v

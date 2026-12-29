@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: getagentseal/codeburn
-  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:CodeBurn\-\d+(?:\.\d+)+\-arm64\.dmg|CodeBurn\-\d+(?:\.\d+)+\.dmg)$'
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^CodeBurn-\d+(?:\.\d+)+-arm64\.dmg$'
 
 version:
   strip_prefix: desktop-v

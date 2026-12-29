@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: Zettlr/Zettlr
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Zettlr\-\d+(?:\.\d+)+\-arm64\.dmg|Zettlr\-\d+(?:\.\d+)+\-x64\.dmg)$'
+  asset_pattern: '^Zettlr-\d+(?:\.\d+)+-arm64\.dmg$'
 
 version:
   strip_prefix: v

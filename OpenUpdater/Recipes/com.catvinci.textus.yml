@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: CatVinci-Studio/Textus
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Textus_\d+(?:\.\d+)+_aarch64\.dmg|Textus_\d+(?:\.\d+)+_x64\.dmg)$'
+  asset_pattern: '^Textus_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: v

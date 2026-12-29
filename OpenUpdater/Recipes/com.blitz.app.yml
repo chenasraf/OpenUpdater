@@ -5,7 +5,7 @@ homepage: https://blitz.gg/
 check:
   type: redirect
   url: https://blitz.gg/download/mac
-  pattern: '/Blitz\-universal\-(\d+(?:\.\d+)+)\.dmg'
+  pattern: '/Blitz-universal-(\d+(?:\.\d+)+)\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

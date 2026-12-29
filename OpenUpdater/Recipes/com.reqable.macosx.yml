@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: reqable/reqable-app
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:reqable\-app\-macos\-arm64\.dmg|reqable\-app\-macos\-x86_64\.dmg)$'
+  asset_pattern: '^reqable-app-macos-arm64\.dmg$'
 
 download:
   url: https://github.com/reqable/reqable-app/releases/download/{tag}/reqable-app-macos-{arch}.dmg

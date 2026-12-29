@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: MrKai77/Loop
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Loop\.zip)$'
+  asset_pattern: '^Loop\.zip$'
 
 download:
   url: https://github.com/MrKai77/Loop/releases/download/{tag}/Loop.zip

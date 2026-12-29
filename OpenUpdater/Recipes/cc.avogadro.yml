@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: OpenChemistry/avogadrolibs
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Avogadro2\-\d+(?:\.\d+)+\-Darwin\-arm64\.dmg|Avogadro2\-\d+(?:\.\d+)+\-Darwin\.dmg)$'
+  asset_pattern: '^Avogadro2-\d+(?:\.\d+)+-Darwin-arm64\.dmg$'
 
 download:
   url: https://github.com/OpenChemistry/avogadrolibs/releases/download/{tag}/Avogadro2-{version}-Darwin{arch}.dmg

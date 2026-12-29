@@ -5,8 +5,8 @@ homepage: https://blave.org/
 check:
   type: github_releases
   repo: Blave-TW/blave-agent
-  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Blave\-\d+(?:\.\d+)+\-universal\.dmg)$'
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Blave-\d+(?:\.\d+)+-universal\.dmg$'
 
 version:
   strip_prefix: desktop-v

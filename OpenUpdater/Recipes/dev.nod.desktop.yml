@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: n8n-io/nod
-  tag_pattern: '^nod\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:nod\-arm64\.dmg|nod\-x64\.dmg)$'
+  tag_pattern: '^nod-v\d+(?:\.\d+)+$'
+  asset_pattern: '^nod-arm64\.dmg$'
 
 version:
   strip_prefix: nod-v

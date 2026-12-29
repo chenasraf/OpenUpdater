@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: tw93/Kaku
   tag_pattern: '^V\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Kaku\.dmg)$'
+  asset_pattern: '^Kaku\.dmg$'
 
 version:
   strip_prefix: V

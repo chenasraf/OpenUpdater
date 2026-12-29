@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: jely2002/youtube-dl-gui
-  tag_pattern: '^app\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Open\.Video\.Downloader_\d+(?:\.\d+)+_aarch64\.dmg|Open\.Video\.Downloader_\d+(?:\.\d+)+_x64\.dmg)$'
+  tag_pattern: '^app-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Open\.Video\.Downloader_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: app-v

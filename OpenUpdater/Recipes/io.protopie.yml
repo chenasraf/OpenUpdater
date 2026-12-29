@@ -5,7 +5,7 @@ homepage: https://www.protopie.io/
 check:
   type: redirect
   url: https://download.protopie.io/universal/latest
-  pattern: '/ProtoPie\-(\d+(?:\.\d+)+)\-universal\.dmg'
+  pattern: '/ProtoPie-(\d+(?:\.\d+)+)-universal\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

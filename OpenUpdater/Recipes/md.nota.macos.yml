@@ -8,13 +8,13 @@ arch:
 
 check:
   type: github_releases
-  repo: notaapp
+  repo: notaapp/releases
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Nota\-\d+(?:\.\d+)+\-arm64\-mac\.zip|Nota\-\d+(?:\.\d+)+\-mac\.zip)$'
+  asset_pattern: '^Nota-\d+(?:\.\d+)+-arm64-mac\.zip$'
 
 download:
-  url: https://github.com/notaapp/releases/download/{tag}/Nota-{version}{arch}-mac.zip
+  url: https://github.com/notaapp/releases/releases/download/{tag}/Nota-{version}{arch}-mac.zip
   format: zip
 
 changelog:
-  url: https://github.com/notaapp/releases/tag/{tag}
+  url: https://github.com/notaapp/releases/releases/tag/{tag}

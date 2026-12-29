@@ -9,7 +9,7 @@ arch:
 check:
   type: redirect
   url: https://www.dropbox.com/download?plat=mac&full=1{arch}
-  pattern: '/Dropbox(?:%20| )([0-9]+(?:\.[0-9]+)+)(?:\.arm64)?\.dmg'
+  pattern: '/Dropbox(?:%20| )([0-9]+(?:\.[0-9]+)+)(?:\.arm64)?\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

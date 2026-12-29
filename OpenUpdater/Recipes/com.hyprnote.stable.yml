@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: fastrepl/anarlog
   tag_pattern: '^desktop_v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:anarlog\-macos\-aarch64\.dmg|anarlog\-macos\-x86_64\.dmg)$'
+  asset_pattern: '^anarlog-macos-aarch64\.dmg$'
 
 version:
   strip_prefix: desktop_v

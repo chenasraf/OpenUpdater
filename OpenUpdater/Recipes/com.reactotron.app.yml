@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: infinitered/reactotron
-  tag_pattern: '^reactotron\-app@\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Reactotron\-\d+(?:\.\d+)+\-arm64\-mac\.zip|Reactotron\-\d+(?:\.\d+)+\-mac\.zip)$'
+  tag_pattern: '^reactotron-app@\d+(?:\.\d+)+$'
+  asset_pattern: '^Reactotron-\d+(?:\.\d+)+-arm64-mac\.zip$'
 
 version:
   strip_prefix: reactotron-app@

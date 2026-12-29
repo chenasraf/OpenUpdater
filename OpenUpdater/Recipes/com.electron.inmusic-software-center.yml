@@ -5,7 +5,7 @@ homepage: https://www.airmusictech.com/downloads/
 check:
   type: redirect
   url: https://inmusic.to/ISCMAC
-  pattern: '/inMusic%20Software%20Center\-darwin\-universal\-(\d+(?:\.\d+)+)\.zip'
+  pattern: '/inMusic%20Software%20Center-darwin-universal-(\d+(?:\.\d+)+)\.zip(?:[?#]|$)'
 
 download:
   format: zip

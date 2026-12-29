@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: pawelsalawa/letos
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:letos\-\d+(?:\.\d+)+\-macos\-universal\.dmg)$'
+  asset_pattern: '^letos-\d+(?:\.\d+)+-macos-universal\.dmg$'
 
 download:
   url: https://github.com/pawelsalawa/letos/releases/download/{tag}/letos-{version}-macos-universal.dmg

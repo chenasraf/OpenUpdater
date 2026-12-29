@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: phcode-dev/phoenix-desktop
-  tag_pattern: '^prod\-app\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Phoenix\.Code_\d+(?:\.\d+)+_aarch64\.dmg|Phoenix\.Code_\d+(?:\.\d+)+_x64\.dmg)$'
+  tag_pattern: '^prod-app-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Phoenix\.Code_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: prod-app-v

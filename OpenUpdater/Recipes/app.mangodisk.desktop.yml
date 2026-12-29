@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: harry0703/MangoDisk
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:MangoDisk\-\d+(?:\.\d+)+\-macos\.dmg)$'
+  asset_pattern: '^MangoDisk-\d+(?:\.\d+)+-macos\.dmg$'
 
 version:
   strip_prefix: v

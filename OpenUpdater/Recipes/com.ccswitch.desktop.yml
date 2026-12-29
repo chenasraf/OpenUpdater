@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: farion1231/cc-switch
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:CC\-Switch\-v\d+(?:\.\d+)+\-macOS\.dmg)$'
+  asset_pattern: '^CC-Switch-v\d+(?:\.\d+)+-macOS\.dmg$'
 
 version:
   strip_prefix: v

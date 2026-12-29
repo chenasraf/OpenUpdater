@@ -5,7 +5,7 @@ homepage: https://www.microsoft.com/en-us/edge?form=
 check:
   type: redirect
   url: https://go.microsoft.com/fwlink/?linkid=2192091
-  pattern: '/MicrosoftEdge-([0-9.]+)\.dmg'
+  pattern: '/MicrosoftEdge-(\d+(?:\.\d+)+)\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

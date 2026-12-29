@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: yetone/magpie-releases
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:magpie\-darwin\-arm64\.zip|magpie\-darwin\-amd64\.zip)$'
+  asset_pattern: '^magpie-darwin-arm64\.zip$'
 
 version:
   strip_prefix: v

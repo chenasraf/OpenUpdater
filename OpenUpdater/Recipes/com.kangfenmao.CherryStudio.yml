@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: CherryHQ/cherry-studio
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Cherry\-Studio\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|Cherry\-Studio\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
+  asset_pattern: '^Cherry-Studio-\d+(?:\.\d+)+-mac-arm64\.dmg$'
 
 version:
   strip_prefix: v

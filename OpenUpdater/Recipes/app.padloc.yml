@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: padloc/padloc
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:padloc_\d+(?:\.\d+)+_macos_tauri_aarch64\.dmg|padloc_\d+(?:\.\d+)+_macos_tauri_x86_64\.dmg)$'
+  asset_pattern: '^padloc_\d+(?:\.\d+)+_macos_tauri_aarch64\.dmg$'
 
 version:
   strip_prefix: v

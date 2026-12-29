@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: voideditor/binaries
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Void\.arm64\.\d+(?:\.\d+)+\.dmg|Void\.x64\.\d+(?:\.\d+)+\.dmg)$'
+  asset_pattern: '^Void\.arm64\.\d+(?:\.\d+)+\.dmg$'
 
 download:
   url: https://github.com/voideditor/binaries/releases/download/{tag}/Void.{arch}.{version}.dmg

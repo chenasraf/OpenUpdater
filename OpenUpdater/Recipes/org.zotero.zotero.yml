@@ -5,7 +5,7 @@ homepage: https://www.zotero.org/
 check:
   type: redirect
   url: https://www.zotero.org/download/client/dl?channel=release&platform=mac
-  pattern: '/Zotero-([0-9.]+)\.dmg'
+  pattern: '/Zotero-(\d+(?:\.\d+)+)\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

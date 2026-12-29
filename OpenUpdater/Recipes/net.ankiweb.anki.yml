@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: ankitects/anki
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:anki\-\d+(?:\.\d+)+\-mac\-apple\.dmg|anki\-\d+(?:\.\d+)+\-mac\-intel\.dmg)$'
+  asset_pattern: '^anki-\d+(?:\.\d+)+-mac-apple\.dmg$'
 
 download:
   url: https://github.com/ankitects/anki/releases/download/{tag}/anki-{version}-mac-{arch}.dmg

@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: freelensapp/freelens
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Freelens\-\d+(?:\.\d+)+\-macos\-arm64\.dmg|Freelens\-\d+(?:\.\d+)+\-macos\-amd64\.dmg)$'
+  asset_pattern: '^Freelens-\d+(?:\.\d+)+-macos-arm64\.dmg$'
 
 version:
   strip_prefix: v

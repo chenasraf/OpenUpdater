@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: QIDITECH/QIDIStudio
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:QIDIStudio_v0\d+(?:\.\d+)+_MacOS_universal\.dmg)$'
+  asset_pattern: '^QIDIStudio_v0\d+(?:\.\d+)+_MacOS_universal\.dmg$'
 
 version:
   strip_prefix: v

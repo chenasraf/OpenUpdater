@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: ParadevAI/Paradev
-  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Paradev\-arm64\.dmg|Paradev\-x64\.dmg)$'
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Paradev-arm64\.dmg$'
 
 version:
   strip_prefix: desktop-v

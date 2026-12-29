@@ -5,8 +5,8 @@ homepage: https://cline.bot/
 check:
   type: github_releases
   repo: cline/cline
-  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Cline_\d+(?:\.\d+)+_universal\.dmg)$'
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Cline_\d+(?:\.\d+)+_universal\.dmg$'
 
 version:
   strip_prefix: desktop-v

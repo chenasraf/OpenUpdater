@@ -9,8 +9,8 @@ arch:
 check:
   type: github_releases
   repo: block/buzz
-  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Buzz_\d+(?:\.\d+)+_aarch64\.dmg|Buzz_\d+(?:\.\d+)+_x64\.dmg)$'
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Buzz_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: desktop-v

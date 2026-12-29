@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: cars10/elasticvue
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:elasticvue_\d+(?:\.\d+)+_aarch64\.dmg|elasticvue_\d+(?:\.\d+)+_x64\.dmg)$'
+  asset_pattern: '^elasticvue_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: v

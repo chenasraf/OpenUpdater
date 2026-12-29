@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: rowboatlabs/rowboat
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Rowboat\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|Rowboat\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+  asset_pattern: '^Rowboat-darwin-arm64-\d+(?:\.\d+)+\.zip$'
 
 version:
   strip_prefix: v

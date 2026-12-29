@@ -5,7 +5,7 @@ homepage: https://desktop.telegram.org/
 check:
   type: redirect
   url: https://telegram.org/dl/desktop/mac
-  pattern: '/td-setup-mac-([0-9.]+)\.dmg'
+  pattern: '/td-setup-mac-(\d+(?:\.\d+)+)\.dmg(?:[?#]|$)'
 
 download:
   format: dmg

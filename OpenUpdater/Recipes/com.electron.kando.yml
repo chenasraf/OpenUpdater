@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: kando-menu/kando
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Kando\-\d+(?:\.\d+)+\-arm64\.dmg|Kando\-\d+(?:\.\d+)+\-x64\.dmg)$'
+  asset_pattern: '^Kando-\d+(?:\.\d+)+-arm64\.dmg$'
 
 version:
   strip_prefix: v

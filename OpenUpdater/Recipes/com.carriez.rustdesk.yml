@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: rustdesk/rustdesk
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:rustdesk\-\d+(?:\.\d+)+\-aarch64\.dmg|rustdesk\-\d+(?:\.\d+)+\-x86_64\.dmg)$'
+  asset_pattern: '^rustdesk-\d+(?:\.\d+)+-aarch64\.dmg$'
 
 download:
   url: https://github.com/rustdesk/rustdesk/releases/download/{tag}/rustdesk-{version}-{arch}.dmg

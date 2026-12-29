@@ -5,8 +5,8 @@ homepage: https://vrc-get.anatawa12.com/alcom
 check:
   type: github_releases
   repo: vrc-get/vrc-get
-  tag_pattern: '^gui\-v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:ALCOM\-\d+(?:\.\d+)+\-universal\.dmg)$'
+  tag_pattern: '^gui-v\d+(?:\.\d+)+$'
+  asset_pattern: '^ALCOM-\d+(?:\.\d+)+-universal\.dmg$'
 
 version:
   strip_prefix: gui-v

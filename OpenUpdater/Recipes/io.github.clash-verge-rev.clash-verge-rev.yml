@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: clash-verge-rev/clash-verge-rev
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Clash\.Verge_\d+(?:\.\d+)+_aarch64\.dmg|Clash\.Verge_\d+(?:\.\d+)+_x64\.dmg)$'
+  asset_pattern: '^Clash\.Verge_\d+(?:\.\d+)+_aarch64\.dmg$'
 
 version:
   strip_prefix: v

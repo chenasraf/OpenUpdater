@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: dyad-sh/dyad
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:dyad\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|dyad\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+  asset_pattern: '^dyad-darwin-arm64-\d+(?:\.\d+)+\.zip$'
 
 version:
   strip_prefix: v

@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: laurent22/joplin
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Joplin\-\d+(?:\.\d+)+\-arm64\.zip|Joplin\-\d+(?:\.\d+)+\-mac\.zip)$'
+  asset_pattern: '^Joplin-\d+(?:\.\d+)+-arm64\.zip$'
 
 version:
   strip_prefix: v

@@ -6,7 +6,7 @@ check:
   type: github_releases
   repo: xemu-project/xemu
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:xemu\-\d+(?:\.\d+)+\-macos\-universal\.zip)$'
+  asset_pattern: '^xemu-\d+(?:\.\d+)+-macos-universal\.zip$'
 
 version:
   strip_prefix: v

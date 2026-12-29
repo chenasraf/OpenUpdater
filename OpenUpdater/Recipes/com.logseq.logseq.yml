@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: logseq/logseq
   tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Logseq\-darwin\-arm64\-\d+(?:\.\d+)+\.dmg|Logseq\-darwin\-x64\-\d+(?:\.\d+)+\.dmg)$'
+  asset_pattern: '^Logseq-darwin-arm64-\d+(?:\.\d+)+\.dmg$'
 
 download:
   url: https://github.com/logseq/logseq/releases/download/{tag}/Logseq-darwin-{arch}-{version}.dmg

@@ -9,8 +9,8 @@ arch:
 check:
   type: html
   url: https://antigravity.google/download/
-  pattern: 'https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/(\d+(?:\.\d+)+)-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg'
-  download_pattern: '(https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/[0-9.]+-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg)'
+  pattern: 'https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/(\d+(?:\.\d+)+)-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg(?=["\s]|$)'
+  download_pattern: '(https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/\d+(?:\.\d+)+-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg)(?=["\s]|$)'
 
 download:
   format: dmg

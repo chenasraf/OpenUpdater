@@ -10,7 +10,7 @@ check:
   type: github_releases
   repo: electron/fiddle
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Electron\.Fiddle\-darwin\-arm64\-\d+(?:\.\d+)+\.zip|Electron\.Fiddle\-darwin\-x64\-\d+(?:\.\d+)+\.zip)$'
+  asset_pattern: '^Electron\.Fiddle-darwin-arm64-\d+(?:\.\d+)+\.zip$'
 
 version:
   strip_prefix: v
