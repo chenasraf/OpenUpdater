@@ -1,5 +1,5 @@
 {
-  "hash": "b8168972da27e40ca7e852fb7b98d68098affb873ec21589766f6e7b18f000f4",
+  "hash": "0012237b36f9f98954068819dc7f07991b520e63ac38b6bcb4c98ebd0b320f9e",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -495,6 +495,11 @@
       "file": "de.clipgrab.ClipGrab.yml",
       "minApp": "0.0.0",
       "sha": "9f214865796ffd08d4fb22fca5c3b471f3009c6ef60f18008db71a18af181d49"
+    },
+    {
+      "file": "dev.archyne.app.yml",
+      "minApp": "0.0.0",
+      "sha": "0e6c8513033fba9b0c6d264effb5619696c75c931c1ca593a7ee00a5fb403e0f"
     },
     {
       "file": "dev.fka.textream.yml",
