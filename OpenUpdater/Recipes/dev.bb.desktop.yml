@@ -1,0 +1,15 @@
+id: dev.bb.desktop
+name: bb
+homepage: https://getbb.app/
+
+check:
+  type: github_releases
+  repo: get-bb/bb
+  tag_pattern: '^desktop\-v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:bb\-\d+(?:\.\d+)+\-arm64\.dmg)$'
+
+version:
+  strip_prefix: desktop-v
+
+changelog:
+  url: https://github.com/get-bb/bb/releases/tag/{tag}

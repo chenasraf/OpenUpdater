@@ -1,0 +1,8 @@
+id: com.frontapp.Front
+name: Front
+homepage: https://front.com/
+
+check:
+  type: yaml
+  url: https://dl.frontapp.com/desktop/updates/latest/mac/latest-mac.yml
+  path: version

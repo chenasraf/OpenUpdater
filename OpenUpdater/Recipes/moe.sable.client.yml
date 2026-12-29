@@ -1,0 +1,8 @@
+id: moe.sable.client
+name: Sable
+homepage: https://sable.moe/
+
+check:
+  type: yaml
+  url: https://git.sable.moe/SableClient/sable-next/releases/download/latest/latest-mac.yml
+  path: version

@@ -1,0 +1,15 @@
+id: com.lightricks.ltx-desktop
+name: LTX Desktop
+homepage: https://ltx.io/ltx-desktop
+
+check:
+  type: github_releases
+  repo: Lightricks/LTX-Desktop
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^(?:LTX\-Desktop\-arm64\.dmg)$'
+
+version:
+  strip_prefix: v
+
+changelog:
+  url: https://github.com/Lightricks/LTX-Desktop/releases/tag/{tag}

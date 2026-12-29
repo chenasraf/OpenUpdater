@@ -1,0 +1,8 @@
+id: com.electron.replit
+name: Replit
+homepage: https://replit.com/
+
+check:
+  type: yaml
+  url: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/latest-mac.yml
+  path: version

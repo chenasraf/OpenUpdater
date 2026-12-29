@@ -1,0 +1,8 @@
+id: ai.mistral.lechat.desktop
+name: Mistral Vibe
+homepage: https://mistral.ai/products/vibe/
+
+check:
+  type: yaml
+  url: https://storage.googleapis.com/mistralai-ci-desktop-app/latest-mac.yml
+  path: version

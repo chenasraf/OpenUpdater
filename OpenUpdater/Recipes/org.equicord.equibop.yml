@@ -1,0 +1,8 @@
+id: org.equicord.equibop
+name: Equibop
+homepage: https://github.com/Equicord/Equibop
+
+check:
+  type: yaml
+  url: https://github.com/Equicord/Equibop/releases/latest/download/latest-mac.yml
+  path: version

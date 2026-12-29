@@ -1,0 +1,8 @@
+id: com.fing.app
+name: Fing Desktop
+homepage: https://www.fing.com/desktop/
+
+check:
+  type: yaml
+  url: https://get.fing.com/fing-desktop-releases/mac/latest-mac.yml
+  path: version

@@ -1,0 +1,11 @@
+id: com.plexapp.plexmediaserver
+name: Plex Media Server
+homepage: https://www.plex.tv/
+
+check:
+  type: json
+  url: https://plex.tv/api/downloads/5.json
+  path: computer.MacOS.version
+
+version:
+  pattern: '^(\d+\.\d+\.\d+)'

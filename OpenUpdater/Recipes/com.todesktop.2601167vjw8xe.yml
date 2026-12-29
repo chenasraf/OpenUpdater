@@ -1,0 +1,8 @@
+id: com.todesktop.2601167vjw8xe
+name: Paper
+homepage: https://paper.design/
+
+check:
+  type: yaml
+  url: https://download.todesktop.com/2601167vjw8xe/latest-mac.yml
+  path: version

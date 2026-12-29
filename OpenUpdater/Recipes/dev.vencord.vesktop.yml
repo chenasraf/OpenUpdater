@@ -1,0 +1,8 @@
+id: dev.vencord.vesktop
+name: Vesktop
+homepage: https://github.com/Vencord/Vesktop
+
+check:
+  type: yaml
+  url: https://github.com/Vencord/Vesktop/releases/latest/download/latest-mac.yml
+  path: version

@@ -1,0 +1,8 @@
+id: com.pfn.plamo-translation
+name: PLaMo Translate
+homepage: https://translate.preferredai.jp/
+
+check:
+  type: yaml
+  url: https://storage.googleapis.com/plamo-translate-web-downloads-prd/desktop/latest-mac.yml
+  path: version

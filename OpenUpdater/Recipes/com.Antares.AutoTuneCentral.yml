@@ -1,0 +1,8 @@
+id: com.Antares.AutoTuneCentral
+name: Auto-Tune Central
+homepage: https://www.antarestech.com/
+
+check:
+  type: yaml
+  url: https://antares.sfo2.digitaloceanspaces.com/auto-tune-central/auto-update/mac/latest-mac.yml
+  path: version

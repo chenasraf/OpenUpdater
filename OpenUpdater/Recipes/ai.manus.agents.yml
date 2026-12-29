@@ -1,0 +1,8 @@
+id: ai.manus.agents
+name: Cue
+homepage: https://cue.im/
+
+check:
+  type: yaml
+  url: https://download.cue.im/latest-mac.yml
+  path: version

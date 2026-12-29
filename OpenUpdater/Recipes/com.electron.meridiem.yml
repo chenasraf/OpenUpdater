@@ -1,0 +1,8 @@
+id: com.electron.meridiem
+name: Meridiem
+homepage: https://meridiem.markwhen.com/
+
+check:
+  type: json
+  url: https://storage.googleapis.com/markwhen_binaries/Meridiem/darwin/arm64/RELEASES.json
+  path: currentRelease

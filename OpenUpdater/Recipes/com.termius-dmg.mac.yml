@@ -1,0 +1,8 @@
+id: com.termius-dmg.mac
+name: Termius
+homepage: https://www.termius.com/
+
+check:
+  type: yaml
+  url: https://autoupdate.termius.com/mac/latest-mac.yml
+  path: version

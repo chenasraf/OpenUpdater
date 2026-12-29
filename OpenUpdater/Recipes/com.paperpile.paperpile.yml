@@ -1,0 +1,8 @@
+id: com.paperpile.paperpile
+name: Paperpile
+homepage: https://paperpile.com/word-plugin/
+
+check:
+  type: yaml
+  url: https://paperpile-desktop.s3.amazonaws.com/production/latest-mac.yml
+  path: version

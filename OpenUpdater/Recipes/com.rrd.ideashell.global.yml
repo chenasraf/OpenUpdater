@@ -1,0 +1,8 @@
+id: com.rrd.ideashell.global
+name: ideaShell
+homepage: https://ideashell.com/
+
+check:
+  type: json
+  url: https://static.ideashell.com/desktop/stable/darwin/arm64/RELEASES.json
+  path: currentRelease

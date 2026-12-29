@@ -1,0 +1,8 @@
+id: tight.studio
+name: Tight Studio
+homepage: https://tight.studio/
+
+check:
+  type: yaml
+  url: https://downloads.tight.studio/latest-mac.yml
+  path: version

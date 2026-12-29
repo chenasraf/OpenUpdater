@@ -1,0 +1,8 @@
+id: com.streamlabs.slobs
+name: Streamlabs Desktop
+homepage: https://streamlabs.com/
+
+check:
+  type: yaml
+  url: https://slobs-cdn.streamlabs.com/desktop-latest-mac.yml
+  path: version

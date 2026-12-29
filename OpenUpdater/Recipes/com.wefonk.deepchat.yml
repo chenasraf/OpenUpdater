@@ -1,0 +1,8 @@
+id: com.wefonk.deepchat
+name: DeepChat
+homepage: https://deepchat.thinkinai.xyz/
+
+check:
+  type: yaml
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/latest/download/latest-mac.yml
+  path: version
