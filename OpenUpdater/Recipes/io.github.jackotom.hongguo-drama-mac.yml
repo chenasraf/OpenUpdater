@@ -1,0 +1,16 @@
+id: io.github.jackotom.hongguo-drama-mac
+name: 红果短剧
+homepage: https://github.com/jackotom/hongguo-drama
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/jackotom/hongguo-drama/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/jackotom/hongguo-drama/releases/latest/download/hongguo-downloader-{version}-mac-{arch}.zip
+  format: zip

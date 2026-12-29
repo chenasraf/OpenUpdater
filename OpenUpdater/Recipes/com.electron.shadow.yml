@@ -1,0 +1,16 @@
+id: com.electron.shadow
+name: Shadow
+homepage: https://shadow.tech/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://update.shadow.tech/launcher/prod/mac/{arch}/latest-mac.yml
+  path: version
+
+download:
+  url: https://update.shadow.tech/launcher/prod/mac/{arch}/ShadowPC-{version}.dmg
+  format: dmg

@@ -1,0 +1,16 @@
+id: com.gitbutler.app
+name: GitButler
+homepage: https://gitbutler.com/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://app.gitbutler.com/releases/release/darwin-{arch}/0.0.0
+  path: version
+  download_path: url
+
+download:
+  format: tar

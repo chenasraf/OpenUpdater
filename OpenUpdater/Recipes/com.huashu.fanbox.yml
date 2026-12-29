@@ -1,0 +1,16 @@
+id: com.huashu.fanbox
+name: FanBox
+homepage: https://github.com/alchaincyf/fanbox
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/alchaincyf/fanbox/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/alchaincyf/fanbox/releases/latest/download/FanBox-{version}-{arch}.zip
+  format: zip

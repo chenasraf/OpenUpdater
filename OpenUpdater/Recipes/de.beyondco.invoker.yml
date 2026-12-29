@@ -1,0 +1,16 @@
+id: de.beyondco.invoker
+name: Invoker
+homepage: https://invoker.dev/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://invokerdev.fra1.digitaloceanspaces.com/invoker/latest-mac.yml
+  path: version
+
+download:
+  url: https://invokerdev.fra1.digitaloceanspaces.com/invoker/Invoker-{version}{arch}.dmg
+  format: dmg

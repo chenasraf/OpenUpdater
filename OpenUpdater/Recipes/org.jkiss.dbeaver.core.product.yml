@@ -1,0 +1,16 @@
+id: org.jkiss.dbeaver.core.product
+name: DBeaver Community Edition
+homepage: https://dbeaver.io/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: xml
+  url: https://dbeaver.io/product/dbeaver-ce-version.xml
+  pattern: '<number>\s*(\d+(?:\.\d+)+)\s*</number>'
+
+download:
+  url: https://dbeaver.io/files/{version}/dbeaver-ce-{version}-macos-{arch}.dmg
+  format: dmg

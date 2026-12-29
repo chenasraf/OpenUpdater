@@ -1,0 +1,12 @@
+id: com.focusatwill.desktop
+name: Focus@Will
+homepage: https://www.focusatwill.com/
+
+check:
+  type: yaml
+  url: https://faw-desktop.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://faw-desktop.s3.amazonaws.com/focusatwill-{version}-universal.dmg
+  format: dmg

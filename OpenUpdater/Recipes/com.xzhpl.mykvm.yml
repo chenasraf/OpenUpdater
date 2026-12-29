@@ -1,0 +1,16 @@
+id: com.xzhpl.mykvm
+name: mykvm
+homepage: https://github.com/XxMinor/mykvm
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://github.com/XxMinor/mykvm/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

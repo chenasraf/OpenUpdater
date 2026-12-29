@@ -1,0 +1,16 @@
+id: com.electron.voiden
+name: Voiden
+homepage: https://voiden.md/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/{arch}/Voiden-darwin-{arch}-{version}.zip
+  format: zip

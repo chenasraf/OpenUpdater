@@ -1,0 +1,12 @@
+id: com.slidepad.slidepad
+name: Slidepad
+homepage: https://slidepad.app/
+
+check:
+  type: json
+  url: https://slidepad.app/release/0.0.1.json
+  path: version
+  download_path: url
+
+download:
+  format: zip

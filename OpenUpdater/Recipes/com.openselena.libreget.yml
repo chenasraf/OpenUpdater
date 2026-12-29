@@ -1,0 +1,16 @@
+id: com.openselena.libreget
+name: LibreGet
+homepage: https://github.com/OpenSelena/libreget
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://github.com/OpenSelena/libreget/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

@@ -1,0 +1,16 @@
+id: com.postmanlabs.mac
+name: Postman
+homepage: https://www.postman.com/
+
+arch:
+  arm64: osx_arm64
+  x86_64: osx64
+
+check:
+  type: json
+  url: https://dl.pstmn.io/api/version/latest?platform={arch}&channel=stable
+  path: version
+
+download:
+  url: https://dl.pstmn.io/download/version/{version}/{arch}
+  format: zip

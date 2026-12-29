@@ -1,0 +1,12 @@
+id: com.islide.islidetools
+name: iSlide
+homepage: https://www.islide.cc/
+
+check:
+  type: yaml
+  url: https://static.islide.cc/site/product/package/dmg/latest-mac.yml
+  path: version
+
+download:
+  url: https://static.islide.cc/site/product/package/dmg/iSlide-{version}.dmg
+  format: dmg

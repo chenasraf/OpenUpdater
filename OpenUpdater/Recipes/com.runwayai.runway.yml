@@ -1,0 +1,12 @@
+id: com.runwayai.runway
+name: Runway
+homepage: https://runwayml.com/
+
+check:
+  type: yaml
+  url: https://runway-releases.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://runway-releases.s3.amazonaws.com/Runway-{version}.dmg
+  format: dmg

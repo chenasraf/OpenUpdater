@@ -1,0 +1,11 @@
+id: net.galliumdigital.Modern-CSV
+name: Modern CSV
+homepage: https://www.moderncsv.com/
+
+check:
+  type: redirect
+  url: https://www.moderncsv.com/download-mac
+  pattern: '/ModernCSV\-Mac\-v(\d+(?:\.\d+)+)\.dmg'
+
+download:
+  format: dmg

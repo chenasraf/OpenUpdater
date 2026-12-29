@@ -1,0 +1,12 @@
+id: me.proton.pass.electron
+name: Proton Pass
+homepage: https://proton.me/pass
+
+check:
+  type: json
+  url: https://proton.me/download/pass/macos/version.json
+  path: Releases.[CategoryName=Stable].Version
+  download_path: Releases.[CategoryName=Stable].File.0.Url
+
+download:
+  format: dmg

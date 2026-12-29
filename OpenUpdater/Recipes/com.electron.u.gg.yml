@@ -1,0 +1,12 @@
+id: com.electron.u.gg
+name: U GG
+homepage: https://u.gg/
+
+check:
+  type: yaml
+  url: https://static.bigbrain.gg/electron-app-lol/latest-mac.yml
+  path: version
+
+download:
+  url: https://static.bigbrain.gg/electron-app-lol/U.GG-{version}.dmg
+  format: dmg

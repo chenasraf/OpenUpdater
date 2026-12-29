@@ -1,0 +1,18 @@
+id: com.jetbrains.CLion
+name: CLion
+homepage: https://www.jetbrains.com/clion/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=CL&latest=true&type=release
+  path: CL.0.version
+  download_path: CL.0.downloads.{arch}.link
+
+download:
+  format: dmg

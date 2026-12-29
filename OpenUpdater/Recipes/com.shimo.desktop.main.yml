@@ -1,0 +1,16 @@
+id: com.shimo.desktop.main
+name: Shimonote
+homepage: https://shimo.im/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://as.smvm.cn/panther/shimo/release/darwin/{arch}/shimo-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

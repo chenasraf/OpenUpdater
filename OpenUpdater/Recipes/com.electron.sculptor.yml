@@ -1,0 +1,16 @@
+id: com.electron.sculptor
+name: Sculptor
+homepage: https://imbue.com/sculptor/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://imbue-sculptor-releases.s3.us-west-2.amazonaws.com/sculptor/zip/darwin/{arch}/latest-mac.yml
+  path: version
+
+download:
+  url: https://imbue-sculptor-releases.s3.us-west-2.amazonaws.com/sculptor/zip/darwin/{arch}/Sculptor-darwin-{arch}-{version}.zip
+  format: zip

@@ -1,0 +1,12 @@
+id: com.amazon.kiro.crew
+name: Kiro Crew
+homepage: https://kiro.dev/docs/crew/
+
+check:
+  type: yaml
+  url: https://updates.crew.kiro.dev/feed/stable/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.crew.kiro.dev/desktop/stable/{version}/KiroCrew.dmg
+  format: dmg

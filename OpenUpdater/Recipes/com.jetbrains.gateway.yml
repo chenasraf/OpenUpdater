@@ -1,0 +1,16 @@
+id: com.jetbrains.gateway
+name: JetBrains Gateway
+homepage: https://www.jetbrains.com/remote-development/gateway/
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=GW&latest=true&type=release
+  path: GW.0.version
+  download_path: GW.0.downloads.{arch}.link
+
+download:
+  format: dmg

@@ -1,0 +1,12 @@
+id: com.shadowfax.niftyman
+name: Niftyman
+homepage: https://shadowfax.app/niftyman
+
+check:
+  type: yaml
+  url: https://notion-menubar-updates.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://notion-menubar-updates.s3.amazonaws.com/Niftyman-{version}.dmg
+  format: dmg

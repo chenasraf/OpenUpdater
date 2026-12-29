@@ -1,0 +1,12 @@
+id: com.empoche.app
+name: Empoche
+homepage: https://empoche.com/
+
+check:
+  type: yaml
+  url: https://empoche-desktop.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://empoche-desktop.s3.amazonaws.com/Empoche-{version}-mac.zip
+  format: zip

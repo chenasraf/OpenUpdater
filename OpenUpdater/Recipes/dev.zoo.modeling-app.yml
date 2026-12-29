@@ -1,0 +1,16 @@
+id: dev.zoo.modeling-app
+name: Zoo Design Studio
+homepage: https://zoo.dev/design-studio
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://dl.zoo.dev/releases/modeling-app/latest-mac.yml
+  path: version
+
+download:
+  url: https://dl.zoo.dev/releases/modeling-app/Zoo%20Design%20Studio-{version}-{arch}-mac.zip
+  format: zip

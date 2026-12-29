@@ -1,0 +1,12 @@
+id: com.fitbit.os.simulator
+name: Fitbit OS Simulator
+homepage: https://dev.fitbit.com/
+
+check:
+  type: yaml
+  url: https://simulator-updates.fitbit.com/stable-mac.yml
+  path: version
+
+download:
+  url: https://simulator-updates.fitbit.com/Fitbit%20OS%20Simulator-stable-{version}.dmg
+  format: dmg

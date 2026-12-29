@@ -1,0 +1,12 @@
+id: Vernier.GraphicalAnalysis
+name: Vernier Graphical Analysis
+homepage: https://www.vernier.com/product/graphical-analysis/
+
+check:
+  type: yaml
+  url: https://software-releases.graphicalanalysis.com/ga/mac/release/release-mac.yml
+  path: version
+
+download:
+  url: https://software-releases.graphicalanalysis.com/ga/mac/release/Vernier-Graphical-Analysis-{version}.zip
+  format: zip

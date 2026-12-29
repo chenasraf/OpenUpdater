@@ -1,0 +1,16 @@
+id: com.mongodb.compass
+name: MongoDB Compass
+homepage: https://www.mongodb.com/products/compass
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://info-mongodb-com.s3.amazonaws.com/com-download-center/compass.json
+  path: versions.[version~(Stable)]._id
+  download_path: versions.[version~(Stable)].platform.[os=darwin,arch={arch}].download_link
+
+download:
+  format: dmg

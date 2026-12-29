@@ -1,0 +1,12 @@
+id: Vernier.SpectralAnalysis
+name: Vernier Spectral Analysis
+homepage: https://www.vernier.com/product/spectral-analysis/
+
+check:
+  type: yaml
+  url: https://software-releases.graphicalanalysis.com/sa/mac/release/release-mac.yml
+  path: version
+
+download:
+  url: https://software-releases.graphicalanalysis.com/sa/mac/release/Vernier-Spectral-Analysis-{version}.dmg
+  format: dmg

@@ -1,0 +1,17 @@
+id: org.pgadmin.pgadmin4
+name: pgAdmin 4
+homepage: https://www.pgadmin.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: html
+  url: https://www.pgadmin.org/download/pgadmin-4-macos/
+  pattern: '/pgadmin4/v?(\d+(?:\.\d+)+)/macos/'
+  select: latest
+
+download:
+  url: https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v{version}/macos/pgadmin4-{version}-{arch}.dmg
+  format: dmg

@@ -1,0 +1,18 @@
+id: com.jetbrains.rubymine
+name: RubyMine
+homepage: https://www.jetbrains.com/ruby/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=RM&latest=true&type=release
+  path: RM.0.version
+  download_path: RM.0.downloads.{arch}.link
+
+download:
+  format: dmg
