@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: OWASP/threat-dragon
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Threat\-Dragon\-ng\-\d+(?:\.\d+)+\-arm64\.dmg|Threat\-Dragon\-ng\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/OWASP/threat-dragon/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/OWASP/threat-dragon/releases/download/{tag}/Threat-Dragon-ng-{version}{arch}.dmg
+  url: https://github.com/OWASP/threat-dragon/releases/download/v{version}/Threat-Dragon-ng-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/OWASP/threat-dragon/releases/tag/{tag}
+  url: https://github.com/OWASP/threat-dragon/releases/tag/v{version}

@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: stashpad/sp-desktop-release
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Stashpad\-\d+(?:\.\d+)+\-arm64\.dmg|Stashpad\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/stashpad/sp-desktop-release/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/stashpad/sp-desktop-release/releases/download/{tag}/Stashpad-{version}{arch}.dmg
+  url: https://github.com/stashpad/sp-desktop-release/releases/download/v{version}/Stashpad-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/stashpad/sp-desktop-release/releases/tag/{tag}
+  url: https://github.com/stashpad/sp-desktop-release/releases/tag/v{version}

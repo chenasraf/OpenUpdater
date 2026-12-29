@@ -3,17 +3,13 @@ name: p2p.kiwi
 homepage: https://p2p.kiwi/
 
 check:
-  type: github_releases
-  repo: dont-be-evil-company/p2p.kiwi
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:p2p\-kiwi_universal\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/{tag}/p2p-kiwi_universal.dmg
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v{version}/p2p-kiwi_universal.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/tag/{tag}
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/tag/v{version}

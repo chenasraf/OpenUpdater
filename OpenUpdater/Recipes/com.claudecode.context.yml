@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: matt1398/claude-devtools
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:claude\-devtools\-\d+(?:\.\d+)+\-arm64\.dmg|claude\-devtools\-\d+(?:\.\d+)+\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/matt1398/claude-devtools/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/matt1398/claude-devtools/releases/download/{tag}/claude-devtools-{version}-{arch}.dmg
+  url: https://github.com/matt1398/claude-devtools/releases/download/v{version}/claude-devtools-{version}-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/matt1398/claude-devtools/releases/tag/{tag}
+  url: https://github.com/matt1398/claude-devtools/releases/tag/v{version}

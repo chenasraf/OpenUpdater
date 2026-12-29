@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: UsefulSoftwareCo/executor
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:executor\-desktop\-mac\-arm64\.dmg|executor\-desktop\-mac\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/UsefulSoftwareCo/executor/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/UsefulSoftwareCo/executor/releases/download/{tag}/executor-desktop-mac-{arch}.dmg
+  url: https://github.com/UsefulSoftwareCo/executor/releases/download/v{version}/executor-desktop-mac-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/UsefulSoftwareCo/executor/releases/tag/{tag}
+  url: https://github.com/UsefulSoftwareCo/executor/releases/tag/v{version}

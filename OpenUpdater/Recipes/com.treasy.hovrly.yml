@@ -3,17 +3,13 @@ name: Hovrly
 homepage: https://hovrly.com/
 
 check:
-  type: github_releases
-  repo: tarutin/hovrly
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Hovrly\-\d+(?:\.\d+)+\-universal\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/tarutin/hovrly/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/tarutin/hovrly/releases/download/{tag}/Hovrly-{version}-universal.dmg
+  url: https://github.com/tarutin/hovrly/releases/download/v{version}/Hovrly-{version}-universal.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/tarutin/hovrly/releases/tag/{tag}
+  url: https://github.com/tarutin/hovrly/releases/tag/v{version}

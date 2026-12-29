@@ -3,17 +3,13 @@ name: Simplenote
 homepage: https://github.com/Automattic/simplenote-electron
 
 check:
-  type: github_releases
-  repo: Automattic/simplenote-electron
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Simplenote\-macOS\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/Automattic/simplenote-electron/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/Automattic/simplenote-electron/releases/download/{tag}/Simplenote-macOS-{version}.dmg
+  url: https://github.com/Automattic/simplenote-electron/releases/download/v{version}/Simplenote-macOS-{version}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/Automattic/simplenote-electron/releases/tag/{tag}
+  url: https://github.com/Automattic/simplenote-electron/releases/tag/v{version}

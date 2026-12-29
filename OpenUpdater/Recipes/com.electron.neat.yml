@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: neat-run/activity-feed-public
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Neat\-\d+(?:\.\d+)+\-arm64\.dmg|Neat\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/neat-run/activity-feed-public/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/neat-run/activity-feed-public/releases/download/{tag}/Neat-{version}{arch}.dmg
+  url: https://github.com/neat-run/activity-feed-public/releases/download/v{version}/Neat-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/neat-run/activity-feed-public/releases/tag/{tag}
+  url: https://github.com/neat-run/activity-feed-public/releases/tag/v{version}

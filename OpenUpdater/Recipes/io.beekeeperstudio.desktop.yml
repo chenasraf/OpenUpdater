@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: beekeeper-studio/beekeeper-studio
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Beekeeper\-Studio\-\d+(?:\.\d+)+\-arm64\.dmg|Beekeeper\-Studio\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/{tag}/Beekeeper-Studio-{version}{arch}.dmg
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v{version}/Beekeeper-Studio-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/{tag}
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v{version}

@@ -3,14 +3,13 @@ name: Rocket.Chat
 homepage: https://rocket.chat/
 
 check:
-  type: github_releases
-  repo: RocketChat/Rocket.Chat.Electron
-  tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:rocketchat\-\d+(?:\.\d+)+\-mac\.dmg)$'
+  type: yaml
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/{tag}/rocketchat-{version}-mac.dmg
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/{version}/rocketchat-{version}-mac.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/{tag}
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/{version}

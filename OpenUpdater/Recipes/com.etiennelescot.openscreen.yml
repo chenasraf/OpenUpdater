@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: getopenscreen/openscreen
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Openscreen\-Mac\-arm64\-\d+(?:\.\d+)+\.zip|Openscreen\-Mac\-x64\-\d+(?:\.\d+)+\.zip)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/getopenscreen/openscreen/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/getopenscreen/openscreen/releases/download/{tag}/Openscreen-Mac-{arch}-{version}.zip
+  url: https://github.com/getopenscreen/openscreen/releases/download/v{version}/Openscreen-Mac-{arch}-{version}.zip
   format: zip
 
 changelog:
-  url: https://github.com/getopenscreen/openscreen/releases/tag/{tag}
+  url: https://github.com/getopenscreen/openscreen/releases/tag/v{version}

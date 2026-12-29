@@ -3,17 +3,13 @@ name: Bdash
 homepage: https://github.com/bdash-app/bdash
 
 check:
-  type: github_releases
-  repo: bdash-app/bdash
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Bdash\-\d+(?:\.\d+)+\-universal\-mac\.zip)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/bdash-app/bdash/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/bdash-app/bdash/releases/download/{tag}/Bdash-{version}-universal-mac.zip
+  url: https://github.com/bdash-app/bdash/releases/download/v{version}/Bdash-{version}-universal-mac.zip
   format: zip
 
 changelog:
-  url: https://github.com/bdash-app/bdash/releases/tag/{tag}
+  url: https://github.com/bdash-app/bdash/releases/tag/v{version}

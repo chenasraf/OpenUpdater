@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: kopia/kopia
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:KopiaUI\-\d+(?:\.\d+)+\-arm64\.dmg|KopiaUI\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/kopia/kopia/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/kopia/kopia/releases/download/{tag}/KopiaUI-{version}{arch}.dmg
+  url: https://github.com/kopia/kopia/releases/download/v{version}/KopiaUI-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/kopia/kopia/releases/tag/{tag}
+  url: https://github.com/kopia/kopia/releases/tag/v{version}

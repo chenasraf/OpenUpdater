@@ -3,17 +3,13 @@ name: eXeLearning
 homepage: https://exelearning.net/
 
 check:
-  type: github_releases
-  repo: exelearning/exelearning
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:eXeLearning\-\d+(?:\.\d+)+\-universal\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/exelearning/exelearning/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/exelearning/exelearning/releases/download/{tag}/eXeLearning-{version}-universal.dmg
+  url: https://github.com/exelearning/exelearning/releases/download/v{version}/eXeLearning-{version}-universal.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/exelearning/exelearning/releases/tag/{tag}
+  url: https://github.com/exelearning/exelearning/releases/tag/v{version}

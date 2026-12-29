@@ -3,17 +3,13 @@ name: ArchiveWeb.page
 homepage: https://archiveweb.page/
 
 check:
-  type: github_releases
-  repo: webrecorder/archiveweb.page
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:ArchiveWeb\.page\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/webrecorder/archiveweb.page/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/webrecorder/archiveweb.page/releases/download/{tag}/ArchiveWeb.page-{version}.dmg
+  url: https://github.com/webrecorder/archiveweb.page/releases/download/v{version}/ArchiveWeb.page-{version}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/webrecorder/archiveweb.page/releases/tag/{tag}
+  url: https://github.com/webrecorder/archiveweb.page/releases/tag/v{version}

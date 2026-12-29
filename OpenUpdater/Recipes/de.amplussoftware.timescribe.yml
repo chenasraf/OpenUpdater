@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: WINBIGFOX/TimeScribe
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:TimeScribe\-\d+(?:\.\d+)+\-arm64\.zip|TimeScribe\-\d+(?:\.\d+)+\-x64\.zip)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/WINBIGFOX/TimeScribe/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/WINBIGFOX/TimeScribe/releases/download/{tag}/TimeScribe-{version}-{arch}.zip
+  url: https://github.com/WINBIGFOX/TimeScribe/releases/download/v{version}/TimeScribe-{version}-{arch}.zip
   format: zip
 
 changelog:
-  url: https://github.com/WINBIGFOX/TimeScribe/releases/tag/{tag}
+  url: https://github.com/WINBIGFOX/TimeScribe/releases/tag/v{version}

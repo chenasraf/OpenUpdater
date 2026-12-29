@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: heyman/heynote
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Heynote_\d+(?:\.\d+)+_arm64\.dmg|Heynote_\d+(?:\.\d+)+_x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/heyman/heynote/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/heyman/heynote/releases/download/{tag}/Heynote_{version}_{arch}.dmg
+  url: https://github.com/heyman/heynote/releases/download/v{version}/Heynote_{version}_{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/heyman/heynote/releases/tag/{tag}
+  url: https://github.com/heyman/heynote/releases/tag/v{version}

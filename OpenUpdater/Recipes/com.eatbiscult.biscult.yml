@@ -7,14 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: agata/dl.biscuit
-  tag_pattern: '^\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Biscuit\-\d+(?:\.\d+)+\-arm64\.dmg|Biscuit\-\d+(?:\.\d+)+\.dmg)$'
+  type: yaml
+  url: https://github.com/agata/dl.biscuit/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/agata/dl.biscuit/releases/download/{tag}/Biscuit-{version}{arch}.dmg
+  url: https://github.com/agata/dl.biscuit/releases/download/{version}/Biscuit-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/agata/dl.biscuit/releases/tag/{tag}
+  url: https://github.com/agata/dl.biscuit/releases/tag/{version}

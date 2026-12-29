@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: RickWong/Captain
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Captain\-\d+(?:\.\d+)+\-arm64\.dmg|Captain\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/RickWong/Captain/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/RickWong/Captain/releases/download/{tag}/Captain-{version}{arch}.dmg
+  url: https://github.com/RickWong/Captain/releases/download/v{version}/Captain-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/RickWong/Captain/releases/tag/{tag}
+  url: https://github.com/RickWong/Captain/releases/tag/v{version}

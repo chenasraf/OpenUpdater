@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: webadderallorg/Recordly
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Recordly\-arm64\.dmg|Recordly\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/webadderallorg/Recordly/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/webadderallorg/Recordly/releases/download/{tag}/Recordly-{arch}.dmg
+  url: https://github.com/webadderallorg/Recordly/releases/download/v{version}/Recordly-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/webadderallorg/Recordly/releases/tag/{tag}
+  url: https://github.com/webadderallorg/Recordly/releases/tag/v{version}

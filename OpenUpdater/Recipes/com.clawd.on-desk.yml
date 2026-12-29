@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: rullerzhou-afk/clawd-on-desk
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Clawd\-on\-Desk\-\d+(?:\.\d+)+\-arm64\.dmg|Clawd\-on\-Desk\-\d+(?:\.\d+)+\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/{tag}/Clawd-on-Desk-{version}-{arch}.dmg
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v{version}/Clawd-on-Desk-{version}-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/{tag}
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/v{version}

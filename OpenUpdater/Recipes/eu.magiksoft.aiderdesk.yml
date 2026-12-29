@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: magiksoft/aider-desk
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:aider\-desk\-\d+(?:\.\d+)+\-macos\-arm64\.dmg|aider\-desk\-\d+(?:\.\d+)+\-macos\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/magiksoft/aider-desk/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/magiksoft/aider-desk/releases/download/{tag}/aider-desk-{version}-macos-{arch}.dmg
+  url: https://github.com/magiksoft/aider-desk/releases/download/v{version}/aider-desk-{version}-macos-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/magiksoft/aider-desk/releases/tag/{tag}
+  url: https://github.com/magiksoft/aider-desk/releases/tag/v{version}

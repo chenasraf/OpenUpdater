@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: WowUp/WowUp
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:WowUp\-\d+(?:\.\d+)+\-arm64\.dmg|WowUp\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/WowUp/WowUp/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/WowUp/WowUp/releases/download/{tag}/WowUp-{version}{arch}.dmg
+  url: https://github.com/WowUp/WowUp/releases/download/v{version}/WowUp-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/WowUp/WowUp/releases/tag/{tag}
+  url: https://github.com/WowUp/WowUp/releases/tag/v{version}

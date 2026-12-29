@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: snapmaker/luban
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Snapmaker\-Luban\-\d+(?:\.\d+)+\-mac\-arm64\.dmg|Snapmaker\-Luban\-\d+(?:\.\d+)+\-mac\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/snapmaker/luban/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/snapmaker/luban/releases/download/{tag}/Snapmaker-Luban-{version}-mac-{arch}.dmg
+  url: https://github.com/snapmaker/luban/releases/download/v{version}/Snapmaker-Luban-{version}-mac-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/snapmaker/luban/releases/tag/{tag}
+  url: https://github.com/snapmaker/luban/releases/tag/v{version}

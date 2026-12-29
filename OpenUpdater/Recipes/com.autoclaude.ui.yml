@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: AndyMik90/Aperant
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Auto\-Claude\-\d+(?:\.\d+)+\-darwin\-arm64\.dmg|Auto\-Claude\-\d+(?:\.\d+)+\-darwin\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/AndyMik90/Aperant/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/AndyMik90/Aperant/releases/download/{tag}/Auto-Claude-{version}-darwin-{arch}.dmg
+  url: https://github.com/AndyMik90/Aperant/releases/download/v{version}/Auto-Claude-{version}-darwin-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/AndyMik90/Aperant/releases/tag/{tag}
+  url: https://github.com/AndyMik90/Aperant/releases/tag/v{version}

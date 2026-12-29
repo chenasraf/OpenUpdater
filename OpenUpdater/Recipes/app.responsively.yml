@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: responsively-org/responsively-app-releases
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:ResponsivelyApp\-\d+(?:\.\d+)+\-arm64\.dmg|ResponsivelyApp\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/responsively-org/responsively-app-releases/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/responsively-org/responsively-app-releases/releases/download/{tag}/ResponsivelyApp-{version}{arch}.dmg
+  url: https://github.com/responsively-org/responsively-app-releases/releases/download/v{version}/ResponsivelyApp-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/responsively-org/responsively-app-releases/releases/tag/{tag}
+  url: https://github.com/responsively-org/responsively-app-releases/releases/tag/v{version}

@@ -3,17 +3,13 @@ name: Gitify
 homepage: https://github.com/gitify-app/gitify
 
 check:
-  type: github_releases
-  repo: gitify-app/gitify
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Gitify\-\d+(?:\.\d+)+\-universal\-mac\.zip)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/gitify-app/gitify/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/gitify-app/gitify/releases/download/{tag}/Gitify-{version}-universal-mac.zip
+  url: https://github.com/gitify-app/gitify/releases/download/v{version}/Gitify-{version}-universal-mac.zip
   format: zip
 
 changelog:
-  url: https://github.com/gitify-app/gitify/releases/tag/{tag}
+  url: https://github.com/gitify-app/gitify/releases/tag/v{version}

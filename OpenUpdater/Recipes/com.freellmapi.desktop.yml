@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: tashfeenahmed/freellmapi
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:FreeLLMAPI\-\d+(?:\.\d+)+\-macos\-arm64\.dmg|FreeLLMAPI\-\d+(?:\.\d+)+\-macos\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/tashfeenahmed/freellmapi/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/{tag}/FreeLLMAPI-{version}-macos-{arch}.dmg
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v{version}/FreeLLMAPI-{version}-macos-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/tashfeenahmed/freellmapi/releases/tag/{tag}
+  url: https://github.com/tashfeenahmed/freellmapi/releases/tag/v{version}

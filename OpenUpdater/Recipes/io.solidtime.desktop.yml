@@ -7,17 +7,13 @@ arch:
   x86_64: x64
 
 check:
-  type: github_releases
-  repo: solidtime-io/solidtime-desktop
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:solidtime\-arm64\.dmg|solidtime\-x64\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/solidtime-io/solidtime-desktop/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/solidtime-io/solidtime-desktop/releases/download/{tag}/solidtime-{arch}.dmg
+  url: https://github.com/solidtime-io/solidtime-desktop/releases/download/v{version}/solidtime-{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/solidtime-io/solidtime-desktop/releases/tag/{tag}
+  url: https://github.com/solidtime-io/solidtime-desktop/releases/tag/v{version}

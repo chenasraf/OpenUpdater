@@ -3,17 +3,13 @@ name: CloudPouch
 homepage: https://cloudpouch.dev/
 
 check:
-  type: github_releases
-  repo: CloudPouch/CloudPouch.dev
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:CloudPouch\-\d+(?:\.\d+)+\-universal\-mac\.zip)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/CloudPouch/CloudPouch.dev/releases/download/{tag}/CloudPouch-{version}-universal-mac.zip
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/download/v{version}/CloudPouch-{version}-universal-mac.zip
   format: zip
 
 changelog:
-  url: https://github.com/CloudPouch/CloudPouch.dev/releases/tag/{tag}
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/tag/v{version}

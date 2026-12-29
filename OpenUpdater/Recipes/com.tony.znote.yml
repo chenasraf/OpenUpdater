@@ -7,17 +7,13 @@ arch:
   x86_64: ''
 
 check:
-  type: github_releases
-  repo: alagrede/znote-app
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:znote\-\d+(?:\.\d+)+\-arm64\.dmg|znote\-\d+(?:\.\d+)+\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/alagrede/znote-app/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/alagrede/znote-app/releases/download/{tag}/znote-{version}{arch}.dmg
+  url: https://github.com/alagrede/znote-app/releases/download/v{version}/znote-{version}{arch}.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/alagrede/znote-app/releases/tag/{tag}
+  url: https://github.com/alagrede/znote-app/releases/tag/v{version}

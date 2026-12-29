@@ -3,17 +3,13 @@ name: RunJS
 homepage: https://runjs.app/
 
 check:
-  type: github_releases
-  repo: lukehaas/RunJS
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:RunJS\-\d+(?:\.\d+)+\-universal\.dmg)$'
-
-version:
-  strip_prefix: v
+  type: yaml
+  url: https://github.com/lukehaas/RunJS/releases/latest/download/latest-mac.yml
+  path: version
 
 download:
-  url: https://github.com/lukehaas/RunJS/releases/download/{tag}/RunJS-{version}-universal.dmg
+  url: https://github.com/lukehaas/RunJS/releases/download/v{version}/RunJS-{version}-universal.dmg
   format: dmg
 
 changelog:
-  url: https://github.com/lukehaas/RunJS/releases/tag/{tag}
+  url: https://github.com/lukehaas/RunJS/releases/tag/v{version}
