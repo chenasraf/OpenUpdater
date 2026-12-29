@@ -6,10 +6,14 @@ check:
   type: github_releases
   repo: Nongfsq/ftop
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Ftop\-\d+(?:\.\d+)+\-arm64\.zip)$'
+  asset_pattern: '^Ftop-\d+(?:\.\d+)+-arm64\.zip$'
 
 version:
   strip_prefix: v
+
+download:
+  url: https://github.com/Nongfsq/ftop/releases/download/{tag}/Ftop-{version}-{arch}.zip
+  format: zip
 
 changelog:
   url: https://github.com/Nongfsq/ftop/releases/tag/{tag}

@@ -6,3 +6,7 @@ check:
   type: yaml
   url: https://github.com/Equicord/Equibop/releases/latest/download/latest-mac.yml
   path: version
+  download_path: files.[url~universal,url~.zip].url
+
+download:
+  format: zip

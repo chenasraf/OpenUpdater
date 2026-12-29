@@ -2,14 +2,17 @@ id: app.zephium
 name: Zephium
 homepage: https://zephium.app/
 
-check:
-  type: github_releases
-  repo: zephium-browser/Zephium
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Zephium\-macOS\-arm64\.dmg)$'
+arch:
+  arm64: aarch64
 
-version:
-  strip_prefix: v
+check:
+  type: json
+  url: https://github.com/zephium-browser/Zephium/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
 
 changelog:
-  url: https://github.com/zephium-browser/Zephium/releases/tag/{tag}
+  url: https://github.com/zephium-browser/Zephium/releases/tag/v{version}

@@ -4,5 +4,9 @@ homepage: https://streamlabs.com/
 
 check:
   type: yaml
-  url: https://slobs-cdn.streamlabs.com/desktop-latest-mac.yml
+  url: https://slobs-cdn.streamlabs.com/desktop-{arch}-latest-mac.yml
   path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

@@ -6,3 +6,7 @@ check:
   type: yaml
   url: https://git.sable.moe/SableClient/sable-next/releases/download/latest/latest-mac.yml
   path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

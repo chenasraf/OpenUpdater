@@ -6,10 +6,14 @@ check:
   type: github_releases
   repo: anomalyco/hex
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:hex\-\d+(?:\.\d+)+\-macos\-arm64\.dmg)$'
+  asset_pattern: '^hex-\d+(?:\.\d+)+-macos-arm64\.zip$'
 
 version:
   strip_prefix: v
+
+download:
+  url: https://github.com/anomalyco/hex/releases/download/{tag}/hex-{version}-macos-{arch}.zip
+  format: zip
 
 changelog:
   url: https://github.com/anomalyco/hex/releases/tag/{tag}

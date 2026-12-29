@@ -6,10 +6,14 @@ check:
   type: github_releases
   repo: heldercorreia/speedcrunch
   tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:SpeedCrunch\-\d+(?:\.\d+)+\-macos\-arm64\.dmg)$'
+  asset_pattern: '^SpeedCrunch-\d+(?:\.\d+)+-macos-arm64\.zip$'
 
 version:
   strip_prefix: v
+
+download:
+  url: https://github.com/heldercorreia/speedcrunch/releases/download/{tag}/SpeedCrunch-{version}-macos-{arch}.zip
+  format: zip
 
 changelog:
   url: https://github.com/heldercorreia/speedcrunch/releases/tag/{tag}

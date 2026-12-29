@@ -3,13 +3,13 @@ name: WeftCut
 homepage: https://weftcut.com/
 
 check:
-  type: github_releases
-  repo: WeftCut/WeftCut
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:WeftCut\-mac\-arm64\.dmg)$'
+  type: yaml
+  url: https://github.com/WeftCut/WeftCut/releases/latest/download/latest-mac.yml
+  path: version
 
-version:
-  strip_prefix: v
+download:
+  url: https://github.com/WeftCut/WeftCut/releases/download/v{version}/WeftCut-mac-{arch}.zip
+  format: zip
 
 changelog:
-  url: https://github.com/WeftCut/WeftCut/releases/tag/{tag}
+  url: https://github.com/WeftCut/WeftCut/releases/tag/v{version}

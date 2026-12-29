@@ -10,3 +10,7 @@ check:
   type: yaml
   url: https://client.dropbox.com/electron_builder/dash-tesla/update_check/stable-mac.yml?arch={arch}&version=0
   path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

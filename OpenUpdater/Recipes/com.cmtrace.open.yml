@@ -2,14 +2,20 @@ id: com.cmtrace.open
 name: CMTrace Open
 homepage: https://cmtraceopen.com/
 
+arch:
+  arm64: aarch64
+
 check:
-  type: github_releases
-  repo: adamgell/cmtraceopen
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:CMTrace\.Open_\d+(?:\.\d+)+_aarch64\.dmg)$'
+  type: json
+  url: https://github.com/adamgell/cmtraceopen/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
 
 version:
   strip_prefix: v
 
+download:
+  format: tar
+
 changelog:
-  url: https://github.com/adamgell/cmtraceopen/releases/tag/{tag}
+  url: https://github.com/adamgell/cmtraceopen/releases/tag/v{version}

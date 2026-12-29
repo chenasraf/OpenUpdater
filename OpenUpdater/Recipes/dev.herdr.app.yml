@@ -2,7 +2,14 @@ id: dev.herdr.app
 name: Herdr
 homepage: https://herdr.dev/
 
+arch:
+  arm64: aarch64
+
 check:
   type: json
   url: https://releases.herdr.dev/app/latest.json
   path: version
+  download_path: targets.macos-{arch}.url
+
+download:
+  format: tar

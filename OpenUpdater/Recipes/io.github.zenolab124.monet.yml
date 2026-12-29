@@ -2,14 +2,17 @@ id: io.github.zenolab124.monet
 name: Monet
 homepage: https://github.com/zenolab124/monet
 
-check:
-  type: github_releases
-  repo: zenolab124/monet
-  tag_pattern: '^v\d+(?:\.\d+)+$'
-  asset_pattern: '^(?:Monet_\d+(?:\.\d+)+_aarch64\.dmg)$'
+arch:
+  arm64: aarch64
 
-version:
-  strip_prefix: v
+check:
+  type: json
+  url: https://github.com/zenolab124/monet/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
 
 changelog:
-  url: https://github.com/zenolab124/monet/releases/tag/{tag}
+  url: https://github.com/zenolab124/monet/releases/tag/v{version}
