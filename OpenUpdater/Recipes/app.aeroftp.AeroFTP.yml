@@ -1,0 +1,23 @@
+id: app.aeroftp.AeroFTP
+name: AeroFTP
+homepage: https://github.com/axpdev-lab/aeroftp
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: axpdev-lab/aeroftp
+  tag_pattern: '^v\d+\.\d+\.\d+$'
+  asset_pattern: '^AeroFTP_[\d.]+_(aarch64|x64)\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/axpdev-lab/aeroftp/releases/download/{tag}/AeroFTP_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/axpdev-lab/aeroftp/releases/tag/{tag}
