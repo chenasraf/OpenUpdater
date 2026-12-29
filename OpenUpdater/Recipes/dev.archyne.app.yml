@@ -1,0 +1,21 @@
+id: dev.archyne.app
+name: Archyne
+homepage: https://github.com/archyne/archyne
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: archyne/archyne
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/archyne/archyne/releases/download/{tag}/Archyne-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/archyne/archyne/releases/tag/{tag}
