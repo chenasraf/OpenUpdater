@@ -42,6 +42,7 @@ enum InstallError: Error, CustomStringConvertible {
   case notWritable(URL)
   case installerFailed(String)
   case notAnArchive
+  case developerMismatch(expected: String, found: String?)
 
   var description: String {
     switch self {
@@ -54,6 +55,10 @@ enum InstallError: Error, CustomStringConvertible {
         "Downloaded app is \(found ?? "unknown"), expected \(expected.joined(separator: " or "))"
     case .toolFailed(let tool, _): return "\(tool) failed"
     case .notWritable(let url): return "No permission to replace \(url.lastPathComponent)"
+    case .developerMismatch(let expected, let found):
+      return
+        "The download is signed by \(found.map { "developer \($0)" } ?? "no developer"), "
+        + "not \(expected) like the installed app. Update it manually from the developer's site."
     case .installerFailed(let message):
       let lower = message.lowercased()
       if lower.contains("-128") || lower.contains("cancel") { return "Installation was cancelled" }
@@ -126,6 +131,28 @@ nonisolated enum Installer {
     }
   }
 
+  /// Refuse an update that isn't validly signed by the installed app's developer. A
+  /// recipe only names a URL, so a wrong or hijacked one (a fork, a lapsed bucket) can
+  /// serve any app carrying the right bundle id; the team id is what the recipe can't
+  /// forge. An installed app with no team id (unsigned or ad-hoc) has nothing to pin.
+  static func verifyDeveloper(of newApp: URL, replacing installed: URL) throws {
+    guard let expected = teamIdentifier(installed) else { return }
+    let found = signatureIsValid(newApp) ? teamIdentifier(newApp) : nil
+    guard found == expected else {
+      throw InstallError.developerMismatch(expected: expected, found: found)
+    }
+  }
+
+  /// `verifyDeveloper` for a `.pkg`, which runs as root, so it matters even more: the
+  /// package must carry a trusted signature from the installed app's team.
+  static func verifyDeveloper(ofPackage pkg: URL, replacing installed: URL) throws {
+    guard let expected = teamIdentifier(installed) else { return }
+    let found = packageTeamIdentifier(pkg)
+    guard found == expected else {
+      throw InstallError.developerMismatch(expected: expected, found: found)
+    }
+  }
+
   /// Strip the quarantine flag IFF the new app is validly signed by the same
   /// team as the installed app — i.e. a trusted same-developer update, so it
   /// launches without a Gatekeeper prompt. Anything else keeps quarantine so
@@ -150,6 +177,8 @@ nonisolated enum Installer {
     if looksLikeHTML(archive) { throw InstallError.notAnArchive }
 
     let work = try makeTempDir()
+    var extracted = false
+    defer { if !extracted { try? FileManager.default.removeItem(at: work) } }
     let app: URL
     switch format {
     case .zip:
@@ -183,6 +212,7 @@ nonisolated enum Installer {
           expected: acceptedBundleIDs, found: "\(foundName) (no bundle id)")
       }
     }
+    extracted = true
     return app
   }
 
@@ -428,19 +458,38 @@ nonisolated enum Installer {
     return (NSDictionary(contentsOf: plist) as? [String: Any])?["CFBundleIdentifier"] as? String
   }
 
-  private static func signatureIsValid(_ app: URL) -> Bool {
+  static func signatureIsValid(_ app: URL) -> Bool {
     (try? run("/usr/bin/codesign", ["--verify", "--strict", app.path])) != nil
   }
 
   /// The Developer ID team identifier from an app's code signature, or `nil` if
   /// unsigned / not set. `codesign -dvv` prints this to stderr (merged in `run`).
-  private static func teamIdentifier(_ app: URL) -> String? {
+  static func teamIdentifier(_ app: URL) -> String? {
     guard let output = try? run("/usr/bin/codesign", ["-dvv", app.path]) else { return nil }
     for line in output.split(separator: "\n") where line.hasPrefix("TeamIdentifier=") {
       let value = line.dropFirst("TeamIdentifier=".count)
       return value == "not set" ? nil : String(value)
     }
     return nil
+  }
+
+  /// The team identifier of a `.pkg`'s leaf certificate ("1. Developer ID Installer:
+  /// Name (TEAMID)"), or `nil` when the package is unsigned or its signature isn't
+  /// trusted. `pkgutil` exits non-zero for those, which `run` turns into a throw.
+  static func packageTeamIdentifier(_ pkg: URL) -> String? {
+    guard let output = try? run("/usr/sbin/pkgutil", ["--check-signature", pkg.path]) else {
+      return nil
+    }
+    guard
+      let leaf = output.split(separator: "\n").lazy
+        .map({ $0.trimmingCharacters(in: .whitespaces) })
+        .first(where: { $0.hasPrefix("1. ") }),
+      leaf.hasSuffix(")"), let open = leaf.lastIndex(of: "(")
+    else { return nil }
+    let team = leaf[leaf.index(after: open)..<leaf.index(before: leaf.endIndex)]
+    guard team.count == 10, team.allSatisfy({ $0.isASCII && ($0.isUppercase || $0.isNumber) })
+    else { return nil }
+    return String(team)
   }
 
   private static func makeTempDir() throws -> URL {

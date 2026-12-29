@@ -1335,6 +1335,13 @@ final class UpdateManager: ObservableObject {
 
       switch format {
       case .pkg:
+        installPhases[id] = .verifying
+        Self.log.notice("install \(id, privacy: .public): verifying package signature")
+        try await Task.detached(priority: .userInitiated) {
+          try Installer.verifyDeveloper(ofPackage: archive, replacing: destination)
+        }.value
+        try Task.checkCancellation()
+
         installPhases[id] = .installing
         Self.log.notice("install \(id, privacy: .public): running pkg installer")
         try await installPackage(archive)
@@ -1357,7 +1364,8 @@ final class UpdateManager: ObservableObject {
 
         installPhases[id] = .verifying
         Self.log.notice("install \(id, privacy: .public): verifying signature")
-        await Task.detached(priority: .userInitiated) {
+        try await Task.detached(priority: .userInitiated) {
+          try Installer.verifyDeveloper(of: newApp, replacing: destination)
           Installer.clearQuarantineIfTrusted(newApp, installedAppForTrust: destination)
         }.value
         try Task.checkCancellation()
