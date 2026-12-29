@@ -1,0 +1,12 @@
+id: com.webcatalog.jordan
+name: WebCatalog
+homepage: https://webcatalog.io/
+
+check:
+  type: yaml
+  url: https://cdn-2.webcatalog.io/webcatalog/latest-mac.yml
+  path: version
+
+download:
+  url: https://cdn-2.webcatalog.io/webcatalog/WebCatalog-{version}-universal.dmg
+  format: dmg

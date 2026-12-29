@@ -1,0 +1,16 @@
+id: com.apidog.app
+name: Apidog
+homepage: https://apidog.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://api.apidog.com/api/v1/configs/client-updates/latest/mac{arch}/latest-mac.yml
+  path: version
+  download_path: files.[url~.dmg].url
+
+download:
+  format: dmg

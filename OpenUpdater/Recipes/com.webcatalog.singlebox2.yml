@@ -1,0 +1,12 @@
+id: com.webcatalog.singlebox2
+name: Singlebox
+homepage: https://singlebox.app/en/
+
+check:
+  type: yaml
+  url: https://cdn-2.webcatalog.io/singlebox2/latest-mac.yml
+  path: version
+
+download:
+  url: https://cdn-2.webcatalog.io/singlebox2/Singlebox-{version}-universal.dmg
+  format: dmg

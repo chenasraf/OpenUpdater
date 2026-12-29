@@ -1,0 +1,16 @@
+id: com.jlcpcb.www
+name: JLCONE
+homepage: https://jlcone.com/download
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://rs.jlcone.com/static/APP/app_version/latest-mac.yml
+  path: version
+
+download:
+  url: https://rs.jlcone.com/static/APP/app_version/jlcone-{version}-{arch}.dmg
+  format: dmg

@@ -1,0 +1,12 @@
+id: com.atagon.kogi.app
+name: kogiQA
+homepage: https://kogiQA.com/
+
+check:
+  type: yaml
+  url: https://updater.kogiqa.com/release/latest-mac.yml
+  path: version
+
+download:
+  url: https://updater.kogiqa.com/release/kogi-qa-{version}-universal.dmg
+  format: dmg

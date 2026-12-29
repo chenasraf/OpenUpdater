@@ -1,0 +1,16 @@
+id: com.binance.BinanceDesktop
+name: Binance
+homepage: https://binance.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://ftp.binance.com/electron-desktop/mac/production/latest-mac.yml
+  path: version
+
+download:
+  url: https://ftp.binance.com/electron-desktop/mac/production/binance-{version}-{arch}.dmg
+  format: dmg

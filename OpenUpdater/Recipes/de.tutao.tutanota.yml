@@ -1,0 +1,12 @@
+id: de.tutao.tutanota
+name: Tuta Mail
+homepage: https://tuta.com/
+
+check:
+  type: yaml
+  url: https://app.tuta.com/desktop/latest-mac.yml
+  path: version
+  download_path: files.[url~.dmg].url
+
+download:
+  format: dmg

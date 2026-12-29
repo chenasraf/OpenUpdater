@@ -1,0 +1,15 @@
+id: com.godspeedapp.Godspeed
+name: Godspeed
+homepage: https://godspeedapp.com/
+
+check:
+  type: json
+  url: https://api.godspeedapp.com/update-check/latest
+  path: name
+  download_path: url
+
+version:
+  strip_prefix: v
+
+download:
+  format: zip

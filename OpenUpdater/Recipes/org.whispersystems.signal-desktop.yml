@@ -1,0 +1,16 @@
+id: org.whispersystems.signal-desktop
+name: Signal
+homepage: https://signal.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://updates.signal.org/desktop/latest-mac.yml
+  path: version
+
+download:
+  url: https://updates.signal.org/desktop/signal-desktop-mac-{arch}-{version}.zip
+  format: zip

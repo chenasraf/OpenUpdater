@@ -1,0 +1,16 @@
+id: de.beyondco.helo
+name: HELO
+homepage: https://usehelo.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://helo.fra1.digitaloceanspaces.com/helo/latest-mac.yml
+  path: version
+
+download:
+  url: https://helo.fra1.digitaloceanspaces.com/helo/HELO-{version}{arch}.dmg
+  format: dmg

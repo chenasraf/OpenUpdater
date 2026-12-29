@@ -1,0 +1,16 @@
+id: com.electron.kontena-lens
+name: Lens
+homepage: https://lenshq.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://api.k8slens.dev/binaries/latest-mac.yml
+  path: version
+
+download:
+  url: https://api.k8slens.dev/binaries/Lens-{version}{arch}.dmg
+  format: dmg

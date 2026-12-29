@@ -1,0 +1,12 @@
+id: com.zive.kiwi
+name: Kiwi for Gmail
+homepage: https://www.kiwiforgmail.com/
+
+check:
+  type: yaml
+  url: https://downloads.kiwiforgmail.com/kiwi/release/consumer/latest-mac.yml
+  path: version
+
+download:
+  url: https://downloads.kiwiforgmail.com/kiwi/release/consumer/Kiwi%20for%20Gmail-{version}-universal-mac.zip
+  format: zip

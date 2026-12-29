@@ -1,0 +1,16 @@
+id: net.badlion.client
+name: Badlion Client
+homepage: https://www.badlion.net/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://client-updates.badlion.net/latest-mac.yml
+  path: version
+
+download:
+  url: https://client-updates.badlion.net/Badlion%20Client-{version}{arch}.dmg
+  format: dmg

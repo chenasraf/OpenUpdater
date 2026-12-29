@@ -1,0 +1,16 @@
+id: com.yetone.alma
+name: Alma
+homepage: https://alma.now/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://updates.alma.now/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

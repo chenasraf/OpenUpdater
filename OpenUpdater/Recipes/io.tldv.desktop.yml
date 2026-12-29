@@ -1,0 +1,16 @@
+id: io.tldv.desktop
+name: tl;dv
+homepage: https://tldv.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://releases.tldv.io/latest-mac.yml
+  path: version
+
+download:
+  url: https://releases.tldv.io/tldv-{version}{arch}.dmg
+  format: dmg

@@ -1,0 +1,12 @@
+id: com.picsart.apps.aiplayground
+name: Picsart AI Playground
+homepage: https://picsart.com/ai-playground/desktop/
+
+check:
+  type: yaml
+  url: https://picsart.com/ai-playground/desktop/update/latest-mac.yml
+  path: version
+
+download:
+  url: https://picsart.com/ai-playground/desktop/update/AI-Playground-{version}.zip
+  format: zip

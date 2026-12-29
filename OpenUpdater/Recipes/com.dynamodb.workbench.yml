@@ -1,0 +1,16 @@
+id: com.dynamodb.workbench
+name: NoSQL Workbench
+homepage: https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.html
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://nosql-workbench.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://nosql-workbench.s3.amazonaws.com/NoSQL%20Workbench-mac-{arch}-{version}.dmg
+  format: dmg

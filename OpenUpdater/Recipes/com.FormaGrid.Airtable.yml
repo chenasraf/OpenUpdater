@@ -1,0 +1,12 @@
+id: com.FormaGrid.Airtable
+name: Airtable
+homepage: https://airtable.com/
+
+check:
+  type: json
+  url: https://airtable.com/desktopAppLatestVersion?version=0.0.0&platform=darwin
+  path: version
+  download_path: url
+
+download:
+  format: zip

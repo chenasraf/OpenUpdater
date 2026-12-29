@@ -1,0 +1,12 @@
+id: com.ridi.books
+name: Ridibooks
+homepage: https://ridibooks.com/support/app/download
+
+check:
+  type: yaml
+  url: https://s3-ap-northeast-2.amazonaws.com/viewer-ota.ridicdn.net/pc_electron/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

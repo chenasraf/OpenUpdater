@@ -1,0 +1,16 @@
+id: info.pkpk.inkdrop
+name: Inkdrop
+homepage: https://www.inkdrop.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://dist.inkdrop.app/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://dist.inkdrop.app/releases/inkdrop-{version}-{arch}-mac.zip
+  format: zip

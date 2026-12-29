@@ -1,0 +1,16 @@
+id: com.mirror-browser
+name: Strawberry
+homepage: https://strawberrybrowser.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://strawberrybucket.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://strawberrybucket.com/strawberry-{version}-{arch}.dmg
+  format: dmg

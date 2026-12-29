@@ -1,0 +1,12 @@
+id: com.keycombiner.app
+name: KeyCombiner
+homepage: https://keycombiner.com/
+
+check:
+  type: yaml
+  url: https://keycombiner.com/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://keycombiner.com/download/KeyCombiner-{version}-universal.dmg
+  format: dmg

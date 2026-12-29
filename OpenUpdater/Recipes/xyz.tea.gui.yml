@@ -1,0 +1,16 @@
+id: xyz.tea.gui
+name: ossapp
+homepage: https://pkgx.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://gui.pkgx.dev/release/latest-mac.yml
+  path: version
+
+download:
+  url: https://gui.pkgx.dev/release/ossapp-{version}{arch}-mac.zip
+  format: zip

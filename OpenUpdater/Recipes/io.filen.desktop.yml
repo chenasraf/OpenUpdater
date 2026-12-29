@@ -1,0 +1,16 @@
+id: io.filen.desktop
+name: Filen
+homepage: https://filen.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://cdn.filen.io/@filen/desktop/release/latest/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

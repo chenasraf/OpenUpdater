@@ -1,0 +1,16 @@
+id: me.nanoleaf.desktop-app
+name: Nanoleaf Desktop
+homepage: https://nanoleaf.me/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://desktop-app-prod-3.s3.us-west-2.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktop-app-prod-3.s3.us-west-2.amazonaws.com/Nanoleaf%20Desktop-{version}{arch}.dmg
+  format: dmg

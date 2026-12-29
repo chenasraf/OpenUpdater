@@ -1,0 +1,12 @@
+id: im.riot.app
+name: Element
+homepage: https://element.io/get-started
+
+check:
+  type: json
+  url: https://packages.element.io/desktop/update/macos/releases.json
+  path: releases.0.updateTo.version
+  download_path: releases.0.updateTo.url
+
+download:
+  format: zip

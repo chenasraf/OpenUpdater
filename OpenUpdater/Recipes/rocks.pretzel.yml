@@ -1,0 +1,12 @@
+id: rocks.pretzel
+name: Pretzel
+homepage: https://www.pretzel.rocks/
+
+check:
+  type: yaml
+  url: https://download.pretzel.rocks/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.pretzel.rocks/Pretzel-{version}-universal-mac.zip
+  format: zip

@@ -1,0 +1,16 @@
+id: xyz.chatboxapp.app
+name: Chatbox
+homepage: https://chatboxai.app/en
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://download.chatboxai.app/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.chatboxai.app/releases/Chatbox-{version}{arch}.dmg
+  format: dmg

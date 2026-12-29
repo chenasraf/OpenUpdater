@@ -1,0 +1,16 @@
+id: global.longbridge.app.desktop
+name: Longbridge Pro
+homepage: https://longbridge.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.wbrks.com/longbridge-desktop/prod/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

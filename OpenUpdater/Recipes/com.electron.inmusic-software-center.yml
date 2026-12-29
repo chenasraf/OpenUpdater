@@ -1,0 +1,11 @@
+id: com.electron.inmusic-software-center
+name: inMusic Software Center
+homepage: https://www.airmusictech.com/downloads/
+
+check:
+  type: redirect
+  url: https://inmusic.to/ISCMAC
+  pattern: '/inMusic%20Software%20Center\-darwin\-universal\-(\d+(?:\.\d+)+)\.zip'
+
+download:
+  format: zip

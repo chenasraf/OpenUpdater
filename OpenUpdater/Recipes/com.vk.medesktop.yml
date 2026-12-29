@@ -1,0 +1,12 @@
+id: com.vk.medesktop
+name: VK Messenger
+homepage: https://vk.me/app
+
+check:
+  type: yaml
+  url: https://upload.object2.vk-apps.com/vk-me-desktop-dev-5837a06d-5f28-484a-ac22-045903cb1b1a/latest/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

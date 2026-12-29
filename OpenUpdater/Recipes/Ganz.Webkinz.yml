@@ -1,0 +1,12 @@
+id: Ganz.Webkinz
+name: Webkinz Classic
+homepage: https://webkinz.com/
+
+check:
+  type: yaml
+  url: https://downloads.webkinz.com/apps/latest-mac.yml
+  path: version
+
+download:
+  url: https://downloads.webkinz.com/apps/wxsetup-{version}.dmg
+  format: dmg

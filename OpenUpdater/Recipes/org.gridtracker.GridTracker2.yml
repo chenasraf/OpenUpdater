@@ -1,0 +1,12 @@
+id: org.gridtracker.GridTracker2
+name: GridTracker2
+homepage: https://gridtracker.org/
+
+check:
+  type: yaml
+  url: https://download2.gridtracker.org/latest-mac.yml
+  path: version
+
+download:
+  url: https://download2.gridtracker.org/GridTracker2-{version}-universal-mac.zip
+  format: zip

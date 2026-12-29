@@ -1,0 +1,12 @@
+id: co.audius.app
+name: Audius
+homepage: https://audius.co/
+
+check:
+  type: yaml
+  url: https://download.audius.co/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.audius.co/Audius-{version}-universal.dmg
+  format: dmg

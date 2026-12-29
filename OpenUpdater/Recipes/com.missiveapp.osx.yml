@@ -1,0 +1,12 @@
+id: com.missiveapp.osx
+name: Missive
+homepage: https://missiveapp.com/
+
+check:
+  type: yaml
+  url: https://missiveapp.com/update/stable/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

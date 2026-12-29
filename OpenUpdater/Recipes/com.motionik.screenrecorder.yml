@@ -1,0 +1,16 @@
+id: com.motionik.screenrecorder
+name: Motionik
+homepage: https://motionik.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://assets.motionik.com/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://assets.motionik.com/releases/Motionik-{version}-{arch}.dmg
+  format: dmg

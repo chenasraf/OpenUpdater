@@ -1,0 +1,12 @@
+id: com.sipgate.desktop
+name: sipgate
+homepage: https://www.sipgate.de/app
+
+check:
+  type: yaml
+  url: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-{version}.zip
+  format: zip

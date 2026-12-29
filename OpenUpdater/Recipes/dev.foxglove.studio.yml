@@ -1,0 +1,16 @@
+id: dev.foxglove.studio
+name: Foxglove
+homepage: https://foxglove.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://get.foxglove.dev/desktop/latest/stable-mac.yml
+  path: version
+
+download:
+  url: https://get.foxglove.dev/desktop/latest/foxglove-{version}-mac-{arch}.dmg
+  format: dmg

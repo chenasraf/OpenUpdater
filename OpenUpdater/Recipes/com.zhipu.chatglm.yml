@@ -1,0 +1,12 @@
+id: com.zhipu.chatglm
+name: ChatGLM
+homepage: https://chatglm.cn/
+
+check:
+  type: yaml
+  url: https://sfile.chatglm.cn/apk/xinyu/windows/latest-mac.yml
+  path: version
+
+download:
+  url: https://sfile.chatglm.cn/apk/xinyu/windows/chatglm_{version}_universal.dmg
+  format: dmg

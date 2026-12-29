@@ -1,0 +1,12 @@
+id: com.semireg.LabelLIVE
+name: Label LIVE
+homepage: https://label.live/
+
+check:
+  type: yaml
+  url: https://s3.amazonaws.com/labellive.semireg.com/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

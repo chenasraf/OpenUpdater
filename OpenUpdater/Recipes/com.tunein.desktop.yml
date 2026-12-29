@@ -1,0 +1,12 @@
+id: com.tunein.desktop
+name: TuneIn
+homepage: https://tunein.com/
+
+check:
+  type: yaml
+  url: https://gemini-desktop-prod.s3.amazonaws.com/release/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

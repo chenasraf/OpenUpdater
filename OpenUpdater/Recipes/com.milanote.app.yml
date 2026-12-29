@@ -1,0 +1,12 @@
+id: com.milanote.app
+name: Milanote
+homepage: https://www.milanote.com/
+
+check:
+  type: yaml
+  url: https://milanote-app-releases.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://milanote-app-releases.s3.amazonaws.com/Milanote-{version}.dmg
+  format: dmg

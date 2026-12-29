@@ -1,0 +1,12 @@
+id: com.infomaniak.meet
+name: kMeet
+homepage: https://kmeet.infomaniak.com/
+
+check:
+  type: yaml
+  url: https://download.storage5.infomaniak.com/meet/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.storage5.infomaniak.com/meet/kmeet-desktop-{version}-mac.dmg
+  format: dmg

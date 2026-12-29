@@ -1,0 +1,12 @@
+id: com.estmob.osx.sendanywhere
+name: Send Anywhere
+homepage: https://send-anywhere.com/
+
+check:
+  type: yaml
+  url: https://update.send-anywhere.com/osx_downloads/latest-mac.yml
+  path: version
+  download_path: files.[url~.dmg].url
+
+download:
+  format: dmg

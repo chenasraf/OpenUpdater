@@ -1,0 +1,16 @@
+id: com.sublimemerge
+name: Sublime Merge
+homepage: https://www.sublimemerge.com/
+
+check:
+  type: json
+  url: https://www.sublimemerge.com/updates/stable_update_check
+  path: latest_version
+
+installed_version:
+  key: CFBundleShortVersionString
+  pattern: '(?i)(?:Build\s+)?(\d+)'
+
+download:
+  url: https://download.sublimetext.com/sublime_merge_build_{version}_mac.zip
+  format: zip

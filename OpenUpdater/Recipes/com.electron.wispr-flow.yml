@@ -1,0 +1,16 @@
+id: com.electron.wispr-flow
+name: Wispr Flow
+homepage: https://wisprflow.ai/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://dl.wisprflow.com/wispr-flow/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://dl.wisprflow.com/wispr-flow/darwin/{arch}/Wispr%20Flow-darwin-{arch}-{version}.zip
+  format: zip

@@ -1,0 +1,12 @@
+id: ca.illusive.openphone
+name: Quo
+homepage: https://www.quo.com/
+
+check:
+  type: yaml
+  url: https://s3-us-west-2.amazonaws.com/download.openphone.co/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

@@ -1,0 +1,16 @@
+id: notion.id
+name: Notion
+homepage: https://www.notion.com/
+
+arch:
+  arm64: arm64
+  x86_64: latest
+
+check:
+  type: yaml
+  url: https://desktop-release.notion-static.com/{arch}-mac.yml
+  path: version
+  download_path: files.[url~.dmg].url
+
+download:
+  format: dmg

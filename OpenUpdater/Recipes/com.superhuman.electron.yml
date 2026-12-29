@@ -1,0 +1,16 @@
+id: com.superhuman.electron
+name: Superhuman
+homepage: https://superhuman.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://storage.googleapis.com/download.superhuman.com/supertron-update/latest-mac.yml
+  path: version
+
+download:
+  url: https://storage.googleapis.com/download.superhuman.com/supertron-update/Superhuman-{version}{arch}-latest-mac.zip
+  format: zip

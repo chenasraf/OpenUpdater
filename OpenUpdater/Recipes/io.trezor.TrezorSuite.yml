@@ -1,0 +1,16 @@
+id: io.trezor.TrezorSuite
+name: TREZOR Suite
+homepage: https://suite.trezor.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://data.trezor.io/suite/releases/desktop/latest/latest-mac.yml
+  path: version
+
+download:
+  url: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-{version}-mac-{arch}.dmg
+  format: dmg

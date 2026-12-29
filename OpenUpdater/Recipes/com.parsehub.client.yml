@@ -1,0 +1,12 @@
+id: com.parsehub.client
+name: ParseHub
+homepage: https://www.parsehub.com/
+
+check:
+  type: yaml
+  url: https://parsehub.com/static/client/latest-mac.yml
+  path: version
+
+download:
+  url: https://parsehub.com/static/client/ParseHub-{version}-mac.zip
+  format: zip

@@ -1,0 +1,16 @@
+id: com.anytype.anytype
+name: Anytype
+homepage: https://anytype.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://anytype-release.fra1.cdn.digitaloceanspaces.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://anytype-release.fra1.cdn.digitaloceanspaces.com/Anytype-{version}-mac-{arch}.dmg
+  format: dmg

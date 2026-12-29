@@ -1,0 +1,12 @@
+id: org.memlabs.Mem
+name: Mem
+homepage: https://get.mem.ai/
+
+check:
+  type: yaml
+  url: https://storage.googleapis.com/mem-desktop-stable-releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://storage.googleapis.com/mem-desktop-stable-releases/Mem-{version}.dmg
+  format: dmg

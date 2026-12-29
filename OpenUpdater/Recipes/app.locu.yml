@@ -1,0 +1,16 @@
+id: app.locu
+name: Locu
+homepage: https://locu.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://locu.sfo2.digitaloceanspaces.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://locu.sfo2.digitaloceanspaces.com/Locu-{version}{arch}-mac.zip
+  format: zip

@@ -1,0 +1,16 @@
+id: com.kuingsmile.piclist
+name: PicList
+homepage: https://piclist.cn/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://release.piclist.cn/latest/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

@@ -1,0 +1,16 @@
+id: com.anysphere.sand
+name: Grok Bot
+homepage: https://x.ai/bot
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://api2.cursor.sh/updates/api/update/darwin-{arch}/sand/0.0.0/stable
+  path: name
+  download_path: url
+
+download:
+  format: zip

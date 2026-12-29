@@ -1,0 +1,12 @@
+id: com.granola.app
+name: Granola
+homepage: https://www.granola.ai/
+
+check:
+  type: yaml
+  url: https://api.granola.ai/v1/check-for-update/latest-mac.yml
+  path: version
+
+download:
+  url: https://dr2v7l5emb758.cloudfront.net/{version}/Granola-{version}-mac-universal.dmg
+  format: dmg
