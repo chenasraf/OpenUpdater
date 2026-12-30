@@ -1,0 +1,15 @@
+id: kiwi.p2p.desktop
+name: p2p.kiwi
+homepage: https://p2p.kiwi/
+
+check:
+  type: yaml
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/download/v{version}/p2p-kiwi_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/dont-be-evil-company/p2p.kiwi/releases/tag/v{version}

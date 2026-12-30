@@ -1,0 +1,23 @@
+id: hr.envox.eez.studio
+name: EEZ Studio
+homepage: https://www.envox.eu/studio/studio-introduction/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: eez-open/studio
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^EEZ\.Studio-\d+(?:\.\d+)+-arm64-mac\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/eez-open/studio/releases/download/{tag}/EEZ.Studio-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/eez-open/studio/releases/tag/{tag}

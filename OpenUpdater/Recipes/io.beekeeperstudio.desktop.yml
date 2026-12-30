@@ -1,0 +1,19 @@
+id: io.beekeeperstudio.desktop
+name: Beekeeper Studio
+homepage: https://www.beekeeperstudio.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v{version}/Beekeeper-Studio-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v{version}

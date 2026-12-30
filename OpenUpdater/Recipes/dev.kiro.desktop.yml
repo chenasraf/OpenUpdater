@@ -1,0 +1,16 @@
+id: dev.kiro.desktop
+name: Kiro
+homepage: https://kiro.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://prod.download.desktop.kiro.dev/stable/metadata-dmg-darwin-{arch}-stable.json
+  path: releases.0.updateTo.version
+  download_path: releases.0.updateTo.url
+
+download:
+  format: dmg

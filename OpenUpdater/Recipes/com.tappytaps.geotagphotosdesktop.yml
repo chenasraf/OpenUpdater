@@ -1,0 +1,15 @@
+id: com.tappytaps.geotagphotosdesktop
+name: Geotag Photos Pro
+homepage: https://www.geotagphotos.net/
+
+check:
+  type: yaml
+  url: https://github.com/tappytaps/geotag-desktop-app/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/tappytaps/geotag-desktop-app/releases/download/v{version}/Geotag-Photos-Pro-2-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tappytaps/geotag-desktop-app/releases/tag/v{version}

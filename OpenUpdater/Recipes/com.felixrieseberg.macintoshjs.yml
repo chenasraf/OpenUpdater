@@ -1,0 +1,23 @@
+id: com.felixrieseberg.macintoshjs
+name: macintosh.js
+homepage: https://github.com/felixrieseberg/macintosh.js
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: felixrieseberg/macintosh.js
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^macintosh\.js-darwin-arm64-\d+(?:\.\d+)+\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/felixrieseberg/macintosh.js/releases/download/{tag}/macintosh.js-darwin-{arch}-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/felixrieseberg/macintosh.js/releases/tag/{tag}

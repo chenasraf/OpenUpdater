@@ -1,0 +1,16 @@
+id: com.electron.brain.fm
+name: Brain.fm
+homepage: https://www.brain.fm/download
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://storage.googleapis.com/brainfm-desktop-app-v1/production/brain.fm/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://download.brain.fm/darwin/{arch}/Brain.fm-{version}-{arch}.dmg
+  format: dmg

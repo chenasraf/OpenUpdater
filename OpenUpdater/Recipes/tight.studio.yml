@@ -1,0 +1,12 @@
+id: tight.studio
+name: Tight Studio
+homepage: https://tight.studio/
+
+check:
+  type: yaml
+  url: https://downloads.tight.studio/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

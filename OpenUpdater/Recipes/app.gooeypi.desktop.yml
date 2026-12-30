@@ -1,0 +1,16 @@
+id: app.gooeypi.desktop
+name: GooeyPi
+homepage: https://github.com/am-will/gooey-pi
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/am-will/gooey-pi/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/am-will/gooey-pi/releases/latest/download/GooeyPi-{version}-{arch}.zip
+  format: zip

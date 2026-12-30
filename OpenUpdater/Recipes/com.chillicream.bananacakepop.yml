@@ -1,0 +1,16 @@
+id: com.chillicream.bananacakepop
+name: Banana Cake Pop
+homepage: https://chillicream.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.chillicream.com/bananacakepop/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.chillicream.com/bananacakepop/BananaCakePop-{version}-mac-{arch}.dmg
+  format: dmg

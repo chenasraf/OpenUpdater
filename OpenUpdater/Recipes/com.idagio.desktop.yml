@@ -1,0 +1,12 @@
+id: com.idagio.desktop
+name: IDAGIO
+homepage: https://www.idagio.com/
+
+check:
+  type: yaml
+  url: https://dl.idagio.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://dl.idagio.com/IDAGIO-{version}.dmg
+  format: dmg

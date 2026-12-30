@@ -1,0 +1,12 @@
+id: com.glean.desktop
+name: Glean Desktop
+homepage: https://www.glean.com/glean-for-desktop
+
+check:
+  type: yaml
+  url: https://storage.googleapis.com/glean-downloads/glean-desktop-app/latest-mac.yml
+  path: version
+
+download:
+  url: https://storage.googleapis.com/glean-downloads/glean-desktop-app/Glean-darwin-universal-{version}.zip
+  format: zip

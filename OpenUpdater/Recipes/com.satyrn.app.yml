@@ -1,0 +1,16 @@
+id: com.satyrn.app
+name: Satyrn
+homepage: https://satyrn.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://satyrn-updates.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://satyrn-updates.s3.amazonaws.com/satyrn-{version}-{arch}.dmg
+  format: dmg

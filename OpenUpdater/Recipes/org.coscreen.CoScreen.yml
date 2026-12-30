@@ -1,0 +1,16 @@
+id: org.coscreen.CoScreen
+name: CoScreen
+homepage: https://www.coscreen.co/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://update.coscreen.org/stable-mac.yml
+  path: version
+
+download:
+  url: https://update.coscreen.org/CoScreen-{version}-stable-{arch}.dmg
+  format: dmg

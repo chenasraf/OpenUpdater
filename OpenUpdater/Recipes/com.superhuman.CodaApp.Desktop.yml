@@ -1,0 +1,12 @@
+id: com.superhuman.CodaApp.Desktop
+name: Superhuman Docs
+homepage: https://superhuman.com/docs
+
+check:
+  type: yaml
+  url: https://docs-desktop.superhuman.com/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://docs-desktop.superhuman.com/releases/Superhuman-Docs-{version}-universal.dmg
+  format: dmg

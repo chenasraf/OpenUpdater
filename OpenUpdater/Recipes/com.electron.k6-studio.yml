@@ -1,0 +1,23 @@
+id: com.electron.k6-studio
+name: k6 Studio
+homepage: https://grafana.com/docs/k6-studio
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: grafana/k6-studio
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^k6\.Studio-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/grafana/k6-studio/releases/download/{tag}/k6.Studio-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/grafana/k6-studio/releases/tag/{tag}

@@ -1,0 +1,16 @@
+id: org.leolabs.ableset
+name: AbleSet
+homepage: https://ableset.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://s3.amazonaws.com/download.ableset.app/mac{arch}/latest-mac.yml
+  path: version
+
+download:
+  url: https://s3.amazonaws.com/download.ableset.app/mac{arch}/AbleSet-{version}{arch}.dmg
+  format: dmg

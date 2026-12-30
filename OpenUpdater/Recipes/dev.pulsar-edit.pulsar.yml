@@ -1,0 +1,19 @@
+id: dev.pulsar-edit.pulsar
+name: Pulsar
+homepage: https://pulsar-edit.dev/
+
+check:
+  type: github_releases
+  repo: pulsar-edit/pulsar
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Silicon\.Mac\.Pulsar-\d+(?:\.\d+)+-arm64-mac\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/pulsar-edit/pulsar/releases/download/{tag}/Silicon.Mac.Pulsar-{version}-{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/pulsar-edit/pulsar/releases/tag/{tag}

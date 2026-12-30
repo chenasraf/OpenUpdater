@@ -1,0 +1,23 @@
+id: tech.dongdongbh.mindwtr
+name: Mindwtr
+homepage: https://github.com/dongdongbh/Mindwtr
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: dongdongbh/Mindwtr
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^mindwtr_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/dongdongbh/Mindwtr/releases/download/{tag}/mindwtr_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/dongdongbh/Mindwtr/releases/tag/{tag}

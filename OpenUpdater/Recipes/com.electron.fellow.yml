@@ -1,0 +1,11 @@
+id: com.electron.fellow
+name: Fellow
+homepage: https://fellow.app/
+
+check:
+  type: redirect
+  url: https://fellow.app/desktop/download/darwin/latest/
+  pattern: '/Fellow-(\d+(?:\.\d+)+)-universal\.dmg(?:[?#]|$)'
+
+download:
+  format: dmg

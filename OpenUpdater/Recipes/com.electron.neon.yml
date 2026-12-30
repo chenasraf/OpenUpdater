@@ -1,0 +1,19 @@
+id: com.electron.neon
+name: Neon Wallet
+homepage: https://github.com/CityOfZion/neon-wallet
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/CityOfZion/neon-wallet/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/CityOfZion/neon-wallet/releases/download/v{version}/Neon.{version}.{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/CityOfZion/neon-wallet/releases/tag/v{version}

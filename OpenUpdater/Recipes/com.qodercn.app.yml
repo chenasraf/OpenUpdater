@@ -1,0 +1,16 @@
+id: com.qodercn.app
+name: Qoder CN
+homepage: https://qoder.cn/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://static.qoder.com.cn/qoder-app/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://static.qoder.com.cn/qoder-app/releases/{version}/Qoder-CN-mac-{arch}.zip
+  format: zip

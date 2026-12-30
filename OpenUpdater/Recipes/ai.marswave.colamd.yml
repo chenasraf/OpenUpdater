@@ -1,0 +1,19 @@
+id: ai.marswave.colamd
+name: ColaMD
+homepage: https://colamd.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/marswaveai/ColaMD/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/marswaveai/ColaMD/releases/download/v{version}/ColaMD-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/marswaveai/ColaMD/releases/tag/v{version}

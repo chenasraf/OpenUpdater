@@ -1,0 +1,23 @@
+id: xyz.block.buzz.app
+name: Buzz
+homepage: https://github.com/block/buzz
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: block/buzz
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Buzz_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/block/buzz/releases/download/{tag}/Buzz_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/block/buzz/releases/tag/{tag}

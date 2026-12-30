@@ -1,0 +1,12 @@
+id: com.realbyteapps.moneymanagerpc
+name: MoneyManager
+homepage: https://realbyteapps.com/
+
+check:
+  type: yaml
+  url: https://download.realbyteapps.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.realbyteapps.com/MoneyManager-{version}-universal.dmg
+  format: dmg

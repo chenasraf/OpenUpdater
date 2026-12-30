@@ -1,0 +1,12 @@
+id: io.dcloud.HBuilderX
+name: HBuilderX
+homepage: https://www.dcloud.io/hbuilderx.html
+
+check:
+  type: json
+  url: https://download1.dcloud.net.cn/hbuilderx/release.json
+  path: version
+  download_path: files.[code=mac_simple_{arch}].path
+
+download:
+  format: dmg

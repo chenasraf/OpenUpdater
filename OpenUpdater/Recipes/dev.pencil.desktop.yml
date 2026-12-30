@@ -1,0 +1,19 @@
+id: dev.pencil.desktop
+name: Pen
+homepage: https://pen.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/highagency/pen-desktop-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/highagency/pen-desktop-releases/releases/download/v{version}/Pen-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/highagency/pen-desktop-releases/releases/tag/v{version}

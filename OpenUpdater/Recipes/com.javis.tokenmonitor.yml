@@ -1,0 +1,23 @@
+id: com.javis.tokenmonitor
+name: Token Monitor
+homepage: https://javis-ai.com/token-monitor/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: Javis603/token-monitor
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Token-Monitor-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/Javis603/token-monitor/releases/download/{tag}/Token-Monitor-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Javis603/token-monitor/releases/tag/{tag}

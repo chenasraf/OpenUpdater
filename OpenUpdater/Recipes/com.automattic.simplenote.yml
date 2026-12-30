@@ -1,0 +1,15 @@
+id: com.automattic.simplenote
+name: Simplenote
+homepage: https://github.com/Automattic/simplenote-electron
+
+check:
+  type: yaml
+  url: https://github.com/Automattic/simplenote-electron/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Automattic/simplenote-electron/releases/download/v{version}/Simplenote-macOS-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Automattic/simplenote-electron/releases/tag/v{version}

@@ -1,0 +1,19 @@
+id: com.eatbiscult.biscult
+name: Biscuit
+homepage: https://eatbiscuit.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/agata/dl.biscuit/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/agata/dl.biscuit/releases/download/{version}/Biscuit-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/agata/dl.biscuit/releases/tag/{version}

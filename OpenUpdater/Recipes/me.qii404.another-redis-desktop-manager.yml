@@ -1,0 +1,19 @@
+id: me.qii404.another-redis-desktop-manager
+name: Another Redis Desktop Manager
+homepage: https://github.com/qishibo/AnotherRedisDesktopManager/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/qishibo/AnotherRedisDesktopManager/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v{version}/Another-Redis-Desktop-Manager-mac-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/qishibo/AnotherRedisDesktopManager/releases/tag/v{version}

@@ -1,0 +1,18 @@
+id: com.jetbrains.rustrover
+name: RustRover
+homepage: https://www.jetbrains.com/rust/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=RR&latest=true&type=release
+  path: RR.0.version
+  download_path: RR.0.downloads.{arch}.link
+
+download:
+  format: dmg

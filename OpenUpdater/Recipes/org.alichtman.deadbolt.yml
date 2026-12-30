@@ -1,0 +1,23 @@
+id: org.alichtman.deadbolt
+name: Deadbolt
+homepage: https://github.com/alichtman/deadbolt
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: alichtman/deadbolt
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Deadbolt-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/alichtman/deadbolt/releases/download/{tag}/Deadbolt-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/alichtman/deadbolt/releases/tag/{tag}

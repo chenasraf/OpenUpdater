@@ -1,0 +1,12 @@
+id: ch.protonmeet.desktop
+name: Proton Meet
+homepage: https://proton.me/meet
+
+check:
+  type: json
+  url: https://proton.me/download/meet/macos/version.json
+  path: Releases.[CategoryName=Stable].Version
+  download_path: Releases.[CategoryName=Stable].File.0.Url
+
+download:
+  format: dmg

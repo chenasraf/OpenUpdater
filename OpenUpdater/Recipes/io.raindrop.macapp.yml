@@ -1,0 +1,19 @@
+id: io.raindrop.macapp
+name: Raindrop.io
+homepage: https://raindrop.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/raindropio/desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/raindropio/desktop/releases/download/v{version}/Raindrop-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/raindropio/desktop/releases/tag/v{version}

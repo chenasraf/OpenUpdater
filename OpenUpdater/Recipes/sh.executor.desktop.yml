@@ -1,0 +1,19 @@
+id: sh.executor.desktop
+name: Executor
+homepage: https://executor.sh/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/UsefulSoftwareCo/executor/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/UsefulSoftwareCo/executor/releases/download/v{version}/executor-desktop-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/UsefulSoftwareCo/executor/releases/tag/v{version}

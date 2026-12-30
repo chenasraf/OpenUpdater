@@ -1,0 +1,19 @@
+id: co.palokaj.battery
+name: Battery
+homepage: https://github.com/actuallymentor/battery/
+
+check:
+  type: github_releases
+  repo: actuallymentor/battery
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^battery-\d+(?:\.\d+)+-mac-arm64\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/actuallymentor/battery/releases/download/{tag}/battery-{version}-mac-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/actuallymentor/battery/releases/tag/{tag}

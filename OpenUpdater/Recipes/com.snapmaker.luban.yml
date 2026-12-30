@@ -1,0 +1,19 @@
+id: com.snapmaker.luban
+name: Snapmaker Luban
+homepage: https://snapmaker.com/snapmaker-luban
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/snapmaker/luban/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/snapmaker/luban/releases/download/v{version}/Snapmaker-Luban-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/snapmaker/luban/releases/tag/v{version}

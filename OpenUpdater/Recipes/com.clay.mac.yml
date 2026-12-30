@@ -1,0 +1,12 @@
+id: com.clay.mac
+name: Mesh
+homepage: https://me.sh/
+
+check:
+  type: yaml
+  url: https://assets.me.sh/mesh-desktop/mac/latest-mac.yml
+  path: version
+
+download:
+  url: https://assets.me.sh/mesh-desktop/mac/Mesh-{version}-universal.dmg
+  format: dmg

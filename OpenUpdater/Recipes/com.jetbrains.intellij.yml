@@ -1,0 +1,18 @@
+id: com.jetbrains.intellij
+name: IntelliJ IDEA
+homepage: https://www.jetbrains.com/idea/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=IIU&latest=true&type=release
+  path: IIU.0.version
+  download_path: IIU.0.downloads.{arch}.link
+
+download:
+  format: dmg

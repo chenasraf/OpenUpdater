@@ -1,0 +1,19 @@
+id: page.tine.Tine
+name: Tine
+homepage: https://tine.page/
+
+check:
+  type: github_releases
+  repo: martinkoutecky/tine
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Tine_\d+(?:\.\d+)+_universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/martinkoutecky/tine/releases/download/{tag}/Tine_{version}_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/martinkoutecky/tine/releases/tag/{tag}

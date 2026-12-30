@@ -1,0 +1,19 @@
+id: com.federicoterzi.espanso
+name: Espanso
+homepage: https://espanso.org/
+
+check:
+  type: github_releases
+  repo: espanso/espanso
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Espanso-Mac-Universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/espanso/espanso/releases/download/{tag}/Espanso-Mac-Universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/espanso/espanso/releases/tag/{tag}

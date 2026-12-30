@@ -1,0 +1,12 @@
+id: desktop.op.gg
+name: OP.GG Desktop
+homepage: https://op.gg/desktop/
+
+check:
+  type: yaml
+  url: https://desktop-patch.op.gg/update/general/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktop-patch.op.gg/update/general/OP.GG-{version}-universal.dmg
+  format: dmg

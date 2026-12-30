@@ -1,0 +1,23 @@
+id: com.deskreen-ce.app
+name: Deskreen CE
+homepage: https://deskreen.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: pavlobu/deskreen
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^deskreen-ce-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/pavlobu/deskreen/releases/download/{tag}/deskreen-ce-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/pavlobu/deskreen/releases/tag/{tag}

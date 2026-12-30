@@ -1,0 +1,16 @@
+id: co.posit.positron
+name: Positron
+homepage: https://positron.posit.co/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://cdn.posit.co/positron/releases/mac/{arch}/releases.json
+  path: codeoss_version
+  download_path: url
+
+download:
+  format: zip

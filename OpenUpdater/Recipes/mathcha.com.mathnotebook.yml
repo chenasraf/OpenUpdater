@@ -1,0 +1,16 @@
+id: mathcha.com.mathnotebook
+name: Mathcha Notebook
+homepage: https://www.mathcha.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://notebook-downloads.mathcha.io/public/latest-mac.yml
+  path: version
+
+download:
+  url: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-{version}{arch}-mac.zip
+  format: zip

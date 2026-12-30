@@ -1,0 +1,19 @@
+id: com.clawd.on-desk
+name: Clawd on Desk
+homepage: https://github.com/rullerzhou-afk/clawd-on-desk
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v{version}/Clawd-on-Desk-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/v{version}

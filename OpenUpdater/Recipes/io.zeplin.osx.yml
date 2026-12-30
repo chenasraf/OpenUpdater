@@ -1,0 +1,12 @@
+id: io.zeplin.osx
+name: Zeplin
+homepage: https://zeplin.io/
+
+check:
+  type: json
+  url: https://eo2g77bw567gdu7qmz2g4ezsyi0ybgpa.lambda-url.us-west-2.on.aws/?version=0.0.0
+  path: name
+  download_path: url
+
+download:
+  format: zip

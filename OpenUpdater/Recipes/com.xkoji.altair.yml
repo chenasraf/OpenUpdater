@@ -1,0 +1,19 @@
+id: com.xkoji.altair
+name: Altair GraphQL Client
+homepage: https://altairgraphql.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/altair-graphql/altair/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/altair-graphql/altair/releases/download/v{version}/altair_{version}_{arch}_mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/altair-graphql/altair/releases/tag/v{version}

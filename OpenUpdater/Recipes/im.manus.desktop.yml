@@ -1,0 +1,12 @@
+id: im.manus.desktop
+name: Manus
+homepage: https://manus.im/desktop
+
+check:
+  type: yaml
+  url: https://download.manus.im/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

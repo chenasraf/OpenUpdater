@@ -1,0 +1,18 @@
+id: sh.loft.devpod
+name: DevPod
+homepage: https://devpod.sh/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/loft-sh/devpod/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/loft-sh/devpod/releases/tag/v{version}

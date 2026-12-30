@@ -1,0 +1,20 @@
+id: cc.arduino.IDE2
+name: Arduino IDE
+homepage: https://www.arduino.cc/en/software
+
+arch:
+  arm64: arm64
+  x86_64: 64bit
+
+check:
+  type: github_releases
+  repo: arduino/arduino-ide
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^arduino-ide_\d+(?:\.\d+)+_macOS_arm64\.dmg$'
+
+download:
+  url: https://github.com/arduino/arduino-ide/releases/download/{tag}/arduino-ide_{version}_macOS_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/arduino/arduino-ide/releases/tag/{tag}

@@ -1,0 +1,20 @@
+id: org.minizinc.MiniZincIDE
+name: MiniZincIDE
+homepage: https://www.minizinc.org/index.html
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: MiniZinc/MiniZincIDE
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^MiniZincIDE-\d+(?:\.\d+)+-aarch64-apple-darwin\.dmg$'
+
+download:
+  url: https://github.com/MiniZinc/MiniZincIDE/releases/download/{tag}/MiniZincIDE-{version}-{arch}-apple-darwin.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/MiniZinc/MiniZincIDE/releases/tag/{tag}

@@ -1,0 +1,16 @@
+id: io.capacities.app
+name: Capacities
+homepage: https://capacities.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://2vks4.upcloudobjects.com/capacities-desktop-app/latest-mac.yml
+  path: version
+
+download:
+  url: https://2vks4.upcloudobjects.com/capacities-desktop-app/Capacities-{version}{arch}.dmg
+  format: dmg

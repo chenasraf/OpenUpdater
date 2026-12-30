@@ -1,0 +1,19 @@
+id: com.freellmapi.desktop
+name: FreeLLMAPI
+homepage: https://freellmapi.co/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/tashfeenahmed/freellmapi/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v{version}/FreeLLMAPI-{version}-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tashfeenahmed/freellmapi/releases/tag/v{version}

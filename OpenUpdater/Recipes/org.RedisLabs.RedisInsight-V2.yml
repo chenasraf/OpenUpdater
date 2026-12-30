@@ -1,0 +1,16 @@
+id: org.RedisLabs.RedisInsight-V2
+name: Redis Insight
+homepage: https://redis.io/insight/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://s3.amazonaws.com/redisinsight.download/public/upgrades-v3/latest-mac.yml
+  path: version
+
+download:
+  url: https://s3.amazonaws.com/redisinsight.download/public/releases/{version}/Redis-Insight-mac-{arch}.dmg
+  format: dmg

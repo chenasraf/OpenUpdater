@@ -1,0 +1,19 @@
+id: sh.zoid.meru
+name: Meru
+homepage: https://meru.so/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/zoidsh/meru/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/zoidsh/meru/releases/download/v{version}/Meru-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zoidsh/meru/releases/tag/v{version}

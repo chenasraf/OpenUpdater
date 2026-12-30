@@ -1,0 +1,19 @@
+id: app.responsively
+name: Responsively
+homepage: https://responsively.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/responsively-org/responsively-app-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/responsively-org/responsively-app-releases/releases/download/v{version}/ResponsivelyApp-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/responsively-org/responsively-app-releases/releases/tag/v{version}

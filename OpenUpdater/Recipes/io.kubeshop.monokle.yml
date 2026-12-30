@@ -1,0 +1,15 @@
+id: io.kubeshop.monokle
+name: Monokle
+homepage: https://github.com/kubeshop/monokle
+
+check:
+  type: yaml
+  url: https://github.com/kubeshop/monokle/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/kubeshop/monokle/releases/download/v{version}/Monokle-mac-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/kubeshop/monokle/releases/tag/v{version}

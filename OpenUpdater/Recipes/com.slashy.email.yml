@@ -1,0 +1,12 @@
+id: com.slashy.email
+name: Slashy
+homepage: https://www.slashy.com/
+
+check:
+  type: yaml
+  url: https://dl.slashy.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://dl.slashy.com/Slashy-{version}-universal.dmg
+  format: dmg

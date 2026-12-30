@@ -1,0 +1,12 @@
+id: com.texpile.desktop
+name: Texpile
+homepage: https://texpile.com/
+
+check:
+  type: yaml
+  url: https://dl.texpile.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://dl.texpile.com/v{version}/Texpile-{version}.dmg
+  format: dmg

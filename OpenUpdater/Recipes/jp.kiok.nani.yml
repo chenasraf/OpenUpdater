@@ -1,0 +1,12 @@
+id: jp.kiok.nani
+name: Nani Translate
+homepage: https://nani.now/
+
+check:
+  type: yaml
+  url: https://nani-desktop.kiok.jp/artifacts/latest-mac.yml
+  path: version
+
+download:
+  url: https://nani-desktop.kiok.jp/artifacts/nani-{version}.dmg
+  format: dmg

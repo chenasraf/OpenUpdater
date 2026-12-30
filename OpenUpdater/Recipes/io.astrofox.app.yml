@@ -1,0 +1,19 @@
+id: io.astrofox.app
+name: Astrofox
+homepage: https://astrofox.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/astrofox-io/astrofox/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/astrofox-io/astrofox/releases/download/v{version}/Astrofox-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/astrofox-io/astrofox/releases/tag/v{version}

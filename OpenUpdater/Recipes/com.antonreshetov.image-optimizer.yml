@@ -1,0 +1,19 @@
+id: com.antonreshetov.image-optimizer
+name: Image Optimizer
+homepage: https://github.com/antonreshetov/image-optimizer
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/antonreshetov/image-optimizer/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/antonreshetov/image-optimizer/releases/download/v{version}/image-optimizer-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/antonreshetov/image-optimizer/releases/tag/v{version}

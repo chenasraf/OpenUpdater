@@ -1,0 +1,19 @@
+id: com.roldanjr.pomatez
+name: Pomatez
+homepage: https://zidoro.github.io/pomatez
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/zidoro/pomatez/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/zidoro/pomatez/releases/download/v{version}/Pomatez-v{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zidoro/pomatez/releases/tag/v{version}

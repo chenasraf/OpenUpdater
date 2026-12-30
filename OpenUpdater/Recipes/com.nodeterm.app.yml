@@ -1,0 +1,19 @@
+id: com.nodeterm.app
+name: nodeterm
+homepage: https://nodeterm.dev/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/eneskirca/nodeterm/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/eneskirca/nodeterm/releases/download/v{version}/nodeterm-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/eneskirca/nodeterm/releases/tag/v{version}

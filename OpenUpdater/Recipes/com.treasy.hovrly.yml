@@ -1,0 +1,15 @@
+id: com.treasy.hovrly
+name: Hovrly
+homepage: https://hovrly.com/
+
+check:
+  type: yaml
+  url: https://github.com/tarutin/hovrly/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/tarutin/hovrly/releases/download/v{version}/Hovrly-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tarutin/hovrly/releases/tag/v{version}

@@ -1,0 +1,16 @@
+id: com.desktime.DeskTime
+name: DeskTime
+homepage: https://desktime.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://desktime.com/storage/updates/electro-builder-auto-updater/stable/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktime.com/storage/updates/electro-builder-auto-updater/stable/DeskTime-{version}-{arch}.dmg
+  format: dmg

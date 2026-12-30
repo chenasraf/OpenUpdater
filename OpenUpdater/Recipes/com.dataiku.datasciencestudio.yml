@@ -1,0 +1,12 @@
+id: com.dataiku.datasciencestudio
+name: Dataiku Data Science Studio
+homepage: https://www.dataiku.com/
+
+check:
+  type: yaml
+  url: https://cdn.downloads.dataiku.com/public/launcher/macos/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

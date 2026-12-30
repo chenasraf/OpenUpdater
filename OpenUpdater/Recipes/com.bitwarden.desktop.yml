@@ -1,0 +1,19 @@
+id: com.bitwarden.desktop
+name: Bitwarden
+homepage: https://bitwarden.com/
+
+check:
+  type: github_releases
+  repo: bitwarden/clients
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^bit-Bitwarden-\d+(?:\.\d+)+-universal\.dmg$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/bitwarden/clients/releases/download/{tag}/bit-Bitwarden-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/bitwarden/clients/releases/tag/{tag}

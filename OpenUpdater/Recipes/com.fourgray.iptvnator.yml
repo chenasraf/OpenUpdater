@@ -1,0 +1,19 @@
+id: com.fourgray.iptvnator
+name: IPTVnator
+homepage: https://github.com/4gray/iptvnator
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/4gray/iptvnator/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/4gray/iptvnator/releases/download/v{version}/iptvnator-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/4gray/iptvnator/releases/tag/v{version}

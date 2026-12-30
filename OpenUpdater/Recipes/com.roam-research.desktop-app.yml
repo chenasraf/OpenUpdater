@@ -1,0 +1,12 @@
+id: com.roam-research.desktop-app
+name: Roam Research
+homepage: https://roamresearch.com/
+
+check:
+  type: yaml
+  url: https://roam-electron-deploy.s3.amazonaws.com/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

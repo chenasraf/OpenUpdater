@@ -1,0 +1,19 @@
+id: io.kopia.ui
+name: KopiaUI
+homepage: https://kopia.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/kopia/kopia/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/kopia/kopia/releases/download/v{version}/KopiaUI-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/kopia/kopia/releases/tag/v{version}

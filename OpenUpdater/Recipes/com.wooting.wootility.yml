@@ -1,0 +1,12 @@
+id: com.wooting.wootility
+name: Wootility
+homepage: https://wooting.io/wootility
+
+check:
+  type: yaml
+  url: https://wootility-updates.ams3.digitaloceanspaces.com/wootility-mac/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

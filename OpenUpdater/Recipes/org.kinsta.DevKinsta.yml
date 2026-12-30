@@ -1,0 +1,16 @@
+id: org.kinsta.DevKinsta
+name: DevKinsta
+homepage: https://devkinsta.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://devkinsta-updates.s3.amazonaws.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://devkinsta-updates.s3.amazonaws.com/DevKinsta-{version}-{arch}.zip
+  format: zip

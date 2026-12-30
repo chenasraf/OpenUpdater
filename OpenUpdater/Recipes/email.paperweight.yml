@@ -1,0 +1,15 @@
+id: email.paperweight
+name: Paperweight
+homepage: https://www.paperweight.email/
+
+check:
+  type: yaml
+  url: https://github.com/wslyvh/paperweight/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/wslyvh/paperweight/releases/download/v{version}/Paperweight-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/wslyvh/paperweight/releases/tag/v{version}

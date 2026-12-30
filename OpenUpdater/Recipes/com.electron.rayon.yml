@@ -1,0 +1,16 @@
+id: com.electron.rayon
+name: Rayon
+homepage: https://www.rayon.design/download
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://rayon-electron.s3.eu-west-3.amazonaws.com/rayon-electron/rayon-electron/latest-mac.yml
+  path: version
+
+download:
+  url: https://rayon-electron.s3.eu-west-3.amazonaws.com/rayon-electron/rayon-electron/rayon-electron-{version}-{arch}.dmg
+  format: dmg

@@ -1,0 +1,16 @@
+id: com.markeron.app
+name: MarkerOn
+homepage: https://github.com/ifer47/markeron
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://github.com/ifer47/markeron/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

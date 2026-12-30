@@ -1,0 +1,12 @@
+id: com.canva.CanvaDesktop
+name: Canva
+homepage: https://www.canva.com/
+
+check:
+  type: yaml
+  url: https://desktop-release.canva.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktop-release.canva.com/Canva-{version}-universal.dmg
+  format: dmg

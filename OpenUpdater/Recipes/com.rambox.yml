@@ -1,0 +1,15 @@
+id: com.rambox
+name: Rambox
+homepage: https://rambox.app/
+
+check:
+  type: yaml
+  url: https://github.com/ramboxapp/download/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/ramboxapp/download/releases/download/v{version}/Rambox-{version}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/ramboxapp/download/releases/tag/v{version}

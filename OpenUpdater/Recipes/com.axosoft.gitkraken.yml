@@ -1,0 +1,16 @@
+id: com.axosoft.gitkraken
+name: GitKraken
+homepage: https://www.gitkraken.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: json
+  url: https://release.gitkraken.com/darwin{arch}/RELEASES?v=0.0.0&darwin=999
+  path: name
+  download_path: url
+
+download:
+  format: zip

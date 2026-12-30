@@ -1,0 +1,19 @@
+id: com.electron.mqttx
+name: MQTTX
+homepage: https://mqttx.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/emqx/MQTTX/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/emqx/MQTTX/releases/download/v{version}/MQTTX-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/emqx/MQTTX/releases/tag/v{version}

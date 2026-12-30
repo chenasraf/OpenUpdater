@@ -1,0 +1,19 @@
+id: com.nordicsemi.nrfconnect
+name: nRF Connect for Desktop
+homepage: https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-Desktop
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/nordicsemi/pc-nrfconnect-launcher/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/nordicsemi/pc-nrfconnect-launcher/releases/download/v{version}/nrfconnect-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/nordicsemi/pc-nrfconnect-launcher/releases/tag/v{version}

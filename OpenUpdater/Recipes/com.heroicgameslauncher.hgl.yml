@@ -1,0 +1,19 @@
+id: com.heroicgameslauncher.hgl
+name: Heroic Games Launcher
+homepage: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v{version}/Heroic-{version}-macOS-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/tag/v{version}

@@ -1,0 +1,19 @@
+id: so.amie.electron-app
+name: Amie
+homepage: https://amie.so/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/amieso/electron-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/amieso/electron-releases/releases/download/v{version}/Amie-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/amieso/electron-releases/releases/tag/v{version}

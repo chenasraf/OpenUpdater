@@ -1,0 +1,12 @@
+id: com.oculus.odh
+name: Meta VR Developer Hub
+homepage: https://developer.oculus.com/meta-quest-developer-hub/
+
+check:
+  type: yaml
+  url: https://www.oculus.com/electron-updates/mqdh/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

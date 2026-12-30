@@ -1,0 +1,19 @@
+id: eu.magiksoft.aiderdesk
+name: AiderDesk
+homepage: https://github.com/hotovo/aider-desk
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/magiksoft/aider-desk/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/magiksoft/aider-desk/releases/download/v{version}/aider-desk-{version}-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/magiksoft/aider-desk/releases/tag/v{version}

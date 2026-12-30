@@ -1,0 +1,19 @@
+id: it.focusense.input-app
+name: Input
+homepage: https://worklouder.cc/input
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/worklouder/input-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/worklouder/input-releases/releases/download/v{version}/input-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/worklouder/input-releases/releases/tag/v{version}

@@ -1,0 +1,12 @@
+id: com.google.drivefs
+name: Google Drive
+homepage: https://www.google.com/drive/download/
+
+check:
+  type: html
+  url: https://support.google.com/a/answer/7577057?hl=en
+  pattern: '(?i)\bmacOS:(?:\s|</?(?:strong|em)>)*Version\s+(\d+\.\d+)\b'
+
+installed_version:
+  key: CFBundleShortVersionString
+  pattern: '^(\d+\.\d+)'

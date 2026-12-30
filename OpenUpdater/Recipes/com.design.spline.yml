@@ -1,0 +1,16 @@
+id: com.design.spline
+name: Spline
+homepage: https://spline.design/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-{version}-{arch}.mac.zip
+  format: zip

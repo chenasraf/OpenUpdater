@@ -1,0 +1,19 @@
+id: com.electron.ollama
+name: Ollama
+homepage: https://ollama.com/
+
+check:
+  type: github_releases
+  repo: ollama/ollama
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Ollama-darwin\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/ollama/ollama/releases/download/{tag}/Ollama-darwin.zip
+  format: zip
+
+changelog:
+  url: https://github.com/ollama/ollama/releases/tag/{tag}

@@ -1,0 +1,12 @@
+id: com.electron.multiviewer-for-f1
+name: MultiViewer
+homepage: https://multiviewer.app/
+
+check:
+  type: json
+  url: https://api.multiviewer.dev/api/v1/releases/latest
+  path: version
+  download_path: downloads.[platform=darwin_{arch},type=download,url~.dmg].url
+
+download:
+  format: dmg

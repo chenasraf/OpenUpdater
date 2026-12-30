@@ -1,0 +1,23 @@
+id: com.zettlr.app
+name: Zettlr
+homepage: https://www.zettlr.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: Zettlr/Zettlr
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Zettlr-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/Zettlr/Zettlr/releases/download/{tag}/Zettlr-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Zettlr/Zettlr/releases/tag/{tag}

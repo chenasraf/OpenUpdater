@@ -1,0 +1,16 @@
+id: org.streetwriters.notesnook
+name: Notesnook
+homepage: https://notesnook.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://notesnook.com/api/v1/releases/darwin/latest/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/streetwriters/notesnook/releases/download/v{version}/notesnook_mac_{arch}.dmg
+  format: dmg

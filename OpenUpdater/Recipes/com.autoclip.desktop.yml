@@ -1,0 +1,18 @@
+id: com.autoclip.desktop
+name: AutoClip Desktop
+homepage: https://autoclip.tv/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/zhouxiaoka/autoclip/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/zhouxiaoka/autoclip/releases/tag/v{version}

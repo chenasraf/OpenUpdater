@@ -1,0 +1,16 @@
+id: dev.steffey.atemOSC
+name: atemOSC
+homepage: https://atemosc.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://atemosc.com/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://atemosc.com/download/atemOSC-{version}{arch}.dmg
+  format: dmg

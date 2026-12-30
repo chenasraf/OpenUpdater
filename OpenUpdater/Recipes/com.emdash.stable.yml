@@ -1,0 +1,19 @@
+id: com.emdash.stable
+name: Emdash
+homepage: https://www.emdash.sh/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/generalaction/emdash/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/generalaction/emdash/releases/download/v{version}/emdash-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/generalaction/emdash/releases/tag/v{version}

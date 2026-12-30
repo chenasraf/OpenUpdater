@@ -1,0 +1,23 @@
+id: com.oxideterm.app
+name: OxideTerm
+homepage: https://oxideterm.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: AnalyseDeCircuit/oxideterm
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^OxideTerm_\d+(?:\.\d+)+_macos_arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/AnalyseDeCircuit/oxideterm/releases/download/{tag}/OxideTerm_{version}_macos_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/AnalyseDeCircuit/oxideterm/releases/tag/{tag}

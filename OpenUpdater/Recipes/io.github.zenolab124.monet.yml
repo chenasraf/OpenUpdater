@@ -1,0 +1,18 @@
+id: io.github.zenolab124.monet
+name: Monet
+homepage: https://github.com/zenolab124/monet
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/zenolab124/monet/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/zenolab124/monet/releases/tag/v{version}

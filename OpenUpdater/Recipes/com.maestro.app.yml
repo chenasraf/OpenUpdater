@@ -1,0 +1,19 @@
+id: com.maestro.app
+name: Maestro
+homepage: https://runmaestro.ai/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/RunMaestro/Maestro/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/RunMaestro/Maestro/releases/download/v{version}/maestro-{version}-{arch}-mac.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/RunMaestro/Maestro/releases/tag/v{version}

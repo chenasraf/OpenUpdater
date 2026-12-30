@@ -1,0 +1,12 @@
+id: com.taperlabs.shadow
+name: Shadow
+homepage: https://www.shadow.do/
+
+check:
+  type: yaml
+  url: https://cdn.shadow.do/releases/mac/latest/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

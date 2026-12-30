@@ -1,0 +1,19 @@
+id: com.hive.app
+name: Hive
+homepage: https://github.com/morapelker/hive
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/morapelker/hive/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/morapelker/hive/releases/download/v{version}/Hive-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/morapelker/hive/releases/tag/v{version}

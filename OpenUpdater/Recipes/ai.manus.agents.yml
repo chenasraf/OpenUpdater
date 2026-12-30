@@ -1,0 +1,12 @@
+id: ai.manus.agents
+name: Cue
+homepage: https://cue.im/
+
+check:
+  type: yaml
+  url: https://download.cue.im/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

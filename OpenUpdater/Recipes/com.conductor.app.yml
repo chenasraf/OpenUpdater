@@ -1,0 +1,16 @@
+id: com.conductor.app
+name: Conductor
+homepage: https://conductor.build/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://cdn.crabnebula.app/update/melty/conductor/darwin-{arch}/latest
+  path: version
+  download_path: url
+
+download:
+  format: tar

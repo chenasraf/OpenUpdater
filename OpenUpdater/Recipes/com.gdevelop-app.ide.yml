@@ -1,0 +1,15 @@
+id: com.gdevelop-app.ide
+name: GDevelop
+homepage: https://gdevelop.io/
+
+check:
+  type: yaml
+  url: https://github.com/4ian/GDevelop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/4ian/GDevelop/releases/download/v{version}/GDevelop-5-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/4ian/GDevelop/releases/tag/v{version}

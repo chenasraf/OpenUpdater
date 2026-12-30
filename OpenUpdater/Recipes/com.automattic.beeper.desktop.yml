@@ -1,0 +1,16 @@
+id: com.automattic.beeper.desktop
+name: Beeper
+homepage: https://www.beeper.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://api.beeper.com/desktop/update-feed.json?bundleID=com.automattic.beeper.desktop&platform=macos&arch={arch}&channel=stable
+  path: version
+  download_path: url
+
+download:
+  format: zip

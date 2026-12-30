@@ -1,0 +1,15 @@
+id: io.bdash
+name: Bdash
+homepage: https://github.com/bdash-app/bdash
+
+check:
+  type: yaml
+  url: https://github.com/bdash-app/bdash/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/bdash-app/bdash/releases/download/v{version}/Bdash-{version}-universal-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/bdash-app/bdash/releases/tag/v{version}

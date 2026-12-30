@@ -1,0 +1,12 @@
+id: com.electron.shortwave
+name: Shortwave
+homepage: https://www.shortwave.com/
+
+check:
+  type: json
+  url: https://storage.googleapis.com/shortwave-downloads/desktop_app/darwin/universal/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://storage.googleapis.com/shortwave-downloads/desktop_app/darwin/universal/Shortwave-darwin-universal-{version}.zip
+  format: zip

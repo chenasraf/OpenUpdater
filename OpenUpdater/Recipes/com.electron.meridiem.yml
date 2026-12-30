@@ -1,0 +1,12 @@
+id: com.electron.meridiem
+name: Meridiem
+homepage: https://meridiem.markwhen.com/
+
+check:
+  type: json
+  url: https://storage.googleapis.com/markwhen_binaries/Meridiem/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://downloads.markwhen.com/Meridiem/darwin/{arch}/Meridiem-darwin-{arch}-{version}.zip
+  format: zip

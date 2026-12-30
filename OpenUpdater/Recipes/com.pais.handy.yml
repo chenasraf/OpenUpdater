@@ -1,0 +1,23 @@
+id: com.pais.handy
+name: Handy
+homepage: https://handy.computer/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: cjpais/Handy
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Handy_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/cjpais/Handy/releases/download/{tag}/Handy_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/cjpais/Handy/releases/tag/{tag}

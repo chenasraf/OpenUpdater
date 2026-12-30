@@ -1,0 +1,12 @@
+id: me.proton.lumo-app
+name: Lumo
+homepage: https://proton.me/lumo
+
+check:
+  type: json
+  url: https://proton.me/download/lumo/desktop/macos/v1/version.json
+  path: Releases.[CategoryName=Stable].Version
+  download_path: Releases.[CategoryName=Stable].File.0.Url
+
+download:
+  format: dmg

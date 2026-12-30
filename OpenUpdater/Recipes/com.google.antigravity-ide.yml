@@ -1,0 +1,16 @@
+id: com.google.antigravity-ide
+name: Google Antigravity IDE
+homepage: https://antigravity.google/product/antigravity-ide
+
+arch:
+  arm64: arm
+  x86_64: x64
+
+check:
+  type: html
+  url: https://antigravity.google/download/
+  pattern: 'https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/(\d+(?:\.\d+)+)-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg(?=["\s]|$)'
+  download_pattern: '(https://edgedl\.me\.gvt1\.com/edgedl/release2/[^/"\s]+/antigravity/stable/\d+(?:\.\d+)+-\d+/darwin-{arch}/Antigravity(?:%20| )IDE\.dmg)(?=["\s]|$)'
+
+download:
+  format: dmg

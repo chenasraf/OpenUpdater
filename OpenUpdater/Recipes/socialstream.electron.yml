@@ -1,0 +1,23 @@
+id: socialstream.electron
+name: Social Stream
+homepage: https://socialstream.ninja/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: steveseguin/social_stream
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^socialstreamninja_mac_v\d+(?:\.\d+)+_arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/steveseguin/social_stream/releases/download/{tag}/socialstreamninja_mac_v{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/steveseguin/social_stream/releases/tag/{tag}

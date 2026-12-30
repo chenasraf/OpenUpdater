@@ -1,0 +1,12 @@
+id: io.productive
+name: Productive
+homepage: https://productive.io/
+
+check:
+  type: yaml
+  url: https://download.productive.io/desktop/electron/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

@@ -1,0 +1,19 @@
+id: com.openwebui.desktop
+name: Open WebUI
+homepage: https://openwebui.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/open-webui/desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/open-webui/desktop/releases/download/v{version}/open-webui-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/open-webui/desktop/releases/tag/v{version}

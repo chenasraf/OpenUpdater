@@ -1,0 +1,16 @@
+id: fm.qmk.toolbox
+name: QMK Toolbox
+homepage: https://qmk.fm/
+
+check:
+  type: github_releases
+  repo: qmk/qmk_toolbox
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^qmk_toolbox-macOS\.app\.zip$'
+
+download:
+  url: https://github.com/qmk/qmk_toolbox/releases/download/{tag}/qmk_toolbox-macOS.app.zip
+  format: zip
+
+changelog:
+  url: https://github.com/qmk/qmk_toolbox/releases/tag/{tag}

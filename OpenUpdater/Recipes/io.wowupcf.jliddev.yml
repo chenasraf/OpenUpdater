@@ -1,0 +1,19 @@
+id: io.wowupcf.jliddev
+name: WowUp-CF
+homepage: https://wowup.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/WowUp/WowUp.CF/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/WowUp/WowUp.CF/releases/download/v{version}/WowUp-CF-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/WowUp/WowUp.CF/releases/tag/v{version}

@@ -1,0 +1,12 @@
+id: com.webull.desktop.v1
+name: Webull
+homepage: https://www.webull.com/
+
+check:
+  type: json
+  url: https://infoapi.webullfintech.com/api/operation/appver/last?platform=qt_mac_global
+  path: latestAppVersion
+  download_path: upgradeUrl
+
+download:
+  format: dmg

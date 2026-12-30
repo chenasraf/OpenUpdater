@@ -1,0 +1,19 @@
+id: pile.un.ms
+name: Pile
+homepage: https://udara.io/pile/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/UdaraJay/Pile/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/UdaraJay/Pile/releases/download/v{version}/Pile-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/UdaraJay/Pile/releases/tag/v{version}

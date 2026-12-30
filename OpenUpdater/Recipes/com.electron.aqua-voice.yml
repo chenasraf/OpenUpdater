@@ -1,0 +1,16 @@
+id: com.electron.aqua-voice
+name: Aqua Voice
+homepage: https://aquavoice.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://aqua-desktop-builds.s3.amazonaws.com/aqua-voice-updates/darwin/{arch}/RELEASES.json
+  path: currentRelease
+  download_path: releases.0.updateTo.url
+
+download:
+  format: zip

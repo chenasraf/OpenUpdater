@@ -1,0 +1,19 @@
+id: app.ravenreader
+name: Raven Reader
+homepage: https://ravenreader.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/mrgodhani/raven-reader/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v{version}/raven-reader-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/mrgodhani/raven-reader/releases/tag/v{version}

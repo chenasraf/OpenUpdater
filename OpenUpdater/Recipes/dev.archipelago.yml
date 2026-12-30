@@ -1,0 +1,19 @@
+id: dev.archipelago
+name: Archipelago
+homepage: https://github.com/npezza93/archipelago
+
+check:
+  type: github_releases
+  repo: npezza93/archipelago
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Archipelago\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/npezza93/archipelago/releases/download/{tag}/Archipelago.zip
+  format: zip
+
+changelog:
+  url: https://github.com/npezza93/archipelago/releases/tag/{tag}

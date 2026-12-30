@@ -1,0 +1,19 @@
+id: io.masscode.app
+name: massCode
+homepage: https://masscode.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/massCodeIO/massCode/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/massCodeIO/massCode/releases/download/v{version}/massCode-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/massCodeIO/massCode/releases/tag/v{version}

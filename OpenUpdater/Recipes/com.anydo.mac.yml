@@ -1,0 +1,12 @@
+id: com.anydo.mac
+name: Any.do
+homepage: https://www.any.do/
+
+check:
+  type: yaml
+  url: https://electron-app.any.do/latest-mac.yml
+  path: version
+
+download:
+  url: https://electron-app.any.do/Anydo-{version}-universal.dmg
+  format: dmg

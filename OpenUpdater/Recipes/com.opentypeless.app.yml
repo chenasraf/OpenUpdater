@@ -1,0 +1,16 @@
+id: com.opentypeless.app
+name: OpenTypeless
+homepage: https://github.com/tover0314-w/opentypeless
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://github.com/tover0314-w/opentypeless/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

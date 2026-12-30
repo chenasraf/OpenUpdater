@@ -1,0 +1,15 @@
+id: tv.plex.plexamp
+name: Plexamp
+homepage: https://plexamp.com/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://plexamp.plex.tv/desktop/tauri-update.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

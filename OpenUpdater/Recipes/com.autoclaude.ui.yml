@@ -1,0 +1,19 @@
+id: com.autoclaude.ui
+name: Auto Claude
+homepage: https://aperant.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/AndyMik90/Aperant/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/AndyMik90/Aperant/releases/download/v{version}/Auto-Claude-{version}-darwin-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/AndyMik90/Aperant/releases/tag/v{version}

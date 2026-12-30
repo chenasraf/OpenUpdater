@@ -1,0 +1,18 @@
+id: com.meetily.ai
+name: Meetily
+homepage: https://meetily.ai/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/Zackriya-Solutions/meetily/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/Zackriya-Solutions/meetily/releases/tag/v{version}

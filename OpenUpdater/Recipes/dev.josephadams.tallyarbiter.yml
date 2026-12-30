@@ -1,0 +1,19 @@
+id: dev.josephadams.tallyarbiter
+name: TallyArbiter
+homepage: https://www.tallyarbiter.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/josephdadams/TallyArbiter/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/josephdadams/TallyArbiter/releases/download/v{version}/tallyarbiter-v{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/josephdadams/TallyArbiter/releases/tag/v{version}

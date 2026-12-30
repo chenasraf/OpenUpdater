@@ -1,0 +1,23 @@
+id: com.hyprnote.stable
+name: Anarlog
+homepage: https://anarlog.so/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: fastrepl/anarlog
+  tag_pattern: '^desktop_v\d+(?:\.\d+)+$'
+  asset_pattern: '^anarlog-macos-aarch64\.dmg$'
+
+version:
+  strip_prefix: desktop_v
+
+download:
+  url: https://github.com/fastrepl/anarlog/releases/download/{tag}/anarlog-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/fastrepl/anarlog/releases/tag/{tag}

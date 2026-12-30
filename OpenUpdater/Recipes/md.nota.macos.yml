@@ -1,0 +1,20 @@
+id: md.nota.macos
+name: Nota
+homepage: https://nota.md/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: github_releases
+  repo: notaapp/releases
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^Nota-\d+(?:\.\d+)+-arm64-mac\.zip$'
+
+download:
+  url: https://github.com/notaapp/releases/releases/download/{tag}/Nota-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/notaapp/releases/releases/tag/{tag}

@@ -1,0 +1,23 @@
+id: com.shellrs.ShellRS
+name: ShellRS
+homepage: https://shellrs.com/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: github_releases
+  repo: since2006/shell-rs
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^ShellRS-\d+(?:\.\d+)+-macos-aarch64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/since2006/shell-rs/releases/download/{tag}/ShellRS-{version}-macos-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/since2006/shell-rs/releases/tag/{tag}

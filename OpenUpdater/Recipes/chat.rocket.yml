@@ -1,0 +1,15 @@
+id: chat.rocket
+name: Rocket.Chat
+homepage: https://rocket.chat/
+
+check:
+  type: yaml
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/{version}/rocketchat-{version}-mac.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/tag/{version}

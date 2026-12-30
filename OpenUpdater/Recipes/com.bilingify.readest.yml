@@ -1,0 +1,19 @@
+id: com.bilingify.readest
+name: Readest
+homepage: https://readest.com/
+
+check:
+  type: github_releases
+  repo: readest/readest
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Readest_\d+(?:\.\d+)+_universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/readest/readest/releases/download/{tag}/Readest_{version}_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/readest/readest/releases/tag/{tag}

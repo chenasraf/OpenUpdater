@@ -1,0 +1,23 @@
+id: garden.chiri.Chiri
+name: Chiri
+homepage: https://github.com/chiriapp/chiri
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: chiriapp/chiri
+  tag_pattern: '^app-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Chiri_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: app-v
+
+download:
+  url: https://github.com/chiriapp/chiri/releases/download/{tag}/Chiri_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/chiriapp/chiri/releases/tag/{tag}

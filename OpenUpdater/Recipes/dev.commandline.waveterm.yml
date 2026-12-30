@@ -1,0 +1,16 @@
+id: dev.commandline.waveterm
+name: Wave Terminal
+homepage: https://www.waveterm.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://dl.waveterm.dev/releases-w2/latest-mac.yml
+  path: version
+
+download:
+  url: https://dl.waveterm.dev/releases-w2/Wave-darwin-{arch}-{version}.dmg
+  format: dmg

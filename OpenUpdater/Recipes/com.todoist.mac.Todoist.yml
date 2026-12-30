@@ -1,0 +1,16 @@
+id: com.todoist.mac.Todoist
+name: Todoist
+homepage: https://todoist.com/home
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://electron-dl.todoist.com/mac/latest-mac.yml
+  path: version
+
+download:
+  url: https://electron-dl.todoist.com/mac/Todoist-darwin-{version}-{arch}-latest.dmg
+  format: dmg

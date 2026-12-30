@@ -1,0 +1,19 @@
+id: com.claudecode.context
+name: Claude DevTools
+homepage: https://github.com/matt1398/claude-devtools
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/matt1398/claude-devtools/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/matt1398/claude-devtools/releases/download/v{version}/claude-devtools-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/matt1398/claude-devtools/releases/tag/v{version}

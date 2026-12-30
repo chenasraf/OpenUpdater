@@ -1,0 +1,16 @@
+id: com.anemone.layout-department
+name: Layout Department
+homepage: https://layoutdepartment.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://downloads.layoutdepartment.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://downloads.layoutdepartment.com/Layout%20Department-Mac-{version}-{arch}.zip
+  format: zip

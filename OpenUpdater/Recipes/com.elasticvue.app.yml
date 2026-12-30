@@ -1,0 +1,23 @@
+id: com.elasticvue.app
+name: Elasticvue
+homepage: https://elasticvue.com/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: cars10/elasticvue
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^elasticvue_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/cars10/elasticvue/releases/download/{tag}/elasticvue_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/cars10/elasticvue/releases/tag/{tag}

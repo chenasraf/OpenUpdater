@@ -1,0 +1,18 @@
+id: com.jetbrains.datagrip
+name: DataGrip
+homepage: https://www.jetbrains.com/datagrip/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=DG&latest=true&type=release
+  path: DG.0.version
+  download_path: DG.0.downloads.{arch}.link
+
+download:
+  format: dmg

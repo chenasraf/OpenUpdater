@@ -1,0 +1,12 @@
+id: com.webcatalog.switchbar
+name: Switchbar
+homepage: https://switchbar.com/en
+
+check:
+  type: yaml
+  url: https://cdn-2.webcatalog.io/switchbar/latest-mac.yml
+  path: version
+
+download:
+  url: https://cdn-2.webcatalog.io/switchbar/Switchbar-{version}-universal.dmg
+  format: dmg

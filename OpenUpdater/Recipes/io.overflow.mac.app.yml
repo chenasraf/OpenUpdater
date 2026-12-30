@@ -1,0 +1,12 @@
+id: io.overflow.mac.app
+name: Overflow
+homepage: https://overflow.io/
+
+check:
+  type: yaml
+  url: https://prod-overflow-release-server.s3.amazonaws.com/packages/updates/osx_64/d37e5a83f1842cf59085310d43389b17dc73069b/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

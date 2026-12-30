@@ -1,0 +1,12 @@
+id: com.ledger.live
+name: Ledger Wallet
+homepage: https://shop.ledger.com/pages/ledger-wallet
+
+check:
+  type: yaml
+  url: https://download.live.ledger.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.live.ledger.com/ledger-live-desktop-{version}-mac.dmg
+  format: dmg

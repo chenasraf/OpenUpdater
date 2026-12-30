@@ -1,0 +1,20 @@
+id: net.ankiweb.anki
+name: Anki
+homepage: https://apps.ankiweb.net/
+
+arch:
+  arm64: apple
+  x86_64: intel
+
+check:
+  type: github_releases
+  repo: ankitects/anki
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^anki-\d+(?:\.\d+)+-mac-apple\.dmg$'
+
+download:
+  url: https://github.com/ankitects/anki/releases/download/{tag}/anki-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ankitects/anki/releases/tag/{tag}

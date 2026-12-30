@@ -1,0 +1,19 @@
+id: net.sourceforge.sqlitebrowser
+name: DB Browser for SQLite
+homepage: https://sqlitebrowser.org/
+
+check:
+  type: github_releases
+  repo: sqlitebrowser/sqlitebrowser
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^DB\.Browser\.for\.SQLite-v\d+(?:\.\d+)+\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/sqlitebrowser/sqlitebrowser/releases/download/{tag}/DB.Browser.for.SQLite-v{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/{tag}

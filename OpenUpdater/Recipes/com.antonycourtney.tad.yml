@@ -1,0 +1,19 @@
+id: com.antonycourtney.tad
+name: Tad
+homepage: https://www.tadviewer.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/antonycourtney/tad/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/antonycourtney/tad/releases/download/v{version}/Tad-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/antonycourtney/tad/releases/tag/v{version}

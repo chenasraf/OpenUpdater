@@ -1,0 +1,15 @@
+id: com.lightricks.ltx-desktop
+name: LTX Desktop
+homepage: https://ltx.io/ltx-desktop
+
+check:
+  type: yaml
+  url: https://github.com/Lightricks/LTX-Desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Lightricks/LTX-Desktop/releases/download/v{version}/LTX-Desktop-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/Lightricks/LTX-Desktop/releases/tag/v{version}

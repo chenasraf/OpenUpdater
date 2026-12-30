@@ -1,0 +1,19 @@
+id: io.brimdata.zui
+name: Zui
+homepage: https://zui.brimdata.io/docs
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/superdb/zui/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/superdb/zui/releases/download/v{version}/Zui-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/superdb/zui/releases/tag/v{version}

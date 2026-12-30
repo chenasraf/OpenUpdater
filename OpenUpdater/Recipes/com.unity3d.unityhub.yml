@@ -1,0 +1,16 @@
+id: com.unity3d.unityhub
+name: Unity Hub
+homepage: https://docs.unity.com/en-us/hub
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://public-cdn.cloud.unity3d.com/hub/prod/latest-mac.yml
+  path: version
+
+download:
+  url: https://public-cdn.cloud.unity3d.com/hub/prod/{version}/UnityHubSetup-{version}-{arch}.dmg
+  format: dmg

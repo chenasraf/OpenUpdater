@@ -1,0 +1,19 @@
+id: io.github.chenxiachan.thoughtdag
+name: ThoughtDAG
+homepage: https://chenxiachan.github.io/thoughtdag/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/chenxiachan/thoughtdag/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/chenxiachan/thoughtdag/releases/download/v{version}/ThoughtDAG-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/chenxiachan/thoughtdag/releases/tag/v{version}

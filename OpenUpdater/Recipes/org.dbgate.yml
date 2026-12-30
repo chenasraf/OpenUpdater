@@ -1,0 +1,15 @@
+id: org.dbgate
+name: DbGate
+homepage: https://dbgate.org/
+
+check:
+  type: yaml
+  url: https://github.com/dbgate/dbgate/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/dbgate/dbgate/releases/download/v{version}/dbgate-{version}-mac_universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/dbgate/dbgate/releases/tag/v{version}

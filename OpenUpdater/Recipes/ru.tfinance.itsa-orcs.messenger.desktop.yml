@@ -1,0 +1,16 @@
+id: ru.tfinance.itsa-orcs.messenger.desktop
+name: Time
+homepage: https://time-messenger.ru/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://messenger-desktop-clients.t-static.ru/on-premise/desktop/latest-mac-{arch}.yml
+  path: version
+
+download:
+  url: https://messenger-desktop-clients.t-static.ru/on-premise/desktop/time-desktop-{version}-mac-{arch}.zip
+  format: zip

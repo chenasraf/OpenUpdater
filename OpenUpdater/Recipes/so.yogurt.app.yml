@@ -1,0 +1,15 @@
+id: so.yogurt.app
+name: Yogurt
+homepage: https://yogurt.so/
+
+check:
+  type: yaml
+  url: https://github.com/FrigadeHQ/yogurt/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/FrigadeHQ/yogurt/releases/download/v{version}/Yogurt-mac-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/FrigadeHQ/yogurt/releases/tag/v{version}

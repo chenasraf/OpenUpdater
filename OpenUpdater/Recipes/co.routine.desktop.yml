@@ -1,0 +1,16 @@
+id: co.routine.desktop
+name: Routine
+homepage: https://www.routine.co/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: json
+  url: https://releases.routine.co/routine/osx{arch}/stable.json
+  path: currentRelease
+
+download:
+  url: https://releases.routine.co/routine/osx{arch}/Routine-{version}.zip
+  format: zip

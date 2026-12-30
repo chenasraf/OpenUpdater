@@ -1,0 +1,19 @@
+id: com.todotxt.sleek
+name: sleek
+homepage: https://github.com/ransome1/sleek
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/ransome1/sleek/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/ransome1/sleek/releases/download/v{version}/sleek-{version}-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ransome1/sleek/releases/tag/v{version}

@@ -1,0 +1,16 @@
+id: com.electron.realtimeboard
+name: Miro
+homepage: https://miro.com/
+
+arch:
+  arm64: darwin-arm64
+  x86_64: darwin
+
+check:
+  type: json
+  url: https://desktop.miro.com/platforms/{arch}/update.json
+  path: version
+  download_path: url
+
+download:
+  format: zip

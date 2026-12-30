@@ -1,0 +1,19 @@
+id: com.nimbalyst.electron
+name: Nimbalyst
+homepage: https://nimbalyst.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/Nimbalyst/nimbalyst/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Nimbalyst/nimbalyst/releases/download/v{version}/Nimbalyst-macOS-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Nimbalyst/nimbalyst/releases/tag/v{version}

@@ -1,0 +1,19 @@
+id: inc.tana.desktop
+name: Tana
+homepage: https://tana.inc/
+
+check:
+  type: github_releases
+  repo: tanainc/tana-desktop-releases
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Tana\.Outliner-\d+(?:\.\d+)+-universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/tanainc/tana-desktop-releases/releases/download/{tag}/Tana.Outliner-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tanainc/tana-desktop-releases/releases/tag/{tag}

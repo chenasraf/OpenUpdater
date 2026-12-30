@@ -1,0 +1,15 @@
+id: computer.zo.desktop
+name: Zo
+homepage: https://www.zo.computer/
+
+check:
+  type: yaml
+  url: https://github.com/zocomputer/Zo/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/zocomputer/Zo/releases/download/v{version}/Zo-{version}-universal-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/zocomputer/Zo/releases/tag/v{version}

@@ -1,0 +1,23 @@
+id: com.actualbudget.actual
+name: Actual
+homepage: https://actualbudget.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: actualbudget/actual
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Actual-mac-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/actualbudget/actual/releases/download/{tag}/Actual-mac-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/actualbudget/actual/releases/tag/{tag}

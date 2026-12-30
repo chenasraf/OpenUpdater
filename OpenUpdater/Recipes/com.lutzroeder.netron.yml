@@ -1,0 +1,15 @@
+id: com.lutzroeder.netron
+name: Netron
+homepage: https://github.com/lutzroeder/netron
+
+check:
+  type: yaml
+  url: https://github.com/lutzroeder/netron/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/lutzroeder/netron/releases/download/v{version}/Netron-{version}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/lutzroeder/netron/releases/tag/v{version}

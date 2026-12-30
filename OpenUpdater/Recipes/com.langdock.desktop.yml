@@ -1,0 +1,12 @@
+id: com.langdock.desktop
+name: Langdock
+homepage: https://langdock.com/products/desktop
+
+check:
+  type: yaml
+  url: https://desktop.langdock.com/global/stable/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktop.langdock.com/global/stable/Langdock-{version}.dmg
+  format: dmg

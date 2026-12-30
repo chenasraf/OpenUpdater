@@ -1,0 +1,23 @@
+id: com.lollipopkit.toolbox
+name: ServerBox
+homepage: https://github.com/lollipopkit/flutter_server_box
+
+arch:
+  arm64: arm64
+  x86_64: amd64
+
+check:
+  type: github_releases
+  repo: lollipopkit/ServerBox
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^ServerBox-\d+(?:\.\d+)+-arm64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/lollipopkit/ServerBox/releases/download/{tag}/ServerBox-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/lollipopkit/ServerBox/releases/tag/{tag}

@@ -1,0 +1,15 @@
+id: dev.cloudpouch.cloudpouch
+name: CloudPouch
+homepage: https://cloudpouch.dev/
+
+check:
+  type: yaml
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/download/v{version}/CloudPouch-{version}-universal-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/CloudPouch/CloudPouch.dev/releases/tag/v{version}

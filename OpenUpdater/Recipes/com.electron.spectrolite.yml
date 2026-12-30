@@ -1,0 +1,16 @@
+id: com.electron.spectrolite
+name: Spectrolite
+homepage: https://spectrolite.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://d398dq9v5f85fz.cloudfront.net/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

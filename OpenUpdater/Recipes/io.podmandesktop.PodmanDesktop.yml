@@ -1,0 +1,19 @@
+id: io.podmandesktop.PodmanDesktop
+name: Podman Desktop
+homepage: https://podman-desktop.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/podman-desktop/podman-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/podman-desktop/podman-desktop/releases/download/v{version}/podman-desktop-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/podman-desktop/podman-desktop/releases/tag/v{version}

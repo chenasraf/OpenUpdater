@@ -1,0 +1,16 @@
+id: de.beyondco.tinkerwell
+name: Tinkerwell
+homepage: https://tinkerwell.app/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://download.tinkerwell.app/tinkerwell/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.tinkerwell.app/tinkerwell/Tinkerwell-{version}{arch}.dmg
+  format: dmg

@@ -1,0 +1,16 @@
+id: tandem.app
+name: Tandem
+homepage: https://tandem.chat/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.todesktop.com/200527auaqaacsy/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.dmg].url
+
+download:
+  format: dmg

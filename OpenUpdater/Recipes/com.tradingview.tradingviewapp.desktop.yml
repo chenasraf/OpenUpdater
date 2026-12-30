@@ -1,0 +1,12 @@
+id: com.tradingview.tradingviewapp.desktop
+name: TradingView Desktop
+homepage: https://www.tradingview.com/desktop/
+
+check:
+  type: yaml
+  url: https://tvd-packages.tradingview.com/stable/latest/darwin/stable-mac.yml
+  path: version
+
+download:
+  url: https://tvd-packages.tradingview.com/stable/{version}/darwin/TradingView.dmg
+  format: dmg

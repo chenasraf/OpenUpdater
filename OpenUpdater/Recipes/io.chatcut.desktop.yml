@@ -1,0 +1,16 @@
+id: io.chatcut.desktop
+name: ChatCut
+homepage: https://chatcut.io/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://api.chatcut.io/desktop/update/global/latest-mac.yml
+  path: version
+
+download:
+  url: https://api.chatcut.io/desktop/update/global/ChatCut-{version}-{arch}.dmg
+  format: dmg

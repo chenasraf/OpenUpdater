@@ -1,0 +1,18 @@
+id: com.jetbrains.WebStorm
+name: WebStorm
+homepage: https://www.jetbrains.com/webstorm/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=WS&latest=true&type=release
+  path: WS.0.version
+  download_path: WS.0.downloads.{arch}.link
+
+download:
+  format: dmg

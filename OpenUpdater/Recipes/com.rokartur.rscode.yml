@@ -1,0 +1,23 @@
+id: com.rokartur.rscode
+name: RSCode
+homepage: https://rscode.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: rokartur/rscode
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^RSCode-\d+(?:\.\d+)+-darwin-arm64\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/rokartur/rscode/releases/download/{tag}/RSCode-{version}-darwin-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/rokartur/rscode/releases/tag/{tag}

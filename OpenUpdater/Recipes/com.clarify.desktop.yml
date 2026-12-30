@@ -1,0 +1,15 @@
+id: com.clarify.desktop
+name: Clarify
+homepage: https://clarify.ai/
+
+check:
+  type: yaml
+  url: https://github.com/clarifyhq/desktop-app-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/clarifyhq/desktop-app-releases/releases/download/v{version}/Clarify.zip
+  format: zip
+
+changelog:
+  url: https://github.com/clarifyhq/desktop-app-releases/releases/tag/v{version}

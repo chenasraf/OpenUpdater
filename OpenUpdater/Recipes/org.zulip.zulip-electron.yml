@@ -1,0 +1,19 @@
+id: org.zulip.zulip-electron
+name: Zulip
+homepage: https://zulip.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/zulip/zulip-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/zulip/zulip-desktop/releases/download/v{version}/Zulip-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/zulip/zulip-desktop/releases/tag/v{version}

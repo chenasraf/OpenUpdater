@@ -1,0 +1,16 @@
+id: com.electron.chatwork
+name: ChatWork
+homepage: https://www.chatwork.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://desktop-release.chatwork.com/darwin/{arch}/latest?version=0.0.0
+  path: version
+  download_path: url
+
+download:
+  format: zip

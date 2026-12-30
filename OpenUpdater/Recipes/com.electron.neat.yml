@@ -1,0 +1,19 @@
+id: com.electron.neat
+name: Neat
+homepage: https://neat.run/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/neat-run/activity-feed-public/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/neat-run/activity-feed-public/releases/download/v{version}/Neat-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/neat-run/activity-feed-public/releases/tag/v{version}

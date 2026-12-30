@@ -1,0 +1,23 @@
+id: com.superset.desktop
+name: Paradev
+homepage: https://paradev.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: ParadevAI/Paradev
+  tag_pattern: '^desktop-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Paradev-arm64\.dmg$'
+
+version:
+  strip_prefix: desktop-v
+
+download:
+  url: https://github.com/ParadevAI/Paradev/releases/download/{tag}/Paradev-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ParadevAI/Paradev/releases/tag/{tag}

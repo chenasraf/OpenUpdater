@@ -1,0 +1,12 @@
+id: kontur.talk
+name: Контур.Толк
+homepage: https://kontur.ru/talk
+
+check:
+  type: yaml
+  url: https://st.ktalk.host/ktalk-app/mac/latest-mac.yml
+  path: version
+
+download:
+  url: https://st.ktalk.host/ktalk-app/mac/ktalk.{version}-mac.dmg
+  format: dmg

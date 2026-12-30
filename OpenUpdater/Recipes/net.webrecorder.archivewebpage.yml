@@ -1,0 +1,15 @@
+id: net.webrecorder.archivewebpage
+name: ArchiveWeb.page
+homepage: https://archiveweb.page/
+
+check:
+  type: yaml
+  url: https://github.com/webrecorder/archiveweb.page/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/webrecorder/archiveweb.page/releases/download/v{version}/ArchiveWeb.page-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/webrecorder/archiveweb.page/releases/tag/v{version}

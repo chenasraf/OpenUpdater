@@ -1,0 +1,19 @@
+id: com.etiennelescot.openscreen
+name: OpenScreen
+homepage: https://getopenscreen.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/getopenscreen/openscreen/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/getopenscreen/openscreen/releases/download/v{version}/Openscreen-Mac-{arch}-{version}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/getopenscreen/openscreen/releases/tag/v{version}

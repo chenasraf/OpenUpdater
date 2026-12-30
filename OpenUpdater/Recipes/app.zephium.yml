@@ -1,0 +1,18 @@
+id: app.zephium
+name: Zephium
+homepage: https://zephium.app/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/zephium-browser/Zephium/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/zephium-browser/Zephium/releases/tag/v{version}

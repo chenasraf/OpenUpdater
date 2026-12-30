@@ -1,0 +1,11 @@
+id: edu.mit.scratch.scratch-desktop
+name: Scratch
+homepage: https://scratch.mit.edu/download
+
+check:
+  type: redirect
+  url: https://downloads.scratch.mit.edu/desktop/Scratch.dmg
+  pattern: '/Scratch%20(\d+(?:\.\d+)+)\.dmg(?:[?#]|$)'
+
+download:
+  format: dmg

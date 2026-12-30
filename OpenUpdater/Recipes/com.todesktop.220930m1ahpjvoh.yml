@@ -1,0 +1,16 @@
+id: com.todesktop.220930m1ahpjvoh
+name: Fabric
+homepage: https://fabric.so/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.todesktop.com/220930m1ahpjvoh/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.todesktop.com/220930m1ahpjvoh/Fabric%20{version}-{arch}-mac.zip
+  format: zip

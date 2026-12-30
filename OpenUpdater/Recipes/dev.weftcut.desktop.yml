@@ -1,0 +1,15 @@
+id: dev.weftcut.desktop
+name: WeftCut
+homepage: https://weftcut.com/
+
+check:
+  type: yaml
+  url: https://github.com/WeftCut/WeftCut/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/WeftCut/WeftCut/releases/download/v{version}/WeftCut-mac-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/WeftCut/WeftCut/releases/tag/v{version}

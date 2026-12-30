@@ -1,0 +1,19 @@
+id: com.kkterm.app
+name: KKTerm
+homepage: https://github.com/ryantsai/KKTerm
+
+check:
+  type: github_releases
+  repo: ryantsai/KKTerm
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^kkterm-\d+(?:\.\d+)+-macos-universal\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/ryantsai/KKTerm/releases/download/{tag}/kkterm-{version}-macos-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ryantsai/KKTerm/releases/tag/{tag}

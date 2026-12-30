@@ -1,0 +1,15 @@
+id: io.ente.bhari-frame
+name: Ente
+homepage: https://ente.io/
+
+check:
+  type: yaml
+  url: https://github.com/ente/photos-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/ente/photos-desktop/releases/download/v{version}/ente-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ente/photos-desktop/releases/tag/v{version}

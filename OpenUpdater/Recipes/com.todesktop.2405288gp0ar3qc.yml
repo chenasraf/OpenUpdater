@@ -1,0 +1,16 @@
+id: com.todesktop.2405288gp0ar3qc
+name: Plane
+homepage: https://plane.so/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.todesktop.com/260130r75i625/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.dmg].url
+
+download:
+  format: dmg

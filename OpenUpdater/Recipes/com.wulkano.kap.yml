@@ -1,0 +1,19 @@
+id: com.wulkano.kap
+name: Kap
+homepage: https://getkap.co/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/wulkano/kap/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/wulkano/kap/releases/download/v{version}/Kap-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/wulkano/kap/releases/tag/v{version}

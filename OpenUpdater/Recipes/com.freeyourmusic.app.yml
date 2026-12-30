@@ -1,0 +1,12 @@
+id: com.freeyourmusic.app
+name: FreeYourMusic
+homepage: https://freeyourmusic.com/
+
+check:
+  type: yaml
+  url: https://s3.nl-ams.scw.cloud/fym-app-production/latest-mac.yml
+  path: version
+  download_path: files.[url~universal,url~.zip].url
+
+download:
+  format: zip

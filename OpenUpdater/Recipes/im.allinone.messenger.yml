@@ -1,0 +1,12 @@
+id: im.allinone.messenger
+name: All-in-One Messenger
+homepage: https://allinone.im/
+
+check:
+  type: yaml
+  url: https://all-in-one-messenger.ams3.digitaloceanspaces.com/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

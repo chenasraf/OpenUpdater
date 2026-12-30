@@ -1,0 +1,19 @@
+id: com.loki-project.messenger-desktop
+name: Session
+homepage: https://getsession.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/session-foundation/session-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/session-foundation/session-desktop/releases/download/v{version}/session-desktop-mac-{arch}-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/session-foundation/session-desktop/releases/tag/v{version}

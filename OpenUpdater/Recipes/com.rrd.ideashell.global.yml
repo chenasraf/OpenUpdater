@@ -1,0 +1,12 @@
+id: com.rrd.ideashell.global
+name: ideaShell
+homepage: https://ideashell.com/
+
+check:
+  type: json
+  url: https://static.ideashell.com/desktop/stable/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://static.ideashell.com/desktop/artifacts/stable/darwin/{arch}/{version}/us/ideaShell-global-darwin-{arch}-{version}.zip
+  format: zip

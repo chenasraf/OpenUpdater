@@ -1,0 +1,16 @@
+id: com.tencent.macNet
+name: qqnews
+homepage: https://news.qq.com/
+
+arch:
+  arm64: arm64
+  x86_64: intel
+
+check:
+  type: yaml
+  url: https://h5.news.qq.com/qqnews-desk/mac-{arch}/latest-mac.yml
+  path: version
+  download_path: files.[url~.zip].url
+
+download:
+  format: zip

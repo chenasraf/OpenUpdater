@@ -1,0 +1,16 @@
+id: com.tidal.desktop
+name: TIDAL
+homepage: https://support.tidal.com/hc/en-us
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://download.tidal.com/desktop/mac/update-{arch}.json
+  path: currentRelease
+  download_path: releases.0.updateTo.url
+
+download:
+  format: zip

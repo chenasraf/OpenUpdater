@@ -1,0 +1,19 @@
+id: com.super-productivity.app
+name: Super Productivity
+homepage: https://super-productivity.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/super-productivity/super-productivity/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/super-productivity/super-productivity/releases/download/v{version}/superProductivity-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/super-productivity/super-productivity/releases/tag/v{version}

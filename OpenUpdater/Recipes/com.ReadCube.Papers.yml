@@ -1,0 +1,12 @@
+id: com.ReadCube.Papers
+name: ReadCube Papers
+homepage: https://www.readcube.com/home
+
+check:
+  type: yaml
+  url: https://s3.amazonaws.com/update.readcube.com/desktop/updates/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

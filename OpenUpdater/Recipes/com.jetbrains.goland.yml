@@ -1,0 +1,18 @@
+id: com.jetbrains.goland
+name: GoLand
+homepage: https://www.jetbrains.com/go/
+manual_major_upgrades: true
+manual_major_upgrades_reason: subscription
+
+arch:
+  arm64: macM1
+  x86_64: mac
+
+check:
+  type: json
+  url: https://data.services.jetbrains.com/products/releases?code=GO&latest=true&type=release
+  path: GO.0.version
+  download_path: GO.0.downloads.{arch}.link
+
+download:
+  format: dmg

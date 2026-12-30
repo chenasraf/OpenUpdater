@@ -1,0 +1,19 @@
+id: com.anatawa12.vrc-get-gui
+name: ALCOM
+homepage: https://vrc-get.anatawa12.com/alcom
+
+check:
+  type: github_releases
+  repo: vrc-get/vrc-get
+  tag_pattern: '^gui-v\d+(?:\.\d+)+$'
+  asset_pattern: '^ALCOM-\d+(?:\.\d+)+-universal\.dmg$'
+
+version:
+  strip_prefix: gui-v
+
+download:
+  url: https://github.com/vrc-get/vrc-get/releases/download/{tag}/ALCOM-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/vrc-get/vrc-get/releases/tag/{tag}

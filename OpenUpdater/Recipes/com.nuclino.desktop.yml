@@ -1,0 +1,12 @@
+id: com.nuclino.desktop
+name: Nuclino
+homepage: https://www.nuclino.com/
+
+check:
+  type: yaml
+  url: https://s3-eu-central-1.amazonaws.com/repository.nuclino.com/mac/stable-mac.yml
+  path: version
+
+download:
+  url: https://s3-eu-central-1.amazonaws.com/repository.nuclino.com/mac/Nuclino-{version}-universal.dmg
+  format: dmg

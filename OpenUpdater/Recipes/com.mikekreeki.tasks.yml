@@ -1,0 +1,15 @@
+id: com.mikekreeki.tasks
+name: Lunatask
+homepage: https://lunatask.app/
+
+check:
+  type: yaml
+  url: https://github.com/lunatask/lunatask/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/lunatask/lunatask/releases/download/v{version}/Lunatask-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/lunatask/lunatask/releases/tag/v{version}

@@ -1,0 +1,12 @@
+id: com.electron.outlineservermanager
+name: Outline Manager
+homepage: https://getoutline.org/
+
+check:
+  type: yaml
+  url: https://s3.amazonaws.com/outline-releases/manager/latest-mac.yml
+  path: version
+
+download:
+  url: https://s3.amazonaws.com/outline-releases/manager/macos/{version}/1/Outline-Manager.dmg
+  format: dmg

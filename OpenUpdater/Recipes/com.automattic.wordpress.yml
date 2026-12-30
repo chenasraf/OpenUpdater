@@ -1,0 +1,19 @@
+id: com.automattic.wordpress
+name: WordPress.com
+homepage: https://apps.wordpress.com/desktop/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/Automattic/wp-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Automattic/wp-desktop/releases/download/v{version}/wordpress.com-macOS-dmg-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Automattic/wp-desktop/releases/tag/v{version}

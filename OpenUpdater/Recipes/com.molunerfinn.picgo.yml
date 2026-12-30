@@ -1,0 +1,19 @@
+id: com.molunerfinn.picgo
+name: PicGo
+homepage: https://picgo.app/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/Molunerfinn/PicGo/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v{version}/PicGo-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Molunerfinn/PicGo/releases/tag/v{version}

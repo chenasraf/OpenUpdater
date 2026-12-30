@@ -1,0 +1,16 @@
+id: com.openwiki.app
+name: OpenWiki
+homepage: https://github.com/kdsz001/OpenWiki
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://github.com/kdsz001/OpenWiki/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

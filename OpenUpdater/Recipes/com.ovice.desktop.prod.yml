@@ -1,0 +1,16 @@
+id: com.ovice.desktop.prod
+name: ovice
+homepage: https://www.ovice.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: json
+  url: https://assets.ovice.io/desktop-apps/stable/darwin/{arch}/RELEASES.json
+  path: currentRelease
+
+download:
+  url: https://assets.ovice.io/desktop-apps/staging/darwin/{arch}/ovice-darwin-{arch}-{version}.zip
+  format: zip

@@ -1,0 +1,12 @@
+id: com.electron.dialer
+name: Groove OmniDialer
+homepage: https://www.groove.co/
+
+check:
+  type: yaml
+  url: https://groove-dialer.s3.us-west-2.amazonaws.com/electron/latest-mac.yml
+  path: version
+  download_path: files.[url~universal,url~.zip].url
+
+download:
+  format: zip

@@ -1,0 +1,12 @@
+id: com.electron.altar-app
+name: Altar AI
+homepage: https://app.altar.inc/
+
+check:
+  type: yaml
+  url: https://altar-prototype.sgp1.cdn.digitaloceanspaces.com/latest/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

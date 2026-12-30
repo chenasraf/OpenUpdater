@@ -1,0 +1,19 @@
+id: com.supaterm.desktop
+name: Supaterm
+homepage: https://supaterm.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/supabitapp/supaterm/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/supabitapp/supaterm/releases/download/v{version}/supaterm-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/supabitapp/supaterm/releases/tag/v{version}

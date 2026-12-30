@@ -1,0 +1,19 @@
+id: eu.vcmi.vcmi
+name: VCMI
+homepage: https://vcmi.eu/
+
+arch:
+  arm64: arm
+
+check:
+  type: github_releases
+  repo: vcmi/vcmi
+  tag_pattern: '^\d+(?:\.\d+)+$'
+  asset_pattern: '^VCMI-macOS-arm\.dmg$'
+
+download:
+  url: https://github.com/vcmi/vcmi/releases/download/{tag}/VCMI-macOS-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/vcmi/vcmi/releases/tag/{tag}

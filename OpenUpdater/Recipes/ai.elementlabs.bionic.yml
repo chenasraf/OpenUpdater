@@ -1,0 +1,16 @@
+id: ai.elementlabs.bionic
+name: LM Studio Bionic
+homepage: https://lmstudio.ai/
+
+check:
+  type: json
+  url: https://versions-prod.lmstudio.ai/update/bionic/darwin/{arch}
+  path: version
+
+installed_version:
+  key: CFBundleShortVersionString
+  pattern: '^(\d+(?:\.\d+)+)(?:\+\d+)?$'
+
+download:
+  url: https://lmstudio.ai/download/bionic/latest/darwin/{arch}
+  format: dmg

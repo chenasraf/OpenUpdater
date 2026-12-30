@@ -1,0 +1,19 @@
+id: com.gather.Gather
+name: Gather Town
+homepage: https://gather.town/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v{version}/Gather-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/tag/v{version}

@@ -1,0 +1,15 @@
+id: com.atnos.pia
+name: Pia
+homepage: https://github.com/LINCnil/pia
+
+check:
+  type: yaml
+  url: https://github.com/LINCnil/pia/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/LINCnil/pia/releases/download/v{version}/pia-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/LINCnil/pia/releases/tag/v{version}

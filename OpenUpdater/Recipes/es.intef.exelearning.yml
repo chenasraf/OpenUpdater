@@ -1,0 +1,15 @@
+id: es.intef.exelearning
+name: eXeLearning
+homepage: https://exelearning.net/
+
+check:
+  type: yaml
+  url: https://github.com/exelearning/exelearning/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/exelearning/exelearning/releases/download/v{version}/eXeLearning-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/exelearning/exelearning/releases/tag/v{version}

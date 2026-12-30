@@ -1,0 +1,19 @@
+id: org.owasp.threatdragon
+name: Threat Dragon
+homepage: https://owasp.org/projects/threat-dragon
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/OWASP/threat-dragon/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/OWASP/threat-dragon/releases/download/v{version}/Threat-Dragon-ng-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/OWASP/threat-dragon/releases/tag/v{version}

@@ -1,0 +1,15 @@
+id: com.parallel-code.app
+name: Parallel Code
+homepage: https://parallelcode.app/
+
+check:
+  type: yaml
+  url: https://github.com/johannesjo/parallel-code/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/johannesjo/parallel-code/releases/download/v{version}/Parallel-Code-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/johannesjo/parallel-code/releases/tag/v{version}

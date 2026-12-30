@@ -1,0 +1,19 @@
+id: com.differentai.openwork
+name: OpenWork
+homepage: https://openworklabs.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/different-ai/openwork/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/different-ai/openwork/releases/download/v{version}/openwork-mac-{arch}-{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/different-ai/openwork/releases/tag/v{version}

@@ -1,0 +1,23 @@
+id: dev.psysonic.player
+name: Psysonic
+homepage: https://www.psysonic.de/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: Psysonic/psysonic
+  tag_pattern: '^app-v\d+(?:\.\d+)+$'
+  asset_pattern: '^Psysonic_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: app-v
+
+download:
+  url: https://github.com/Psysonic/psysonic/releases/download/{tag}/Psysonic_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Psysonic/psysonic/releases/tag/{tag}

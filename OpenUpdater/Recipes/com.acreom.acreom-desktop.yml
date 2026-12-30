@@ -1,0 +1,19 @@
+id: com.acreom.acreom-desktop
+name: acreom
+homepage: https://acreom.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/Acreom/app/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/Acreom/app/releases/download/v{version}/acreom-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/Acreom/app/releases/tag/v{version}

@@ -1,0 +1,15 @@
+id: network.mysterium.mysterium-vpn-desktop
+name: Mysterium VPN
+homepage: https://www.mysteriumvpn.com/
+
+check:
+  type: yaml
+  url: https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/download/{version}/MysteriumDark-{version}-universal.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/tag/{version}

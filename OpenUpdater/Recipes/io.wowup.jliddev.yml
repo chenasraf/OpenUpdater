@@ -1,0 +1,19 @@
+id: io.wowup.jliddev
+name: WowUp
+homepage: https://wowup.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/WowUp/WowUp/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/WowUp/WowUp/releases/download/v{version}/WowUp-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/WowUp/WowUp/releases/tag/v{version}

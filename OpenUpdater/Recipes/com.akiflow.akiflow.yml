@@ -1,0 +1,12 @@
+id: com.akiflow.akiflow
+name: Akiflow
+homepage: https://akiflow.com/
+
+check:
+  type: yaml
+  url: https://download.akiflow.com/builds/latest-mac.yml
+  path: version
+  download_path: files.[url~.dmg].url
+
+download:
+  format: dmg

@@ -1,0 +1,11 @@
+id: com.wiheads.paste-direct
+name: Paste
+homepage: https://pasteapp.io/
+
+check:
+  type: redirect
+  url: https://hub.pasteapp.io/downloads/stable/latest
+  pattern: '/Paste-(\d+(?:\.\d+)+)\.zip(?:[?#]|$)'
+
+download:
+  format: zip

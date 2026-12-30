@@ -1,0 +1,19 @@
+id: app.projectmeta.projectmeta
+name: Hepta
+homepage: https://heptabase.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/heptameta/project-meta/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/heptameta/project-meta/releases/download/v{version}/Heptabase-{version}{arch}-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/heptameta/project-meta/releases/tag/v{version}

@@ -1,0 +1,19 @@
+id: com.greymass.anchordesktop.release
+name: Anchor Wallet
+homepage: https://www.greymass.com/anchor
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/greymass/anchor/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/greymass/anchor/releases/download/v{version}/mac-anchor-wallet-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/greymass/anchor/releases/tag/v{version}

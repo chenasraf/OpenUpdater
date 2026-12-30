@@ -1,0 +1,16 @@
+id: com.todesktop.240506tnendbebc
+name: Diversion Desktop
+homepage: https://www.diversion.dev/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://download.todesktop.com/240506tnendbebc/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.todesktop.com/240506tnendbebc/Diversion%20Desktop%20{version}-{arch}.dmg
+  format: dmg

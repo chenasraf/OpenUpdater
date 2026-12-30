@@ -1,0 +1,12 @@
+id: net.PenguinLabs.Cacher
+name: Cacher
+homepage: https://www.cacher.io/
+
+check:
+  type: yaml
+  url: https://cacher-download.nyc3.digitaloceanspaces.com/latest-mac.yml
+  path: version
+
+download:
+  url: https://cacher-download.nyc3.digitaloceanspaces.com/Cacher-{version}-universal-mac.zip
+  format: zip

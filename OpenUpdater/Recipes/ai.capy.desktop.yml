@@ -1,0 +1,16 @@
+id: ai.capy.desktop
+name: Capy
+homepage: https://capy.ai/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://downloads.capy.ai/stable/latest-mac.yml
+  path: version
+
+download:
+  url: https://downloads.capy.ai/stable/Capy-{version}-{arch}.dmg
+  format: dmg

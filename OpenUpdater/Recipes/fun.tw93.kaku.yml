@@ -1,0 +1,19 @@
+id: fun.tw93.kaku
+name: Kaku
+homepage: https://github.com/tw93/Kaku
+
+check:
+  type: github_releases
+  repo: tw93/Kaku
+  tag_pattern: '^V\d+(?:\.\d+)+$'
+  asset_pattern: '^Kaku\.dmg$'
+
+version:
+  strip_prefix: V
+
+download:
+  url: https://github.com/tw93/Kaku/releases/download/{tag}/Kaku.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/tw93/Kaku/releases/tag/{tag}

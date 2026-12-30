@@ -1,0 +1,12 @@
+id: com.ccpgames.eve-online-launcher
+name: EVE Online
+homepage: https://www.eveonline.com/
+
+check:
+  type: json
+  url: https://launcher.ccpgames.com/eve-online/release/darwin/universal/latest.json
+  path: currentRelease
+  download_path: releases.0.updateTo.url
+
+download:
+  format: zip

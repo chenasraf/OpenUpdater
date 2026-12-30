@@ -1,0 +1,16 @@
+id: ai.opencode.desktop
+name: OpenCode
+homepage: https://opencode.ai/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://opencode.ai/update/api/latest/desktop/opencode/latest-mac.yml
+  path: version
+
+download:
+  url: https://opencode.ai/files/bin/{version}/opencode-desktop-mac-{arch}.dmg
+  format: dmg

@@ -1,0 +1,19 @@
+id: dev.recordly.app
+name: Recordly
+homepage: https://github.com/webadderallorg/Recordly
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/webadderallorg/Recordly/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/webadderallorg/Recordly/releases/download/v{version}/Recordly-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/webadderallorg/Recordly/releases/tag/v{version}

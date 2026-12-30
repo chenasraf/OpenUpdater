@@ -1,0 +1,23 @@
+id: io.github.clash-verge-rev.clash-verge-rev
+name: Clash Verge Rev
+homepage: https://www.clashverge.dev/
+
+arch:
+  arm64: aarch64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: clash-verge-rev/clash-verge-rev
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^Clash\.Verge_\d+(?:\.\d+)+_aarch64\.dmg$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/clash-verge-rev/clash-verge-rev/releases/download/{tag}/Clash.Verge_{version}_{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/{tag}

@@ -1,0 +1,19 @@
+id: com.tony.znote
+name: Znote
+homepage: https://znote.io/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/alagrede/znote-app/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/alagrede/znote-app/releases/download/v{version}/znote-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/alagrede/znote-app/releases/tag/v{version}

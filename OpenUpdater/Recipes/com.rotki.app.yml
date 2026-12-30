@@ -1,0 +1,19 @@
+id: com.rotki.app
+name: Rotki
+homepage: https://rotki.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/rotki/rotki/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/rotki/rotki/releases/download/v{version}/rotki-darwin_{arch}-v{version}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/rotki/rotki/releases/tag/v{version}

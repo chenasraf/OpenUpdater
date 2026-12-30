@@ -1,0 +1,15 @@
+id: com.electron.gitify
+name: Gitify
+homepage: https://github.com/gitify-app/gitify
+
+check:
+  type: yaml
+  url: https://github.com/gitify-app/gitify/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/gitify-app/gitify/releases/download/v{version}/Gitify-{version}-universal-mac.zip
+  format: zip
+
+changelog:
+  url: https://github.com/gitify-app/gitify/releases/tag/v{version}

@@ -1,0 +1,23 @@
+id: io.github.fballiano.drivecraft
+name: DriveCraft
+homepage: https://drivecraft.fabrizioballiano.com/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: github_releases
+  repo: fballiano/drivecraft
+  tag_pattern: '^v\d+(?:\.\d+)+$'
+  asset_pattern: '^DriveCraft-\d+(?:\.\d+)+-macos-arm64\.zip$'
+
+version:
+  strip_prefix: v
+
+download:
+  url: https://github.com/fballiano/drivecraft/releases/download/{tag}/DriveCraft-{version}-macos-{arch}.zip
+  format: zip
+
+changelog:
+  url: https://github.com/fballiano/drivecraft/releases/tag/{tag}

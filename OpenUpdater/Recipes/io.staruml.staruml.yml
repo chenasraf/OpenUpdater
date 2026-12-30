@@ -1,0 +1,12 @@
+id: io.staruml.staruml
+name: StarUML
+homepage: https://staruml.io/
+
+check:
+  type: yaml
+  url: https://update.staruml.io/releases-v6/latest-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

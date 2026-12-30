@@ -1,0 +1,12 @@
+id: com.nousresearch.hermes-bundled
+name: Hermes Agent Desktop
+homepage: https://hermesagent.com/desktop
+
+check:
+  type: yaml
+  url: https://hermes-assets.nousresearch.com/releases/darwin/stable/stable-mac.yml
+  path: version
+  download_path: files.[url~{arch},url~.zip].url
+
+download:
+  format: zip

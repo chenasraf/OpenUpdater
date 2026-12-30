@@ -1,0 +1,12 @@
+id: com.zafaco.breitbandmessung
+name: Festnetz-Check
+homepage: https://www.breitbandmessung.de/
+
+check:
+  type: yaml
+  url: https://download.breitbandmessung.de/bbm/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.breitbandmessung.de/bbm/Festnetz-Check-{version}-mac.zip
+  format: zip

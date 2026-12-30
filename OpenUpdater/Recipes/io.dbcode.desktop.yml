@@ -1,0 +1,18 @@
+id: io.dbcode.desktop
+name: DBCode
+homepage: https://dbcode.io/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/dbcodeio/public/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/dbcodeio/public/releases/tag/v{version}

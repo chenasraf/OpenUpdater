@@ -1,0 +1,19 @@
+id: com.sidequestvr.app
+name: SideQuest
+homepage: https://sidequestvr.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/SideQuestVR/SideQuest/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/SideQuestVR/SideQuest/releases/download/v{version}/SideQuest-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/SideQuestVR/SideQuest/releases/tag/v{version}

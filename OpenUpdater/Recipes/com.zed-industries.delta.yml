@@ -1,0 +1,16 @@
+id: com.zed-industries.delta
+name: Delta
+homepage: https://delta.dev/
+
+arch:
+  arm64: aarch64
+  x86_64: x86_64
+
+check:
+  type: json
+  url: https://delta.dev/api/releases/stable/latest/asset?asset=delta&os=macos&arch={arch}
+  path: version
+  download_path: url
+
+download:
+  format: zip

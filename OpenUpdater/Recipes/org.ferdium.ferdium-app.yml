@@ -1,0 +1,19 @@
+id: org.ferdium.ferdium-app
+name: Ferdium
+homepage: https://ferdium.org/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/ferdium/ferdium-app/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/ferdium/ferdium-app/releases/download/v{version}/Ferdium-mac-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/ferdium/ferdium-app/releases/tag/v{version}

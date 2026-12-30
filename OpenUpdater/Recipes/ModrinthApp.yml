@@ -1,0 +1,15 @@
+id: ModrinthApp
+name: Modrinth App
+homepage: https://modrinth.com/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://launcher-files.modrinth.com/updates.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar

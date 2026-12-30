@@ -1,0 +1,12 @@
+id: com.navigraph.charts.desktop
+name: Navigraph Charts
+homepage: https://navigraph.com/
+
+check:
+  type: yaml
+  url: https://download.navigraph.com/software/charts/mac/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.navigraph.com/software/charts/mac/Navigraph%20Charts%20{version}.dmg
+  format: dmg

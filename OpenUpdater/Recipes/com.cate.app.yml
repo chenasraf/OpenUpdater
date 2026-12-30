@@ -1,0 +1,19 @@
+id: com.cate.app
+name: Cate
+homepage: https://cate.cero-ai.com/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://github.com/0-AI-UG/cate/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/0-AI-UG/cate/releases/download/v{version}/Cate-{version}{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/0-AI-UG/cate/releases/tag/v{version}

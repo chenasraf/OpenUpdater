@@ -1,0 +1,19 @@
+id: app.openbot.desktop
+name: OpenBot
+homepage: https://openbot.run/
+
+arch:
+  arm64: arm64
+  x86_64: x64
+
+check:
+  type: yaml
+  url: https://github.com/openbot-hub/openbot/releases/latest/download/latest-mac.yml
+  path: version
+
+download:
+  url: https://github.com/openbot-hub/openbot/releases/download/v{version}/OpenBot-{version}-{arch}.dmg
+  format: dmg
+
+changelog:
+  url: https://github.com/openbot-hub/openbot/releases/tag/v{version}

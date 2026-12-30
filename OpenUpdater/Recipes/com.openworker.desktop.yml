@@ -1,0 +1,18 @@
+id: com.openworker.desktop
+name: OpenWorker
+homepage: https://openworker.com/
+
+arch:
+  arm64: aarch64
+
+check:
+  type: json
+  url: https://github.com/andrewyng/openworker/releases/latest/download/latest.json
+  path: version
+  download_path: platforms.darwin-{arch}.url
+
+download:
+  format: tar
+
+changelog:
+  url: https://github.com/andrewyng/openworker/releases/tag/v{version}

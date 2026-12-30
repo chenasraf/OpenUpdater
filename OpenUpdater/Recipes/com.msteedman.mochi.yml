@@ -1,0 +1,16 @@
+id: com.msteedman.mochi
+name: Mochi
+homepage: https://mochi.cards/
+
+arch:
+  arm64: -arm64
+  x86_64: ''
+
+check:
+  type: yaml
+  url: https://download.mochi.cards/releases/latest-mac.yml
+  path: version
+
+download:
+  url: https://download.mochi.cards/releases/Mochi-{version}{arch}.dmg
+  format: dmg

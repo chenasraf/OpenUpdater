@@ -1,0 +1,12 @@
+id: ru.yandex.desktop.music
+name: Yandex Music
+homepage: https://music.yandex.ru/
+
+check:
+  type: yaml
+  url: https://desktop.app.music.yandex.net/stable/latest-mac.yml
+  path: version
+
+download:
+  url: https://desktop.app.music.yandex.net/stable/Yandex_Music_universal_{version}.dmg
+  format: dmg
