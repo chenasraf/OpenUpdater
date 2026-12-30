@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.31.1](https://github.com/chenasraf/OpenUpdater/compare/v0.31.0...v0.31.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* **installer:** accept signed apps carrying Finder metadata xattrs ([fa92eb5](https://github.com/chenasraf/OpenUpdater/commit/fa92eb5250a30490c0ba27c60f396bbdc1828962))
+
 ## [0.31.0](https://github.com/chenasraf/OpenUpdater/compare/v0.30.3...v0.31.0) (2026-12-29)
 
 
