@@ -6,6 +6,20 @@
     <description>Updates for OpenUpdater.</description>
     <language>en</language>
   <item>
+    <title>0.31.0</title>
+    <pubDate>Wed, 30 Dec 2026 08:18:28 +0000</pubDate>
+    <sparkle:version>145</sparkle:version>
+    <sparkle:shortVersionString>0.31.0</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+    <description><![CDATA[<h2><a href="https://github.com/chenasraf/OpenUpdater/compare/v0.30.3...v0.31.0">0.31.0</a> (2026-12-29)</h2>
+<h3>Features</h3>
+<ul>
+<li><strong>installer:</strong> refuse updates signed by a different developer (<a href="https://github.com/chenasraf/OpenUpdater/commit/42b7ee1d7c2aad40b2d1461c22dcfd9ec50f4427">42b7ee1</a>)</li>
+<li><strong>recipe-check:</strong> report download signature and clean up downloads (<a href="https://github.com/chenasraf/OpenUpdater/commit/d237f3e8f6b395328d8642edbec007af3c736e30">d237f3e</a>)</li>
+</ul>]]></description>
+    <enclosure url="https://github.com/chenasraf/OpenUpdater/releases/download/v0.31.0/OpenUpdater-0.31.0.dmg" sparkle:edSignature="6uVCAQGOL5Mv7g7FtTfgTd1MrMs+7wVn+MENmdhn4rA+1DqfaOf2np+UwYA8Rx+ZT/SzKqnSeqE/VIihwspmAQ==" length="3488719" type="application/octet-stream"/>
+  </item>
+  <item>
     <title>0.30.3</title>
     <pubDate>Thu, 03 Dec 2026 16:51:12 +0000</pubDate>
     <sparkle:version>132</sparkle:version>
