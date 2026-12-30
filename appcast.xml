@@ -6,6 +6,19 @@
     <description>Updates for OpenUpdater.</description>
     <language>en</language>
   <item>
+    <title>0.31.1</title>
+    <pubDate>Wed, 30 Dec 2026 08:31:26 +0000</pubDate>
+    <sparkle:version>148</sparkle:version>
+    <sparkle:shortVersionString>0.31.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+    <description><![CDATA[<h2><a href="https://github.com/chenasraf/OpenUpdater/compare/v0.31.0...v0.31.1">0.31.1</a> (2026-12-30)</h2>
+<h3>Bug Fixes</h3>
+<ul>
+<li><strong>installer:</strong> accept signed apps carrying Finder metadata xattrs (<a href="https://github.com/chenasraf/OpenUpdater/commit/fa92eb5250a30490c0ba27c60f396bbdc1828962">fa92eb5</a>)</li>
+</ul>]]></description>
+    <enclosure url="https://github.com/chenasraf/OpenUpdater/releases/download/v0.31.1/OpenUpdater-0.31.1.dmg" sparkle:edSignature="+47ZELmtGItoUZqdi3dyLIkmj0SYPGfA/ZWIehd5a9mqiwIdLz9ZlsvnQ6A4pxLIM2IYr5sNBNA2L453Lod2DA==" length="4540292" type="application/octet-stream"/>
+  </item>
+  <item>
     <title>0.31.0</title>
     <pubDate>Wed, 30 Dec 2026 08:18:28 +0000</pubDate>
     <sparkle:version>145</sparkle:version>
