@@ -458,8 +458,11 @@ nonisolated enum Installer {
     return (NSDictionary(contentsOf: plist) as? [String: Any])?["CFBundleIdentifier"] as? String
   }
 
+  /// Not `--strict`: it also rejects Finder metadata xattrs that vendors' archives
+  /// carry onto otherwise intact, notarized bundles (Loop, Dropbox, Edge, pgAdmin).
+  /// The seal and designated requirement are checked either way.
   static func signatureIsValid(_ app: URL) -> Bool {
-    (try? run("/usr/bin/codesign", ["--verify", "--strict", app.path])) != nil
+    (try? run("/usr/bin/codesign", ["--verify", app.path])) != nil
   }
 
   /// The Developer ID team identifier from an app's code signature, or `nil` if
