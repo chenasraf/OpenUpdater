@@ -1,5 +1,5 @@
 {
-  "hash": "0012237b36f9f98954068819dc7f07991b520e63ac38b6bcb4c98ebd0b320f9e",
+  "hash": "5647a90184efd76194efecf550fb29cf5e53411b858dd782fdd9d38a7d7f4cbe",
   "recipes": [
     {
       "file": "Jellyfin.Server.yml",
@@ -7,9 +7,94 @@
       "sha": "e5bbafa586a477f76bd2a8fe019fa531b7aecd03a6e07374fb64163cc0e47170"
     },
     {
+      "file": "ModrinthApp.yml",
+      "minApp": "0.9.0",
+      "sha": "8b411dd03176f4cee4b9c4cdda7effefe84321218e898260541c9fedeafbe25e"
+    },
+    {
+      "file": "Vernier.GraphicalAnalysis.yml",
+      "minApp": "0.0.0",
+      "sha": "d1b6c8c7c1c6f9dd7881fc09d870bb2a02d9ddc9e67ec2f45709c5235aaafd83"
+    },
+    {
+      "file": "Vernier.InstrumentalAnalysis.yml",
+      "minApp": "0.0.0",
+      "sha": "1d869852e72ac3bdf05a4baf2fc64be9e8ae53066c2702499514dda61839ffbd"
+    },
+    {
+      "file": "Vernier.SpectralAnalysis.yml",
+      "minApp": "0.0.0",
+      "sha": "319a74cb903574ce0a803b6b82013639bc4db615646105ab520cace3bc1b9b07"
+    },
+    {
+      "file": "ai.amical.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "9e4648712fd7eee8076bd2ccc88aad8c6936d779c8298f44eda0f2d900507e83"
+    },
+    {
+      "file": "ai.autoexplore.gitcomet.yml",
+      "minApp": "0.19.0",
+      "sha": "d19d0a5a4c79e9fba20028739f7d0e3aaba13582586e5a4af8dfd7ad5fec19f4"
+    },
+    {
+      "file": "ai.capy.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "6f19fe67405aab038f2957c3bfe3aaced8fc7770cf6e427107904a341c806b9f"
+    },
+    {
+      "file": "ai.elementlabs.bionic.yml",
+      "minApp": "0.0.0",
+      "sha": "2a3f58b2c931c09ca008e76c0fb474893ea780870463d7fb073870da134fe0a1"
+    },
+    {
+      "file": "ai.elementlabs.lmstudio.yml",
+      "minApp": "0.0.0",
+      "sha": "a15bd99de2fa925967d21396ae7c9dd36f8b483cb29a6e337942892729ef2687"
+    },
+    {
+      "file": "ai.manus.agents.yml",
+      "minApp": "0.9.0",
+      "sha": "c58a86f404dc76f211d802bd06f4a79765faebadddc4b994762beb3ade84f1b3"
+    },
+    {
+      "file": "ai.marswave.colamd.yml",
+      "minApp": "0.0.0",
+      "sha": "a7835f19a3b511da0d6bb6ddf3e5a37c7188130210f6044549ce55eb5294121e"
+    },
+    {
+      "file": "ai.mistral.lechat.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "b3a2d7c004877cd4de06f364b6e170ef661bf52d5e47685402e74ac8b7a7a022"
+    },
+    {
+      "file": "ai.opencode.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "2ed385d9ecc8b1e5639fdda5dd415b6f321ebbfe26b2c923812db007ff8baab5"
+    },
+    {
       "file": "ai.storyteller.artcraft-launcher.yml",
       "minApp": "0.19.0",
       "sha": "aac53fa272f667335ab7a4f87e096c0bd6a0e50a507a437e6b8c0c74d66a5f49"
+    },
+    {
+      "file": "ai.storyteller.cadcraft.yml",
+      "minApp": "0.19.0",
+      "sha": "57223acadaf91a4c176d23c7176779b9bb66c218c243a66175edbea78ea5ce2a"
+    },
+    {
+      "file": "ai.storyteller.craft-anything.yml",
+      "minApp": "0.19.0",
+      "sha": "d86d6adf169ee407fca848861f35dd63437a95e850a9d93b6eec2f904cc6e3d6"
+    },
+    {
+      "file": "anomaly.darkline.yml",
+      "minApp": "0.19.0",
+      "sha": "3a19bb5959b288473ce3d9671bf11d1fd8a8e7612ce729b88c39252172e910cf"
+    },
+    {
+      "file": "anomaly.hex.yml",
+      "minApp": "0.19.0",
+      "sha": "1ffefe36f3202d74d54cba3a4f59fa8a477fa4eccfc6dbefe3811e38c2f5cb1f"
     },
     {
       "file": "app.aeroftp.AeroFTP.yml",
@@ -17,9 +102,99 @@
       "sha": "3e442a36bca798f89c5b637b5afe082a36f895e2ffd8a22bc15bde9d15259a8a"
     },
     {
+      "file": "app.crynta.terax.yml",
+      "minApp": "0.19.0",
+      "sha": "53842833365d508bfe9868ce259df218845294b5baa7e66a8e074974c91488d3"
+    },
+    {
       "file": "app.dungeonPaper.yml",
       "minApp": "0.9.0",
       "sha": "714053034122e1c155165682f3cc65acf025ea16916bce12aa2ed1f7ae434c1b"
+    },
+    {
+      "file": "app.focu.Focu.yml",
+      "minApp": "0.9.0",
+      "sha": "93bb17a6c7f90b2b8e733c6dc4026944edbbf3f7f8c49d83b2ea3fc86d4117a6"
+    },
+    {
+      "file": "app.freelens.Freelens.yml",
+      "minApp": "0.19.0",
+      "sha": "6df2389a357361c6de44c7c3caef8b02cb8e218b38c76be1e0cec8209ed640c4"
+    },
+    {
+      "file": "app.freeshow.yml",
+      "minApp": "0.0.0",
+      "sha": "4b7a55cd827aa9ac24b509f5f335e1b2ef2460f34009bc2551d606aa0dbf3d67"
+    },
+    {
+      "file": "app.gitlight.yml",
+      "minApp": "0.19.0",
+      "sha": "bbdcda40eb240878a5d0ee009892ee29e25cfa1be9b25fed51478362d85854ba"
+    },
+    {
+      "file": "app.gooeypi.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "2193cf0733312db6b61b1f537a36ad1682159bd2d643b5977bb9e559eb2415cf"
+    },
+    {
+      "file": "app.hamrs.pro.yml",
+      "minApp": "0.0.0",
+      "sha": "c895ba9d7e788dae54f5f49e37d3cb93cd37f39e06eb3befbe40e6a641345372"
+    },
+    {
+      "file": "app.leo1oel.researchwriter.yml",
+      "minApp": "0.9.0",
+      "sha": "fa093c6935cb1600fdb8dc9c333bdbfe29570497ac32bf46e183b94636e15c0f"
+    },
+    {
+      "file": "app.locu.yml",
+      "minApp": "0.0.0",
+      "sha": "7b347dd9e1798d073ae34fe3b2f25c769eb9a48797773b37e86edebfedb2c21b"
+    },
+    {
+      "file": "app.mangodisk.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "3f2cdef2a0ef0851ead2ff0c31782c937d51e45886c00f2fba7ca6997af6ab59"
+    },
+    {
+      "file": "app.motrix.native.yml",
+      "minApp": "0.19.0",
+      "sha": "7405c257d638320ab953b1bb2ca4c68c712cf148fdcaa148edb5928425039313"
+    },
+    {
+      "file": "app.openbot.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "64578de327b52e15d7ade1d257df8003fa69f37f1eb747bee8169c90019f90c2"
+    },
+    {
+      "file": "app.opensky.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "934426e04f60eaefce58394923a0083c20ae936a757c515748cd6e1210658975"
+    },
+    {
+      "file": "app.padloc.yml",
+      "minApp": "0.19.0",
+      "sha": "498f19455e9266363e3198937c29364bbe5a12199a3d642d4dda64e0b3b7b345"
+    },
+    {
+      "file": "app.projectmeta.projectmeta.yml",
+      "minApp": "0.0.0",
+      "sha": "db466076d01479bdb4bf4ef9735660a1ca506c99d97f4686c3905660a54c06f0"
+    },
+    {
+      "file": "app.ravenreader.yml",
+      "minApp": "0.0.0",
+      "sha": "1b128989919180627982e282bb32f714f28220d12f53c2301875a4d3854699d5"
+    },
+    {
+      "file": "app.responsively.yml",
+      "minApp": "0.0.0",
+      "sha": "8e3db93e7b33ad42e5a23236f6589ce4968103ffff9752e536732568a9cd6276"
+    },
+    {
+      "file": "app.yaak.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "020560b7e3b7380d693bbbf6dcd623232aba5ff2f73653a8a008000c57dac64d"
     },
     {
       "file": "app.zen-browser.zen.yml",
@@ -27,14 +202,54 @@
       "sha": "798a94e3ecab169d27e1def19f9071d1398ec9c333d48b6d2c917b3b829eff2f"
     },
     {
+      "file": "app.zephium.yml",
+      "minApp": "0.9.0",
+      "sha": "8156ffaad99a2a9984ec564f2e4e0433832640d3f260debd6eba5c88dfdf36b1"
+    },
+    {
+      "file": "art.ginzburg.MiddleClick.yml",
+      "minApp": "0.19.0",
+      "sha": "f53d16bf5db3fa7b2630233ccb3d51d58d01ba940588c137d03b319ab71892e8"
+    },
+    {
       "file": "at.obdev.littlesnitch.yml",
       "minApp": "0.0.0",
       "sha": "3a0be8eb37808828898bf8905551441cbe321149378b71e566ae0a66fb6fbe74"
     },
     {
+      "file": "au.gulbanana.gg.yml",
+      "minApp": "0.19.0",
+      "sha": "d129701ce04219a9d6bbecbadc61cba1144a3d0d4844aa2551e4aba96cc63f7e"
+    },
+    {
       "file": "bobko.aerospace.yml",
       "minApp": "0.0.0",
       "sha": "13a0cb205cee9f1634a7bf5f05a61237428e907c9625d09c1d89ec84b9509add"
+    },
+    {
+      "file": "bot.cline.app.yml",
+      "minApp": "0.19.0",
+      "sha": "68bacbe997e36f76769f5e60dfc99929048ec40e67d0b75e7ad0196d8bb5c575"
+    },
+    {
+      "file": "br.paker.Calendr.yml",
+      "minApp": "0.19.0",
+      "sha": "5f205bab656d26005afef84423e39263e038e5f07cb5c44dc3ef010986420b5b"
+    },
+    {
+      "file": "ca.illusive.openphone.yml",
+      "minApp": "0.9.0",
+      "sha": "d4f41c1f15af70c429b86ba1c1d1b53c97779d4de3128a6ce2987da5006347fc"
+    },
+    {
+      "file": "cc.arduino.IDE2.yml",
+      "minApp": "0.19.0",
+      "sha": "197cc19d0e8197ec68575ab90e00be959a9b0967bad1053193820e93acb9fe8c"
+    },
+    {
+      "file": "cc.avogadro.yml",
+      "minApp": "0.19.0",
+      "sha": "d45a41a6b7d324304e8365ee033b10a5fb59a6c75e2b1b1924954843522a2dd1"
     },
     {
       "file": "cc.ffitch.shottr.yml",
@@ -47,9 +262,54 @@
       "sha": "223464bc34581be5ba4a77f1b1e841ff19fac5ac1985ce91c42fd42a93b60102"
     },
     {
+      "file": "ch.protonmeet.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "f3034d281ee4fb763fff4775bcd55181e96b254b1c068de3c47d68cc1e663943"
+    },
+    {
+      "file": "chat.atomic.app.yml",
+      "minApp": "0.19.0",
+      "sha": "cb08796e3c2217902823250417d5b01e0daecc36cb74726a85ddc882d67162be"
+    },
+    {
+      "file": "chat.rocket.yml",
+      "minApp": "0.0.0",
+      "sha": "65fafeb0c0c434c00e323760fe2597a7677f91b96e99273f3adcc90a2ad9d7f6"
+    },
+    {
+      "file": "chat.simplex.app.yml",
+      "minApp": "0.19.0",
+      "sha": "f238292199c5fd3d0931d107f56544ae6dee79da2b632e4a37f16e00e02668bb"
+    },
+    {
+      "file": "co.audius.app.yml",
+      "minApp": "0.0.0",
+      "sha": "869c80d82e9618b01095544b6a506b49078ed5aa506700f61bf2ef4c2fbf3cc6"
+    },
+    {
       "file": "co.fluder.FSNotes.yml",
       "minApp": "0.19.0",
       "sha": "06066747f8c92fc58f5f3b0ca16e3d4ab2a1576a4757c6696ca7807c54e086af"
+    },
+    {
+      "file": "co.mural.macOS.yml",
+      "minApp": "0.0.0",
+      "sha": "9f2b0a36aafb07c07296fc59af8e227742032df465e6300d42a7ab76bd868377"
+    },
+    {
+      "file": "co.palokaj.battery.yml",
+      "minApp": "0.19.0",
+      "sha": "eb71a8eeb82eb47aa78c9510133b5f49e17ecca88f0fbcc998ae4a1e94f4b801"
+    },
+    {
+      "file": "co.posit.positron.yml",
+      "minApp": "0.0.0",
+      "sha": "68b54e12b29a1cdf04c3a9d862b77617bf86bef8271ccf139598b7109db29b9b"
+    },
+    {
+      "file": "co.routine.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "58b5576db8475d4bde2f717bb71b6b5ee4841de525c845e1aa21cb11172bcb52"
     },
     {
       "file": "com.1password.1password.yml",
@@ -57,14 +317,74 @@
       "sha": "6127b22e64188b69028a22bfc327322d75fa14edae5c0a573d23972f797ce5cb"
     },
     {
+      "file": "com.Antares.AutoTuneCentral.yml",
+      "minApp": "0.9.0",
+      "sha": "bd013a91890da07ac63e11bfb871fa2b771b7ce144bd9c4311442cbe3face9fd"
+    },
+    {
+      "file": "com.FormaGrid.Airtable.yml",
+      "minApp": "0.0.0",
+      "sha": "b37559bb896c82a3b11c264778caa42c246a4d5df061da7d13e63c7d16c23c43"
+    },
+    {
       "file": "com.Google.GoogleEarthPro.yml",
       "minApp": "0.0.0",
       "sha": "63e8e33d575ba6eccd549b2882e87cb9e2bd6d3b132a4a9be821e4574c80e5ca"
     },
     {
+      "file": "com.IconShelf.app.yml",
+      "minApp": "0.0.0",
+      "sha": "374ad2f0f900da5d11261b419de2406d2f9dc3151e62a394bc780c5bca270563"
+    },
+    {
+      "file": "com.MrKai77.Loop.yml",
+      "minApp": "0.19.0",
+      "sha": "d5c1553b56f5b0cb16b52af7248448ce9baa0fb07201280d5eb884c3411e712f"
+    },
+    {
       "file": "com.PS.PSD.yml",
       "minApp": "0.0.0",
       "sha": "20d6808f654e698bf7a40ca2b96720215771608285d4789ddd27b2383e4fd3ee"
+    },
+    {
+      "file": "com.ReadCube.Papers.yml",
+      "minApp": "0.9.0",
+      "sha": "0f93b95611acf3936080595073cd86b9bb7ad4d5c202fbde36c353e509a4b813"
+    },
+    {
+      "file": "com.WavesAudio.central.yml",
+      "minApp": "0.9.0",
+      "sha": "0e8ac77cf90a52c87ae9b9324e644aa94ec9c80e59655221e3f25814e8c06894"
+    },
+    {
+      "file": "com.acreom.acreom-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "2e548d73a7d9a8257cdbf7c936d7d28a91c4f3fb06ec147ad0276d88afb1b023"
+    },
+    {
+      "file": "com.actualbudget.actual.yml",
+      "minApp": "0.19.0",
+      "sha": "5a6ccb93cdd6747c23bceee5dcf8f2a6c4d614b2d5276dc25d48d6abf355d21f"
+    },
+    {
+      "file": "com.agentskills.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "541bb06c14ce95b8368166a62ce62ce71989db3dbf0802ddf65f780968938a9f"
+    },
+    {
+      "file": "com.aipoch.open-science.yml",
+      "minApp": "0.19.0",
+      "sha": "2e7bf12eb7392e17be71e67f57fd8f26abc43d37ac516dc2a8cc079097d22094"
+    },
+    {
+      "file": "com.akiflow.akiflow.yml",
+      "minApp": "0.9.0",
+      "sha": "871eb08d534ab3a9bef54bebdd5ef965d22c0a71195e1f132531711f198828d2"
+    },
+    {
+      "file": "com.alecdotdev.markpad.yml",
+      "minApp": "0.19.0",
+      "sha": "9a0519251d7a29a9c3b75771e9784f4954913adca28c271a86bf749fa502de08"
     },
     {
       "file": "com.alienator88.Pearcleaner.yml",
@@ -77,9 +397,149 @@
       "sha": "89ab7342f060748f43aea1ede5b1961382fd3a3ac9a20692de59dc54b592ae96"
     },
     {
+      "file": "com.altersend.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "40280b91ba4fa9a38899b2e964604c18ef27901e876499670372225ea588ad8b"
+    },
+    {
+      "file": "com.amazon.kiro.crew.yml",
+      "minApp": "0.0.0",
+      "sha": "82d80dd20357f1f600f7b272843117dfe02e0da0f49d1bde45f7b1591cccbcd1"
+    },
+    {
+      "file": "com.ameba.TRex.yml",
+      "minApp": "0.19.0",
+      "sha": "61ccef826f975b1316c40066d30a6a4f4dd45be1ddbf3bfff5a6f32e0bcad8cd"
+    },
+    {
+      "file": "com.anatawa12.vrc-get-gui.yml",
+      "minApp": "0.19.0",
+      "sha": "465e0e7e5f751dd0d55b6c686dd7ce1b416173a4ce0c864d21f843bdee8960f8"
+    },
+    {
+      "file": "com.anemone.layout-department.yml",
+      "minApp": "0.0.0",
+      "sha": "1c4c200a08278aeefd051aab04859e839a94e8191e5eecc0b6be9f8944550780"
+    },
+    {
+      "file": "com.antonreshetov.image-optimizer.yml",
+      "minApp": "0.0.0",
+      "sha": "e0f857c368e9558752d35c785855ec33880ba7380ee3b67a63385e9d7b1f12f3"
+    },
+    {
+      "file": "com.antonycourtney.tad.yml",
+      "minApp": "0.0.0",
+      "sha": "f7220d97f053485844411fe390ba345d492f3b14f7110682372ed7db116c47b4"
+    },
+    {
+      "file": "com.anydo.mac.yml",
+      "minApp": "0.0.0",
+      "sha": "8b8d9a24934f5b86d5b9033e83a3d1e191d3f316e8594ddfaf1b887aa902cd50"
+    },
+    {
+      "file": "com.anysphere.sand.yml",
+      "minApp": "0.0.0",
+      "sha": "25a7f8d8f67fd5b59ac88ea6423812996dba89e03a681e7f3a8169cc996e737c"
+    },
+    {
+      "file": "com.anytype.anytype.yml",
+      "minApp": "0.0.0",
+      "sha": "8b6b64c59607ec621733dfe2730f2ef6c5c299b9b1f2a58bf3c45113bce6dc45"
+    },
+    {
+      "file": "com.apidog.app.yml",
+      "minApp": "0.9.0",
+      "sha": "0ff042d5a4ae8818d43d27b780b55de3b08337ee6ab88441b97da595362e9837"
+    },
+    {
+      "file": "com.apidog.eu.app.yml",
+      "minApp": "0.9.0",
+      "sha": "5ffd5fe20db7694f0a8cdbec475084f025ad9a6020c74ea4f08d7bfadc9a12bf"
+    },
+    {
+      "file": "com.atagon.kogi.app.yml",
+      "minApp": "0.0.0",
+      "sha": "1c10701745e3eff17d194f8773bef2bb80eb38a59da9e433c7b6db4e906cda85"
+    },
+    {
+      "file": "com.atnos.pia.yml",
+      "minApp": "0.0.0",
+      "sha": "7e2f614537e9078de9042fce001076eeea22cf1a1324521196e04c7945f383e5"
+    },
+    {
+      "file": "com.autoclaude.ui.yml",
+      "minApp": "0.0.0",
+      "sha": "bf97298f3c31e09fb07ec779a24959bf28d89d1784be50cfffc95a943d0a92a8"
+    },
+    {
+      "file": "com.autoclip.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "3770ca868e8c2227212f8a8982a3eb3296ba89dab96b23ac9a4086d5ee213f0a"
+    },
+    {
+      "file": "com.automattic.beeper.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "d1717076e1a8a5cba238aee26935efb9bdd51ba7258f767ca06e6e01741d15ed"
+    },
+    {
+      "file": "com.automattic.simplenote.yml",
+      "minApp": "0.0.0",
+      "sha": "4cbfa343966f57665e11f929a4cf961b4cf77d6031b4d0fe38c1fb1ec4184393"
+    },
+    {
+      "file": "com.automattic.wordpress.yml",
+      "minApp": "0.0.0",
+      "sha": "d51f5bad733bfef8dbde47f10d54fa6291c57cd7882b3bc105f71839ff833698"
+    },
+    {
+      "file": "com.axosoft.gitkraken.yml",
+      "minApp": "0.0.0",
+      "sha": "5a9b96de49fdbfa30da35e104a44f42353052033360336ff59f3fa55997117ef"
+    },
+    {
+      "file": "com.baguetteengineering.cashnotify.yml",
+      "minApp": "0.0.0",
+      "sha": "a06548b0180db0651d2c58d2ccff843416983c66c415d6227b041c237cb6c710"
+    },
+    {
+      "file": "com.barut.OmniWM.yml",
+      "minApp": "0.19.0",
+      "sha": "fea66634cf96918ad9afdb2e1f2ac85249d8432e5b51631f9215d1a078af234d"
+    },
+    {
+      "file": "com.beavernotes.beaver-notes.yml",
+      "minApp": "0.19.0",
+      "sha": "a491d57a454d0fa2ab074bcb0ef84054b7a5e04486658c7de1f9465f4c8f074b"
+    },
+    {
+      "file": "com.bilingify.readest.yml",
+      "minApp": "0.19.0",
+      "sha": "6732558b3a05f6b4d611950bd8eebfd21fe5f6eecaf0139f919accb637baac02"
+    },
+    {
+      "file": "com.binance.BinanceDesktop.yml",
+      "minApp": "0.0.0",
+      "sha": "77a4a4be3c4ad36babd37a6c1f15e076b22f5e19ebaa9a86499334819846bfc8"
+    },
+    {
+      "file": "com.bitgapp.cursr.yml",
+      "minApp": "0.0.0",
+      "sha": "952932580f0f2c733bbfde17de40cf436939992139ad82bf06c4bc2e928e64de"
+    },
+    {
+      "file": "com.bitwarden.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "0705de64a6b932a6f70349862824351fb7d2fe6b4858ab6221dfac8e4ac30f62"
+    },
+    {
       "file": "com.bjango.istatmenus.yml",
       "minApp": "0.9.0",
       "sha": "e9e285c4582ae60b14536a19fbc3d91de72c5420878fc787c3d3d1748f843128"
+    },
+    {
+      "file": "com.blitz.app.yml",
+      "minApp": "0.9.0",
+      "sha": "61c49f3237062e6114995c429a91596638d3740552c616b915e9de460f14d8b1"
     },
     {
       "file": "com.bluemaxima.flashpoint-launcher.yml",
@@ -102,14 +562,99 @@
       "sha": "ca12ae9d19e15ac109ca700a16a6cb674343f48bad0938c306a632ec491be42e"
     },
     {
+      "file": "com.canva.CanvaDesktop.yml",
+      "minApp": "0.0.0",
+      "sha": "24209f245a830b042f172316759121a5507667190d6cd7a6963cc6351167c719"
+    },
+    {
       "file": "com.canva.affinity.yml",
       "minApp": "0.0.0",
       "sha": "dea22fa01d54bc909afcbaa3ca3c7fc791498e105350f780191c1353a239e6e2"
     },
     {
+      "file": "com.carriez.rustdesk.yml",
+      "minApp": "0.19.0",
+      "sha": "12e4600f64d6bd17845eb340ccb3b3720c07399e981aea401342af7f36d6ec61"
+    },
+    {
+      "file": "com.cate.app.yml",
+      "minApp": "0.0.0",
+      "sha": "3ebc3eccb3fb5c0f2c389381e0a0f6a10a9be4470e8f928a8d355d3d00363b5e"
+    },
+    {
+      "file": "com.catvinci.textus.yml",
+      "minApp": "0.19.0",
+      "sha": "c2235dfd124d8c5b3c6fe34e7d34456324e78adb3e16c8d814064ba9b9dc7830"
+    },
+    {
+      "file": "com.ccpgames.eve-online-launcher.yml",
+      "minApp": "0.0.0",
+      "sha": "e0ade6c95af4cd0912cc0ebe4ae936649289d2bbb4b413cfc33c34fe0196dba3"
+    },
+    {
+      "file": "com.ccswitch.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "5a9648ea9c47276b31370921fffd3f099c35f946b224907e2e87c67b12dc3aef"
+    },
+    {
+      "file": "com.chillicream.bananacakepop.yml",
+      "minApp": "0.0.0",
+      "sha": "4eb080643b9c0805b5bec969bbd6575b96214e92e507d1c298972a24f40265f9"
+    },
+    {
       "file": "com.chunginlee.interviewcoder.yml",
       "minApp": "0.0.0",
       "sha": "d944d7d98ff204c044db9132f3022529d17c4f2b278f10e1fae723d62891ed83"
+    },
+    {
+      "file": "com.clarify.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "abe6287a26b9bee4b58547f2e10f4abae6fd310b99fdfe4604f3350a4aac8397"
+    },
+    {
+      "file": "com.claudecode.context.yml",
+      "minApp": "0.0.0",
+      "sha": "9da3a0f0bceb59aafd29e2e2c867e2a5432acf4b4939efd7ef71f3a8beae4b52"
+    },
+    {
+      "file": "com.clawd.on-desk.yml",
+      "minApp": "0.0.0",
+      "sha": "8e49e02b164841ae1370d7fd3e6fa38360c61878623e5cf9dfd0b0eddf44654a"
+    },
+    {
+      "file": "com.clay.mac.yml",
+      "minApp": "0.0.0",
+      "sha": "cc9e49203ac82e23d093fb55d3d7d6ff92e186d8388add7a8c41b2fb124ad4f5"
+    },
+    {
+      "file": "com.clickup.desktop-app.yml",
+      "minApp": "0.9.0",
+      "sha": "5db7534c085539d7fcfa37c5ea5ec321100b101b738b86b6e146870055c57902"
+    },
+    {
+      "file": "com.cmtrace.open.yml",
+      "minApp": "0.9.0",
+      "sha": "da5e73d2a904e329a9e4df4f85a2ce3d659170d1b22aba8ed6bd390f7da936f1"
+    },
+    {
+      "file": "com.code.athas.yml",
+      "minApp": "0.19.0",
+      "sha": "caffb7f7c68ba13fa7c568ca5dc7e3b1953e436cbb1b3f317d17e2cf4fe61994"
+    },
+    {
+      "file": "com.conductor.app.yml",
+      "minApp": "0.9.0",
+      "sha": "22a289777bada443eb50c5545901da8f9988283426f9d36410c98eb88351edb4"
+    },
+    {
+      "file": "com.cron.electron.yml",
+      "minApp": "0.0.0",
+      "sha": "f2e891d30025c8a9a9841c538b6bcec3ee256ec20968599b1219adfb123d92c2"
+    },
+    {
+      "file": "com.crystalidea.macsfancontrol.yml",
+      "minApp": "0.19.0",
+      "sha": "1d66216f9d2ecc4685ab9743100ac778e521c256274d55d95b5ce7999e9990c5"
     },
     {
       "file": "com.danielmanske.ntfsoficial.app.yml",
@@ -122,6 +667,11 @@
       "sha": "fb039aaa46ea68eb56646b2cc2f804beffe8ed4c210c8aa78fbd459cf2aaaef1"
     },
     {
+      "file": "com.dataiku.datasciencestudio.yml",
+      "minApp": "0.9.0",
+      "sha": "ab5cb0a36466b0cb81796dd3060f96a5a3e1a77a7a3e8b21afc9c088243f6768"
+    },
+    {
       "file": "com.dbx.app.yml",
       "minApp": "0.0.0",
       "sha": "18a8b3fd4e050e4f579d1bfd38ea572b42819ca4d5fdae17c1ece4a606d5f332"
@@ -132,9 +682,34 @@
       "sha": "3454ae9e3d02271fc178ad3f3bc70df4c2fa69173df9e84836d7a660b3b613c1"
     },
     {
+      "file": "com.design.spline.yml",
+      "minApp": "0.0.0",
+      "sha": "6d9ca27b17d30cacb1ceb3d688b0c0998ae1ae2dd3b10636f07cd4b2bc0e981e"
+    },
+    {
+      "file": "com.deskreen-ce.app.yml",
+      "minApp": "0.19.0",
+      "sha": "55a602a2f7d1ead6e7da0299d6d133902a706ee496136cac665f7ddf745e865a"
+    },
+    {
+      "file": "com.desktime.DeskTime.yml",
+      "minApp": "0.0.0",
+      "sha": "23acd4e027b3e971e9097559746835f6024900580e0bef7f272a9d47552748bb"
+    },
+    {
+      "file": "com.differentai.openwork.yml",
+      "minApp": "0.0.0",
+      "sha": "00b01dcb4bab9106347afd438bd29ec6758ae1a5f4eb2a7650cd0c460034fe67"
+    },
+    {
       "file": "com.docker.docker.yml",
       "minApp": "0.0.0",
       "sha": "e5a57ad40ad42c30faab5672fa93d44bd7009cf268294cb2a4da03e7a6f20815"
+    },
+    {
+      "file": "com.dominiklevitsky.fontbase.yml",
+      "minApp": "0.0.0",
+      "sha": "6f9363064e5dfe3514c8b6540099fc5cf16294acb7aacb298b42637989e16068"
     },
     {
       "file": "com.dwarvesv.minimalbar.yml",
@@ -142,9 +717,319 @@
       "sha": "195ddc3f2b2a6013d7bfd6533747ad66586e8277c7e7f8eeab344c351d357d5b"
     },
     {
+      "file": "com.dygmalab.bazecor.yml",
+      "minApp": "0.19.0",
+      "sha": "8621a63105e70a70dd4c6070ac89ae680dbcfbe37054f7991a0674e9877dad80"
+    },
+    {
+      "file": "com.dynamodb.workbench.yml",
+      "minApp": "0.0.0",
+      "sha": "28448d23adfb66c09e99064dbfde08b43ae325ca258a5332aa6f8ef5686433c1"
+    },
+    {
+      "file": "com.eatbiscult.biscult.yml",
+      "minApp": "0.0.0",
+      "sha": "a18eabfab0961789a4b78bcdf5e14775036d0a0ce18fdc7c156ac8700762bb4e"
+    },
+    {
+      "file": "com.eigent.app.yml",
+      "minApp": "0.19.0",
+      "sha": "bd3b58e33f1035a6497f3c26fc92f78ccf357807b451c40dab3ea115453e4506"
+    },
+    {
+      "file": "com.elasticvue.app.yml",
+      "minApp": "0.19.0",
+      "sha": "f24e4d6dc1e36f1690ef299fb89fd80596bfdf02a8cfdbdaab7cdb07d8711c0b"
+    },
+    {
+      "file": "com.electron.altar-app.yml",
+      "minApp": "0.9.0",
+      "sha": "26153673ee26e6050edf7c5b94b0e3e1750611c177565a71c358f40e45ae300f"
+    },
+    {
+      "file": "com.electron.aqua-voice.yml",
+      "minApp": "0.0.0",
+      "sha": "e62094aa563f9dd97d67f36999bb9985402830d76e0c4e346ccd43491ad90e39"
+    },
+    {
+      "file": "com.electron.asana.yml",
+      "minApp": "0.0.0",
+      "sha": "abf9fc4bc89772188ca2b4a206c12c45952b9f760598cf708a27d32342035b09"
+    },
+    {
+      "file": "com.electron.brain.fm.yml",
+      "minApp": "0.0.0",
+      "sha": "5ae3afb5dca3e995dd8a997bf651c8fdb4545cfe1a76432737d71194a71c6257"
+    },
+    {
+      "file": "com.electron.captain.yml",
+      "minApp": "0.0.0",
+      "sha": "970a27b151f97ba48d9c4cc333a2fbd194ea809387bb5c4665d23f6ec7f5132d"
+    },
+    {
+      "file": "com.electron.chatwork.yml",
+      "minApp": "0.0.0",
+      "sha": "2c7dd0d0d7c2e8ea3874454cef8387d201e0ac29a1fd8776c439f7f70bbb616c"
+    },
+    {
+      "file": "com.electron.dialer.yml",
+      "minApp": "0.9.0",
+      "sha": "73ddb9a49dad634a7b7a1dc2702d2a0cd982b60d6c7b1953573207989a35765d"
+    },
+    {
+      "file": "com.electron.dyad.yml",
+      "minApp": "0.19.0",
+      "sha": "34e5883698c49b9b1b0cd6da7c50c0056b44269a478feca41f44671c7afafe4a"
+    },
+    {
+      "file": "com.electron.fellow.yml",
+      "minApp": "0.9.0",
+      "sha": "1ad596991c73f2d4893b7b7a7111e8559daf4fdac94ee7fa13f719b64528ae2e"
+    },
+    {
+      "file": "com.electron.fiddle.yml",
+      "minApp": "0.19.0",
+      "sha": "61acd28c0c36930d1d951944728296fe4512fc1028485b74eeb99f23095b22c4"
+    },
+    {
+      "file": "com.electron.gitify.yml",
+      "minApp": "0.0.0",
+      "sha": "0cb8ec2e0a468b6ea6458a83d769729285c3176e5db666f92ad91d74ddd2806c"
+    },
+    {
+      "file": "com.electron.goose.yml",
+      "minApp": "0.19.0",
+      "sha": "d2dab63db88e024bf151cddfb88a1715f5e1766da93a6b0630d97f519e4bdff2"
+    },
+    {
+      "file": "com.electron.inmusic-software-center.yml",
+      "minApp": "0.9.0",
+      "sha": "dd50e4976b20cdf62b864d03c2088ac8554a07aaf39362398aa9bae1d1edcdbb"
+    },
+    {
+      "file": "com.electron.k6-studio.yml",
+      "minApp": "0.19.0",
+      "sha": "64d4252cfcc1a03087500f9f0aecbccbe2100bb1d282c965362ade5ce3849083"
+    },
+    {
+      "file": "com.electron.kando.yml",
+      "minApp": "0.19.0",
+      "sha": "ec88f7a51d25e34cbf2729a289aa58eb11ebdab1d6d32ae9283c6a74a5ef9db9"
+    },
+    {
+      "file": "com.electron.kontena-lens.yml",
+      "minApp": "0.0.0",
+      "sha": "f559f5cbb01f174af808eaa053c9a17ac1d0df90e79b176f56b4adced3e6a041"
+    },
+    {
+      "file": "com.electron.meridiem.yml",
+      "minApp": "0.0.0",
+      "sha": "090325f578710bad11f634bda1392badb2129fe52346e27e4bbcbdc51d83c113"
+    },
+    {
+      "file": "com.electron.mqttx.yml",
+      "minApp": "0.0.0",
+      "sha": "51370bea4b4fd604fed7326175d597bf617091ce4c1747039fd1138c018a9287"
+    },
+    {
+      "file": "com.electron.multiviewer-for-f1.yml",
+      "minApp": "0.9.0",
+      "sha": "532a8092f62bf7ddb0ee4bc0f646c4c7011c9a62e1a66d246fe5d0650d189dce"
+    },
+    {
+      "file": "com.electron.neat.yml",
+      "minApp": "0.0.0",
+      "sha": "e3989a51c2f1ae2634e7315734fc0f6e2c59aaa90bc5b6ec9d2edc442b885dad"
+    },
+    {
+      "file": "com.electron.neon.yml",
+      "minApp": "0.0.0",
+      "sha": "222f8b3d33e05833c0c65124aa1fb4f0f4d6877b769b431568afaf712afd8e68"
+    },
+    {
+      "file": "com.electron.ollama.yml",
+      "minApp": "0.19.0",
+      "sha": "5a0c1195ce45480cc83a56f09d9a19df681d3875d306234a28310dbe2ed06fe2"
+    },
+    {
+      "file": "com.electron.outlineservermanager.yml",
+      "minApp": "0.0.0",
+      "sha": "316e2f19828f067bba52e98b162900f1135a173dad979ccf1ae6278773aed038"
+    },
+    {
+      "file": "com.electron.plasticity.yml",
+      "minApp": "0.19.0",
+      "sha": "5212198eb00f11630c94a4b1c9556b9273a7c1c09dd381a394db8e5a1b978cf0"
+    },
+    {
+      "file": "com.electron.rayon.yml",
+      "minApp": "0.0.0",
+      "sha": "bab7d4fc51460e28c4770b23aae1fe53103c7aa462f5f2b5bd73e312e817b92e"
+    },
+    {
+      "file": "com.electron.react-native-debugger.yml",
+      "minApp": "0.19.0",
+      "sha": "b3e8a4276faca95b4fe50bc637004bfd2ed07dec3cce1d661aaae407ced1df2b"
+    },
+    {
+      "file": "com.electron.realtimeboard.yml",
+      "minApp": "0.0.0",
+      "sha": "46d39073c4734aa20f4b32bfcc9a4c1567fe16754c3f9b0a3f0e5b9e320493c5"
+    },
+    {
+      "file": "com.electron.replit.yml",
+      "minApp": "0.9.0",
+      "sha": "1fd4d4dd4431fcad19341da2500e5901e726cf69beed119427069c4fe75cb3fb"
+    },
+    {
+      "file": "com.electron.restfox.yml",
+      "minApp": "0.19.0",
+      "sha": "7fd094a3dc4322d10912dfdd69d1b6d8e213493ce85d88e832b215c2da00fb31"
+    },
+    {
+      "file": "com.electron.sculptor.yml",
+      "minApp": "0.0.0",
+      "sha": "7428125b150c299c055dfa094bdb2a7ae65fd4cb838b161cce3979f69409271b"
+    },
+    {
+      "file": "com.electron.shadow.yml",
+      "minApp": "0.0.0",
+      "sha": "7e27cf49048088e7c3c3c94e7f42f1df5ebfcb28c9d6f5e9bfd15d3c911ac477"
+    },
+    {
+      "file": "com.electron.shortwave.yml",
+      "minApp": "0.0.0",
+      "sha": "49a53f2a3e663b749421ddc8ca83d655a69e77b583c40a21c2241f0de33f9cb4"
+    },
+    {
+      "file": "com.electron.spectrolite.yml",
+      "minApp": "0.9.0",
+      "sha": "9259eda0fa7f5fce0b6d30c01f1853841139d313eac2fd72090679eb502c7cbb"
+    },
+    {
+      "file": "com.electron.toolhive.yml",
+      "minApp": "0.19.0",
+      "sha": "1954ceae26efa303ee997fc03b5c6319c91eb4b8e7db1c5e8a9ea1479ef30071"
+    },
+    {
+      "file": "com.electron.trilium-notes.yml",
+      "minApp": "0.19.0",
+      "sha": "9869c4e22aa0b4471a0fb3fbc4467f559dbdcd161f2e47b3a04f595019077868"
+    },
+    {
+      "file": "com.electron.voiden.yml",
+      "minApp": "0.0.0",
+      "sha": "d5b9a9bc8c86147f0302f23d4d0cebea33a457e85fe2e1ca7fa7fc77ad9ccb9a"
+    },
+    {
+      "file": "com.electron.vysor.yml",
+      "minApp": "0.19.0",
+      "sha": "f9cf2ed4c47d62159ac0c9d7f96750480153e85f820a1435a85983d6ee8fc14b"
+    },
+    {
+      "file": "com.electron.wispr-flow.yml",
+      "minApp": "0.0.0",
+      "sha": "1d4a0ddece0e711997546c5193a4adc0b4d78134fd22737e7a159f8d51e1fb7f"
+    },
+    {
+      "file": "com.elegoo3d.elegoo-slicer.yml",
+      "minApp": "0.19.0",
+      "sha": "c3bab5a1f8a302bb33fca0d6865224740891abfc0a0a7a997c71e605a5a0fcda"
+    },
+    {
+      "file": "com.emdash.stable.yml",
+      "minApp": "0.0.0",
+      "sha": "dc910ff2abdb1dca68fa6ef0083c7de9a76c6959e07787bf0e59a8e86adf1d4f"
+    },
+    {
       "file": "com.endrift.mgba-qt.yml",
       "minApp": "0.0.0",
       "sha": "8655f9eb74df49604d2f6d02aff264eee9e9536914acc34c99d4b352135f54e9"
+    },
+    {
+      "file": "com.estmob.osx.sendanywhere.yml",
+      "minApp": "0.9.0",
+      "sha": "7c4d8d87b9434befe95b8c0d770dfaf09ca3cafaacd6d5b91b013964b8f2184e"
+    },
+    {
+      "file": "com.etiennelescot.openscreen.yml",
+      "minApp": "0.0.0",
+      "sha": "87ecb436c7002a8613331f8f860492c996f74dd9bed9216bf7952644c349b640"
+    },
+    {
+      "file": "com.fastmail.mac.Fastmail.yml",
+      "minApp": "0.9.0",
+      "sha": "35474f1c80ddd85bc9afd2e2397c8b521bee618f9df9e26b2e5ab7d503beebc3"
+    },
+    {
+      "file": "com.federicoterzi.espanso.yml",
+      "minApp": "0.19.0",
+      "sha": "daf4ca1eb7e366559db53a7c06e737e2c533c13053718d3a2b8e31b3260a0f58"
+    },
+    {
+      "file": "com.felixrieseberg.macintoshjs.yml",
+      "minApp": "0.19.0",
+      "sha": "25cd8162ef9e82b2e5d5844c094c3d59e5a8d74db0c8bdf634d297c9f75d1868"
+    },
+    {
+      "file": "com.felixrieseberg.windows95.yml",
+      "minApp": "0.19.0",
+      "sha": "2fcd1067e6f9e8c5e9e1d0d7af36a8fb8e678e949e74b429b8fae5e910a0cf0f"
+    },
+    {
+      "file": "com.fing.app.yml",
+      "minApp": "0.9.0",
+      "sha": "5b232ee150d3802dd7642afb594c941b50f68535cb291cc9d25a9c99ab54cdbf"
+    },
+    {
+      "file": "com.firstversionist.polypane.yml",
+      "minApp": "0.0.0",
+      "sha": "7775107f4411c520b0c4d8317ef82c204480076a64d9d10b9929676f35a5b3f0"
+    },
+    {
+      "file": "com.fluxdown.app.yml",
+      "minApp": "0.19.0",
+      "sha": "990e57fdcd44e4261bd5d6617ad6bc3fbfb6a19311b00ab448e07bdbb5abba9e"
+    },
+    {
+      "file": "com.focusany.app.yml",
+      "minApp": "0.19.0",
+      "sha": "a92588aad85eb6bf6bf27c164ae3f7e75e626c46f72f292102af867e28c3ec66"
+    },
+    {
+      "file": "com.focusatwill.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "6aa6751dfe1cbc9bbd5f904ee464f3f60aac7a9dd50db49ab4224f7518508ad5"
+    },
+    {
+      "file": "com.follow.clashx.yml",
+      "minApp": "0.19.0",
+      "sha": "c3aa370e0499361bddf209f18a15bfe6ff087467b753f591f6f995aaeecd41af"
+    },
+    {
+      "file": "com.fourgray.iptvnator.yml",
+      "minApp": "0.0.0",
+      "sha": "89fa9357ff9a4ff87696f022d519a0795608b718b082535229491b44393a3922"
+    },
+    {
+      "file": "com.freebuff.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "1887a320714cb095c4476c4e21ec92057da7a57c369c1925f510686bfd12bc20"
+    },
+    {
+      "file": "com.freellmapi.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "f965958cf3f3af79b259d090c928355957a6ea60430fe46a45c756e4f03f4129"
+    },
+    {
+      "file": "com.freeyourmusic.app.yml",
+      "minApp": "0.9.0",
+      "sha": "3432ef6afdcb202348e2cdc8363806b9219fb2fa79fcc5e341bc63b519f4f0b2"
+    },
+    {
+      "file": "com.frontapp.Front.yml",
+      "minApp": "0.9.0",
+      "sha": "98eaaddfc43e4d5ee61db244f373dbc8481507ae445f07704f5a10b3c07c6a43"
     },
     {
       "file": "com.garnetpdf.app.yml",
@@ -152,14 +1037,79 @@
       "sha": "bca8fc3e813a9f704f695f98f5915d0c8b01d69d773da825b299fd6b4c96136d"
     },
     {
+      "file": "com.gather.Gather.yml",
+      "minApp": "0.0.0",
+      "sha": "5690a3a1bb12e54b57615e7e1d11f23df8f114c1825d159044199f06f2e8e26a"
+    },
+    {
+      "file": "com.gdevelop-app.ide.yml",
+      "minApp": "0.0.0",
+      "sha": "2d9d665180a79fadb5fcd151d151331f3dac3aaed0d262c0716cf4f8b1b14229"
+    },
+    {
+      "file": "com.generaloutline.outline.yml",
+      "minApp": "0.9.0",
+      "sha": "84e7cad4a7bb054bcd5edca5938e8368f24b271497000bba1dddb37ba464dc93"
+    },
+    {
+      "file": "com.genoffice.app.yml",
+      "minApp": "0.19.0",
+      "sha": "a183395ec29c376fbc08529e088d635b7d9a3bb61e75c538fbfc0f981fdb8d8b"
+    },
+    {
+      "file": "com.genos.littlebird.yml",
+      "minApp": "0.9.0",
+      "sha": "f64131c21f90d655082afcae9293c61d5a189d26fc8761cb0fd28089cfa9ca5c"
+    },
+    {
+      "file": "com.getdropbox.dropbox.yml",
+      "minApp": "0.9.0",
+      "sha": "bbabbe599efb5930d48ac2e2b1b7b47aa538b9871dc10478502f495aefea8d2b"
+    },
+    {
+      "file": "com.gingerlabs.bagel.yml",
+      "minApp": "0.9.0",
+      "sha": "c6c93117c3bf3f9da058c5f2c70236486d93939e2efd75aaef07047cec6c2b3f"
+    },
+    {
+      "file": "com.gitbutler.app.yml",
+      "minApp": "0.9.0",
+      "sha": "d92be264a0c314253488a5e2d0545170e5835e195b4198c96b44e79a2ff132a6"
+    },
+    {
       "file": "com.github.GitHubClient.yml",
       "minApp": "0.19.0",
       "sha": "f52e0e37135031e43f9512ab27eeca3008ce03754fa6c8fb0e7066d59efdd96e"
     },
     {
+      "file": "com.github.buckets.application.yml",
+      "minApp": "0.19.0",
+      "sha": "dc1c35c75ddb076021337c55437c57d2a9956de45e03251091d33f7d1a152b86"
+    },
+    {
+      "file": "com.github.githubapp.yml",
+      "minApp": "0.19.0",
+      "sha": "c3822e318ece920e90a2ad1121262df69a8d92c66801b957087a6f4c2cc2cf13"
+    },
+    {
       "file": "com.github.wez.wezterm.yml",
       "minApp": "0.0.0",
       "sha": "3f690cfa80d05e851c6f9ab2ca961dd13ad46becc6e285fb5be437b4b844606b"
+    },
+    {
+      "file": "com.gizmolabs.openwhispr.yml",
+      "minApp": "0.19.0",
+      "sha": "96212abafd8d440e3977045f6aec71b72b7b798b9f40a9a2b052dc1c23d138b1"
+    },
+    {
+      "file": "com.glean.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "aa108fa72545f42884f1b44f1ea7ab0ea1d36d377a095b2b785da1aca907a2ee"
+    },
+    {
+      "file": "com.godspeedapp.Godspeed.yml",
+      "minApp": "0.0.0",
+      "sha": "490180508f02a259a0c97b2d2e3ed4a0ea81cf452874fd3aa45043241881cf68"
     },
     {
       "file": "com.gog.galaxy.yml",
@@ -177,9 +1127,29 @@
       "sha": "cfaafb24556da26ceca4249c15ef85088b7e69ba234e5123acdd46ad8827eb6e"
     },
     {
+      "file": "com.google.antigravity-ide.yml",
+      "minApp": "0.0.0",
+      "sha": "9b8ad63d91f9c767e63a8fb03ff2b347748546db369010831ec1f69043c847f9"
+    },
+    {
       "file": "com.google.antigravity.yml",
       "minApp": "0.0.0",
       "sha": "dd79e5b81bfa70ac894301e56cb8814e332ed3b6efabb938b50294a568218064"
+    },
+    {
+      "file": "com.google.drivefs.yml",
+      "minApp": "0.0.0",
+      "sha": "329d16575878cabaff9a72325622289f96be5d2e7f44066080863bae3fe65663"
+    },
+    {
+      "file": "com.granola.app.yml",
+      "minApp": "0.0.0",
+      "sha": "0f50a8e19711d83812df2f72ea6adbc94937fa561ee26c9fa4dab3f834c55848"
+    },
+    {
+      "file": "com.greymass.anchordesktop.release.yml",
+      "minApp": "0.0.0",
+      "sha": "37f5c094b18036100973cebb374fc5057e52c43a73d3cbfd1376aa94e095af82"
     },
     {
       "file": "com.hankinsoft.osx.SQLProPostgres.yml",
@@ -197,6 +1167,21 @@
       "sha": "5148254501df55a09517dfa1966d74f6e0f7b0f33f566ae87f4757d04fa92e81"
     },
     {
+      "file": "com.heroicgameslauncher.hgl.yml",
+      "minApp": "0.0.0",
+      "sha": "21db4d20bbe67dd934c7fe261535922aae7fbda855e7838253befd6c36beea31"
+    },
+    {
+      "file": "com.heynote.app.yml",
+      "minApp": "0.0.0",
+      "sha": "a0194b7f5d69b5e738e39a3de89d8e5f43ed7c89d13475caf7af3e2ea82e70cd"
+    },
+    {
+      "file": "com.hive.app.yml",
+      "minApp": "0.0.0",
+      "sha": "42299ce08e0557562cf3ee1b2ce7b678df8dfb9ed5fd24d1d2fad91a365b8330"
+    },
+    {
       "file": "com.hnc.Discord.yml",
       "minApp": "0.0.0",
       "sha": "dcb7deb7cedf46eff1b82daa581c48e3b6a4e44cf7a230b62a74bc813064d73e"
@@ -207,14 +1192,39 @@
       "sha": "74d96dcdca6a666225cf0fd397242c8e3b89bf809b37e83916e309b1e5a106ad"
     },
     {
+      "file": "com.huashu.fanbox.yml",
+      "minApp": "0.0.0",
+      "sha": "c107e9ec278a180c699c407928386adf59924b3f31e2e0d871ace2b3dbfaa5b1"
+    },
+    {
       "file": "com.hughhowey.neo.yml",
       "minApp": "0.0.0",
       "sha": "bd09c547cb53346eda70602ca943446c3c7b5e647efe0c320e890c912c434c6f"
     },
     {
+      "file": "com.hyprnote.stable.yml",
+      "minApp": "0.19.0",
+      "sha": "70e0aaf6020c4cc2936376c4dc1470cdd18ef0bbc4f6ae0b5951af91519b2838"
+    },
+    {
+      "file": "com.idagio.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "9916fdecd4367106fce4df4e502af7eb68ceeccfee46c68336801560c73fbde2"
+    },
+    {
+      "file": "com.infomaniak.meet.yml",
+      "minApp": "0.0.0",
+      "sha": "81d3ad0f3af1ec496afd1673dd6b23fdef0b9075b24aa907ba51a907c5e0ff29"
+    },
+    {
       "file": "com.initex.proxifier.v3.macos.yml",
       "minApp": "0.0.0",
       "sha": "da937158f175a6c529c87fefed5291d0e44a6dba2ea407854b84f4ba0df92084"
+    },
+    {
+      "file": "com.insomnia.app.yml",
+      "minApp": "0.19.0",
+      "sha": "abb77a41b98e08bcdc65650da1e6b8740c78cec869c96f6b86f692ece790d74c"
     },
     {
       "file": "com.install4j.0526-4458-1435-8154.837.yml",
@@ -237,6 +1247,71 @@
       "sha": "f6df1869996114fb5530c2b1a9551a93a6be9fddc10b4f7b1afde8edc2091c80"
     },
     {
+      "file": "com.javis.tokenmonitor.yml",
+      "minApp": "0.19.0",
+      "sha": "085e746b59ec0b047ee9458e3bf2b38196e00cd971e851e1cc0addb644995b0e"
+    },
+    {
+      "file": "com.jelleglebbeek.youtube-dl-gui.yml",
+      "minApp": "0.19.0",
+      "sha": "cb3df4dd988077673eb729ca5af6d9eb6c96e91bee29fa63f4014b24b2ee81d4"
+    },
+    {
+      "file": "com.jetbrains.CLion.yml",
+      "minApp": "0.0.0",
+      "sha": "da8d7844789d5b351cb9b2cbf711934be70fdc1b0a8447fa1297979a43bdb19d"
+    },
+    {
+      "file": "com.jetbrains.PhpStorm.yml",
+      "minApp": "0.0.0",
+      "sha": "7cce127bdcbffa8fee3b49c40d05e5039f23f9805562119eb04b26c984cff3e5"
+    },
+    {
+      "file": "com.jetbrains.WebStorm.yml",
+      "minApp": "0.0.0",
+      "sha": "ea2b83360a0c822abb2c30a45bb73664a6798bdd0118d0313995ea0198b0c01a"
+    },
+    {
+      "file": "com.jetbrains.datagrip.yml",
+      "minApp": "0.0.0",
+      "sha": "aed4e6c9b378e02128faf18983e2eef490767d99c850a7fdc0ed9f5f1bac81f0"
+    },
+    {
+      "file": "com.jetbrains.gateway.yml",
+      "minApp": "0.0.0",
+      "sha": "fd7d469e9294a6d3f24c8c81ec9cf5c01d6659460a4c41f4644e9b47a3d091e4"
+    },
+    {
+      "file": "com.jetbrains.goland.yml",
+      "minApp": "0.0.0",
+      "sha": "d983b82d8e11d8fceee4f38b24aa57eaab1056e50fde20e434aa15543b39ced8"
+    },
+    {
+      "file": "com.jetbrains.intellij.yml",
+      "minApp": "0.0.0",
+      "sha": "74b0177ed75d672cb79899bfdbab00aa033f6f43e70b791acbfd79b34309c525"
+    },
+    {
+      "file": "com.jetbrains.pycharm.yml",
+      "minApp": "0.0.0",
+      "sha": "7b2eeb7d5f3f492cfef12258e2c45b928ec56174a216548a77fe0622259b5935"
+    },
+    {
+      "file": "com.jetbrains.rider.yml",
+      "minApp": "0.0.0",
+      "sha": "f1f86e0d3eff05fa69a374ef62e71aba9bda598c9ea03a6cb6aeabe6ae4b7d65"
+    },
+    {
+      "file": "com.jetbrains.rubymine.yml",
+      "minApp": "0.0.0",
+      "sha": "0a02e52106d324ae98f4600e5dad049643bb39978951f842e0e209d363c373af"
+    },
+    {
+      "file": "com.jetbrains.rustrover.yml",
+      "minApp": "0.0.0",
+      "sha": "cf388b7dec5fcf1b7829094aedbd9dc94198d2d8a507d9797ee1695baeabf25e"
+    },
+    {
       "file": "com.jetbrains.toolbox.yml",
       "minApp": "0.0.0",
       "sha": "a5a13e08dd5d2a66d29a7856a402b796762eff530daa10a88b34062089d708a1"
@@ -247,9 +1322,54 @@
       "sha": "38373e03d13171077b168af6d730655a75eae650e811372bfb28107d54412d0a"
     },
     {
+      "file": "com.jlcpcb.www.yml",
+      "minApp": "0.0.0",
+      "sha": "3e90e2fd000cc5eca5d8685d98f213ce69cc0a906b3acb7385cbd128a82c93af"
+    },
+    {
+      "file": "com.julyx10.lap.yml",
+      "minApp": "0.19.0",
+      "sha": "2841aa84388c9151fe00d22318970471dc66300a6d5b00dfa0e7fb59fea67da0"
+    },
+    {
+      "file": "com.jumpcloud.pwm.desktop.live.yml",
+      "minApp": "0.9.0",
+      "sha": "15b7aecdfd118c92e10dc2f14a8142735f92c5442f8e615afe717e795b6c90cd"
+    },
+    {
+      "file": "com.kangfenmao.CherryStudio.yml",
+      "minApp": "0.19.0",
+      "sha": "2ec32a6b59499fe4c12faae4dd51b477870a2dcd6df1d5291c7cade7a60e06be"
+    },
+    {
+      "file": "com.keycombiner.app.yml",
+      "minApp": "0.0.0",
+      "sha": "a14c82ef6fc6e72abecc2727491e7e4fc88b05b8164119bd4be859fb371bcfbe"
+    },
+    {
+      "file": "com.kkterm.app.yml",
+      "minApp": "0.19.0",
+      "sha": "048ab9e337587efbd27e2223ac6bb6807680e946e5ee4b69469f8e7b95889dfc"
+    },
+    {
       "file": "com.kruszoneq.macUSB.yml",
       "minApp": "0.19.0",
       "sha": "688b9fd8af0bddb49ffef03c905b97f2ca42cab110e849268fdfd57b037d6af8"
+    },
+    {
+      "file": "com.kubeterm.yml",
+      "minApp": "0.19.0",
+      "sha": "7ec532363d99e11f86c114fe0563be85b0e9705332f12a2bef064c5c80dd8638"
+    },
+    {
+      "file": "com.kuingsmile.piclist.yml",
+      "minApp": "0.9.0",
+      "sha": "06863e3446cd6f9a4c6c7ec0446a881e4ff5fb0ca729b6492d86662abea5de44"
+    },
+    {
+      "file": "com.kyokan.BobRelease.yml",
+      "minApp": "0.19.0",
+      "sha": "d22330802d1c3b8d7a5ddf8cc6ebac3a6a1495f7f02bc617770f02f23ae3badb"
     },
     {
       "file": "com.lab421.forel.yml",
@@ -257,9 +1377,59 @@
       "sha": "961a448a9dbdfd5dc47d42c7aee7651b02ac58a782cc868c7f4c90ef457b076f"
     },
     {
+      "file": "com.langdock.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "45af483e3723a5754554a42fcbcf31edafaf742e2a487f1eda8bd18aa41052ca"
+    },
+    {
+      "file": "com.leapp.app.yml",
+      "minApp": "0.9.0",
+      "sha": "0b91daeb7c36794c224eb8c0f6dda127f64ebdbb3ad98c0c2247dbf2a2265e26"
+    },
+    {
+      "file": "com.ledger.live.yml",
+      "minApp": "0.0.0",
+      "sha": "1acfa6e2929de914b54b08b653efa6bece540f6c193f589688bd6b7f7447d1a2"
+    },
+    {
+      "file": "com.lightricks.ltx-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "cdf8b0e94c579d83667924976e9231ee7e884417808e6fbbdeb12ced6515bf16"
+    },
+    {
+      "file": "com.logseq.logseq-og.yml",
+      "minApp": "0.19.0",
+      "sha": "c84fd021091d90077531a400fbfb13c050ccda8f7354b1ae0529151f9d4d3f59"
+    },
+    {
+      "file": "com.logseq.logseq.yml",
+      "minApp": "0.19.0",
+      "sha": "18f55ce562abe3b713185247501e93293d4ec57473aace15047eb707663cdc8d"
+    },
+    {
+      "file": "com.loki-project.messenger-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "d9dc89a5d97d0c3531a1e34252bb11d3e04fc2afe090632191eb1532186b8444"
+    },
+    {
+      "file": "com.lollipopkit.toolbox.yml",
+      "minApp": "0.19.0",
+      "sha": "bf11747a2c2ab4573297970011d5e89c97356272c6790fbdcc56e5a2650d78b6"
+    },
+    {
       "file": "com.loom.desktop.yml",
       "minApp": "0.0.0",
       "sha": "fdb1a1851f63f61d0f30804e20b36eff012d17de32c6ef92d951ccf30be16fbf"
+    },
+    {
+      "file": "com.lutzroeder.netron.yml",
+      "minApp": "0.0.0",
+      "sha": "04356ea3e1721655b92b6e42c87af176f2139be9e0e69b48ca2a8734055bfe7b"
+    },
+    {
+      "file": "com.macinchem.iBabel.yml",
+      "minApp": "0.9.0",
+      "sha": "d8ec125f956cb6b1165f5b3830a8a584b33e06be963790a93f374dcc09b17826"
     },
     {
       "file": "com.macitbetter.betterzip.yml",
@@ -267,14 +1437,59 @@
       "sha": "39b89fcdf8ea6e4faed5923a91603ba7d303d9ed56c37fb2e595d476f8a2af33"
     },
     {
+      "file": "com.maestro.app.yml",
+      "minApp": "0.0.0",
+      "sha": "0bd27f5a71f1f76cd2187888e1f36c18fc31a9d7ab3a0bc07b4b7c919dcf04b4"
+    },
+    {
+      "file": "com.mailxapp.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "a2f88c6efb58d04bffd0e3801f9da0c14fc37f07e4c6be9afa72e3085eec0565"
+    },
+    {
+      "file": "com.markeron.app.yml",
+      "minApp": "0.9.0",
+      "sha": "9c79d646443421fb900a6b7ef09e3c3abfe1fd31f542df93723271ff8602bf11"
+    },
+    {
+      "file": "com.maxgoedjen.Secretive.Host.yml",
+      "minApp": "0.19.0",
+      "sha": "ab71b900a0dfaa52417ac495766341334ef2389da700d03d56ca4b706744e545"
+    },
+    {
+      "file": "com.meetfranz.franz.yml",
+      "minApp": "0.19.0",
+      "sha": "e46b2a3d5c0b3ad111e5b77da2952c92c702d71438cd205043fc3967cb257bf4"
+    },
+    {
+      "file": "com.meetily.ai.yml",
+      "minApp": "0.9.0",
+      "sha": "6aeaa0b67fb74b9c7ce7c403ee8a4b90c06186eb74e7749a1cf1d21d87e24751"
+    },
+    {
       "file": "com.mersive.solstice.client.yml",
       "minApp": "0.0.0",
       "sha": "affdd6c309724832b960151e6091ef73e19572de727c1389bf68cfbde19cdbfd"
     },
     {
+      "file": "com.meshaon.devtoolsapp.yml",
+      "minApp": "0.19.0",
+      "sha": "f59d1a44aab0e59be96ae316dfe067c9857c70dfad2f340026d570bc19b05152"
+    },
+    {
       "file": "com.microsoft.Excel.yml",
       "minApp": "0.9.0",
       "sha": "f2b54f69e84ff514dbfbd55c147a380557ba58a4f17657c395ffd427981e481b"
+    },
+    {
+      "file": "com.microsoft.Headlamp.yml",
+      "minApp": "0.19.0",
+      "sha": "d27be52ffc407865b1185450680a0f4de8e03b0cf0de8415504b637d2bf0c8d9"
+    },
+    {
+      "file": "com.microsoft.OneDrive.yml",
+      "minApp": "0.0.0",
+      "sha": "5674660322c9149bbd628e4e9af3232eb8bbff2e92e6fad301208e63b4768ecb"
     },
     {
       "file": "com.microsoft.Outlook.yml",
@@ -287,6 +1502,11 @@
       "sha": "8ef3647206cc10d4c97087403a49834bd519b6d21e875728f5281ba5e2fa75bb"
     },
     {
+      "file": "com.microsoft.StorageExplorer.yml",
+      "minApp": "0.19.0",
+      "sha": "f219d0fb6fa943918ad7ada302b77f395eee4fb4f7a504ddf68e5fa96bf194e7"
+    },
+    {
       "file": "com.microsoft.VSCode.yml",
       "minApp": "0.0.0",
       "sha": "d6b468b61392f39fa3a8e4381eeb08357746b0c73250ab81de716fc66d763fe0"
@@ -297,9 +1517,34 @@
       "sha": "7cd5e7cbf7e7361072247e6864ca6ce7de0ea26f9f33678fab293754c1e7c811"
     },
     {
+      "file": "com.microsoft.edgemac.yml",
+      "minApp": "0.9.0",
+      "sha": "cf32628394c5efad2875f2991f4bacf0db70bd92a947fb63111485a18ccdf9fd"
+    },
+    {
       "file": "com.microsoft.onenote.mac.yml",
       "minApp": "0.9.0",
       "sha": "7fac5518b60f63f382c8af3d004a468f46fe84d88cbf6272c7c731dfba1d0c61"
+    },
+    {
+      "file": "com.mikekreeki.tasks.yml",
+      "minApp": "0.0.0",
+      "sha": "35368e9c87842e3952d4811bc17ed73fdf1266929ddb18ebb402d6d60833ed3f"
+    },
+    {
+      "file": "com.milanote.app.yml",
+      "minApp": "0.0.0",
+      "sha": "50d1563a77377c7b601cc5fac93160d894c32f67de5ea6ca13b906713cd793c5"
+    },
+    {
+      "file": "com.mirror-browser.yml",
+      "minApp": "0.0.0",
+      "sha": "4ebbe4d9557f07c777df0583f6df30ec04c42dd749704653f2837c1b8cdd83c4"
+    },
+    {
+      "file": "com.missiveapp.osx.yml",
+      "minApp": "0.9.0",
+      "sha": "8108669634e14f3b91a36d35ce81e9b1a3d8f37a57612866990a54e3ad0ce905"
     },
     {
       "file": "com.mitchellh.ghostty.yml",
@@ -307,9 +1552,49 @@
       "sha": "bbf173dedd3d451986f7da90a9d3ebb03ecb8e628ab7720f8d79efdaba80ce7f"
     },
     {
+      "file": "com.mockoon.app.yml",
+      "minApp": "0.0.0",
+      "sha": "7646751e4932f433dbcfab7c72f2a3da3ad7bea2f79104b07851e57c1a528f9d"
+    },
+    {
+      "file": "com.molunerfinn.picgo.yml",
+      "minApp": "0.0.0",
+      "sha": "1a06f6ed7d8cc5718de8731508f185b7c0c96d14741e6518fad2fdc8b1a1ec7c"
+    },
+    {
+      "file": "com.mongodb.compass.yml",
+      "minApp": "0.9.0",
+      "sha": "6a1a447c76b7d98285e1f754f0e0b05efb6abc85e4773e30d7f892a0079ae9a3"
+    },
+    {
+      "file": "com.motionik.screenrecorder.yml",
+      "minApp": "0.0.0",
+      "sha": "e592e5ffb87faf0039545d07c870f36f53811a5b5b419ee49021becaf54c3959"
+    },
+    {
+      "file": "com.msteedman.mochi.yml",
+      "minApp": "0.0.0",
+      "sha": "2d9213012c98b8c741931dc29dd45ea6a99002def260cdc79fc94feed0ab7d5a"
+    },
+    {
       "file": "com.naps2.desktop.yml",
       "minApp": "0.19.0",
       "sha": "7e2e8cb219647f83b06c761f5e0e9390fe6df9b6f630500b314851709cacde48"
+    },
+    {
+      "file": "com.navigraph.charts.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "d8663da67b95fca8aa8808ac25d4bc7d29c305e5615522c862a775c1089dba86"
+    },
+    {
+      "file": "com.nebula.clashmi.yml",
+      "minApp": "0.9.0",
+      "sha": "e3fd82c8532749663b1e6fb12ce2fdee672fef224150ed49a1b12f699ec9f840"
+    },
+    {
+      "file": "com.nethesis.nethlink.app.yml",
+      "minApp": "0.19.0",
+      "sha": "8c8a069255d1ea4282aa55a7f9b613c89fa536c41f5dfa4582148ea4771d45de"
     },
     {
       "file": "com.nextcloud.desktopclient.yml",
@@ -320,6 +1605,46 @@
       "file": "com.nextcloud.talk.mac.yml",
       "minApp": "0.0.0",
       "sha": "9df787514bdc1b7c19cbca7a2404a6ddbe7747d346c8f12664ae98d6281dde89"
+    },
+    {
+      "file": "com.nimbalyst.electron.yml",
+      "minApp": "0.0.0",
+      "sha": "ae6f0566ce7b8844f534b789190458f61d71887998a861d2c999e58a2d3c90a9"
+    },
+    {
+      "file": "com.nodeterm.app.yml",
+      "minApp": "0.0.0",
+      "sha": "cc5888a1b0d0a67426ebaffe30656a3c4b84e774ec676be319dad7db1f149a41"
+    },
+    {
+      "file": "com.nordicsemi.nrfconnect.yml",
+      "minApp": "0.0.0",
+      "sha": "80b911c69b1878bec2b2b24474fb195e300c1e89f9d2370d913304c753d09501"
+    },
+    {
+      "file": "com.nordsec.nordpass.yml",
+      "minApp": "0.9.0",
+      "sha": "fafffb1177db46992ae0c7c6c730c5165617370535e57b7dfd1ccf5b5a0f2037"
+    },
+    {
+      "file": "com.nousresearch.hermes-bundled.yml",
+      "minApp": "0.9.0",
+      "sha": "8a9a07e94168a04c60e44c76ad76f0d34508963fa12aea263c44f97e2a600666"
+    },
+    {
+      "file": "com.nuclino.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "5893866699e4da11fcd47fcd2b152908a796722aeb4ad9ffe6a8e70fc2c4bb3e"
+    },
+    {
+      "file": "com.numara.app.yml",
+      "minApp": "0.0.0",
+      "sha": "987cae2e7b0511abe7be8802400e975a530496d5bd285a694edb5cf48e3acdaf"
+    },
+    {
+      "file": "com.nvidia.nvpair.yml",
+      "minApp": "0.19.0",
+      "sha": "f070b92f44c41a362e8f927da6fae0482b752a8ab27f360875d9681601e6e307"
     },
     {
       "file": "com.objective-see.DHS.yml",
@@ -342,9 +1667,69 @@
       "sha": "d10a1c12cc3a365fa43b21df61fc6f26fa5d8f33f8ca595e8a397e12e97f0130"
     },
     {
+      "file": "com.oculus.odh.yml",
+      "minApp": "0.9.0",
+      "sha": "a8a49c556349b0d2927198cfa241243b3cb6ae04ea6357e0b823ec3e27bc19fa"
+    },
+    {
+      "file": "com.oleafly.app.yml",
+      "minApp": "0.19.0",
+      "sha": "807436ca28ee370158daf044b2abf127119d48beebd75eac39c209ea37e5d234"
+    },
+    {
       "file": "com.openai.codex.yml",
       "minApp": "0.0.0",
       "sha": "668eb0cab0fc259471afab99f5749766e3b90ec0be550564281f9f7f460125f6"
+    },
+    {
+      "file": "com.openframe.console.yml",
+      "minApp": "0.19.0",
+      "sha": "8991ad0d1d91cf28f3b8dc3c34f87472f3e69ce955464b075501ddc76ae6a8fb"
+    },
+    {
+      "file": "com.openhuman.app.yml",
+      "minApp": "0.19.0",
+      "sha": "4cbe0897df51c18283aaa738e1ad66e585e2180241834742e02c925b757f0a7b"
+    },
+    {
+      "file": "com.openselena.libreget.yml",
+      "minApp": "0.9.0",
+      "sha": "96c54b6ee1964c9777f3924c876df68f00f020a557ed2b4fc8b2f9811c9b3a6f"
+    },
+    {
+      "file": "com.opentypeless.app.yml",
+      "minApp": "0.9.0",
+      "sha": "1d8f2869fbf5d5e2dc446459747614843fa31c74c9f981cc00234a6f3394170e"
+    },
+    {
+      "file": "com.openwebui.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "538a426dc4a258ed3b28be643dbdabe0356df7b3c808571c8765da3ff697b6df"
+    },
+    {
+      "file": "com.openwiki.app.yml",
+      "minApp": "0.9.0",
+      "sha": "f7018871d374d7d2dbf1c7b33f8d707f94a14da4ccc26877b001f0b817a3aafb"
+    },
+    {
+      "file": "com.openworker.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "e687add41651e9266d648d47db445cc8a1bb46717fc85af1efaf4be45c88ae80"
+    },
+    {
+      "file": "com.orcaslicer.OrcaSlicer.yml",
+      "minApp": "0.19.0",
+      "sha": "c23d4ce62e0176661332b46ea91c4148fa9977e843e6cc60d1f9dbf49e173c9f"
+    },
+    {
+      "file": "com.ovice.desktop.prod.yml",
+      "minApp": "0.0.0",
+      "sha": "a8fec18ca2f6cc0a5a6be8a747c5be15291d9be481f1bc062a2337e9764ccced"
+    },
+    {
+      "file": "com.oxideterm.app.yml",
+      "minApp": "0.19.0",
+      "sha": "54a58fcf9f2cc09725a0015a747441697967a827c918390aade3bbe390264f98"
     },
     {
       "file": "com.p5sys.jump.connect.yml",
@@ -352,9 +1737,39 @@
       "sha": "e0af473b097c562a13c8d8ca18fc0ea4337faa7e6291bbd129a41f9e930d503d"
     },
     {
+      "file": "com.pais.handy.yml",
+      "minApp": "0.19.0",
+      "sha": "be0545f2dfa1a910260b83ec625f57dd8b5c438789dcd1f1779c34fef68b9f7a"
+    },
+    {
+      "file": "com.paperpile.paperpile.yml",
+      "minApp": "0.9.0",
+      "sha": "2dfbb7b63fd69611500ad11232f7ccdd78337b1bea0aab8203dd71ac9416b1da"
+    },
+    {
+      "file": "com.parallel-code.app.yml",
+      "minApp": "0.0.0",
+      "sha": "adaa905f59c4ee6665031d2e7eddcbd146faf0c4b973215d742eff9612f8df11"
+    },
+    {
+      "file": "com.paulthetall.portingkit.yml",
+      "minApp": "0.19.0",
+      "sha": "8eb79372fc76cdbe7d3165ac7a7fd5d5f9395e22c07dff5e30b2add2182f963d"
+    },
+    {
       "file": "com.pecb.exams.yml",
       "minApp": "0.0.0",
       "sha": "27c7ece4c6d4fc0c0a7696bec2914087a4243ae5fbfe2783fad38610a977c1b7"
+    },
+    {
+      "file": "com.pfn.plamo-translation.yml",
+      "minApp": "0.9.0",
+      "sha": "35a02cbbdbd098fc58dfdad747eeb5c36e20fc5e88b8a77788c2efe4993eb32f"
+    },
+    {
+      "file": "com.picsart.apps.aiplayground.yml",
+      "minApp": "0.0.0",
+      "sha": "b250926747ea79b577b61d03e4a3ea846ae3a72694725a9c175527a4914904a7"
     },
     {
       "file": "com.pilotmoon.scroll-reverser.yml",
@@ -362,9 +1777,49 @@
       "sha": "e7ad3c5abefce978ead9bcba28b0407cab38083990c9395f24f5aaed51dd11d0"
     },
     {
+      "file": "com.plexapp.plexmediaserver.yml",
+      "minApp": "0.9.0",
+      "sha": "26f13a6afab8fe19196c0bae5657faf425f435a77445e73abecd84bba3fd2b17"
+    },
+    {
+      "file": "com.postmanlabs.mac.yml",
+      "minApp": "0.0.0",
+      "sha": "675f80182d19fe8e62d4c2aa7b2c323ec987293c56124fc0f1cfdafb5caaa747"
+    },
+    {
+      "file": "com.prithviweb.treemap.yml",
+      "minApp": "0.9.0",
+      "sha": "c7aa275657490f3d08474c858d26adf4d783a080181f33052e3540e1831d927a"
+    },
+    {
       "file": "com.protonmail.bridge.yml",
       "minApp": "0.19.0",
       "sha": "06bb906496363fb11cc1cbaef28288aae45954e638df1dca871297a702afe23f"
+    },
+    {
+      "file": "com.puremac.app.yml",
+      "minApp": "0.19.0",
+      "sha": "ffab787370e880a5331966b510c7e3ac17b5b6c0f76dcdfa055956b579a8712a"
+    },
+    {
+      "file": "com.qiditech.qidi-studio.yml",
+      "minApp": "0.19.0",
+      "sha": "db28d0bf31f9bd6236b5978119f66d5dd64f87e71c093c8afcd74bc6e7fbc62e"
+    },
+    {
+      "file": "com.qoder.app.yml",
+      "minApp": "0.0.0",
+      "sha": "512556acab96b11708c15619645b7a46a57a2b7f01b1f07fdeea138faba0bfe8"
+    },
+    {
+      "file": "com.qodercn.app.yml",
+      "minApp": "0.0.0",
+      "sha": "6bb934d6ebeededb54e7e6dae55bdf9bf7db229083078bb203e550fba4f687df"
+    },
+    {
+      "file": "com.rambox.yml",
+      "minApp": "0.0.0",
+      "sha": "2bb34e6840a4e379012af2cb08b274edec58d7404a06d88d737ca34a66938c8e"
     },
     {
       "file": "com.raspberrypi.rpi-imager.yml",
@@ -372,9 +1827,39 @@
       "sha": "4a0372fa52545f48ddf95432f4777234fe1732e288c8c03584915a8464454e3b"
     },
     {
+      "file": "com.reactotron.app.yml",
+      "minApp": "0.19.0",
+      "sha": "58f033dae114c917ddaefdd909c17df7a73dca0bf5756d82db2987818cd82892"
+    },
+    {
       "file": "com.readdle.PDFExpert-Mac.yml",
       "minApp": "0.0.0",
       "sha": "31182d68d7c424a799aaa0a70edf9f66cfffd4a5b2f112856e8712005af9dd03"
+    },
+    {
+      "file": "com.realbyteapps.moneymanagerpc.yml",
+      "minApp": "0.0.0",
+      "sha": "bccc53704d3bf81c3804d685955be4861dda069dbcd1ab6b0a138bd2a329832c"
+    },
+    {
+      "file": "com.renameclick.app.yml",
+      "minApp": "0.19.0",
+      "sha": "f26c14be4912177ed6f8c13c63b311b36d2a77631d28fbc691d6d57694826f2d"
+    },
+    {
+      "file": "com.reqable.macosx.yml",
+      "minApp": "0.19.0",
+      "sha": "5a7613e51a4550df85197fdce650f9e1484caedc0d85a03989b2411b9306d84b"
+    },
+    {
+      "file": "com.ridi.books.yml",
+      "minApp": "0.9.0",
+      "sha": "96050617bfb73d5364563861bd3741c62b73f60d9e9972713d86ec9e5e96f0f9"
+    },
+    {
+      "file": "com.roam-research.desktop-app.yml",
+      "minApp": "0.9.0",
+      "sha": "091271dc91ba8d2a7d7f7e95f285f15897b28b309ee32cf20668d15328c0739a"
     },
     {
       "file": "com.rogueamoeba.soundsource.yml",
@@ -382,14 +1867,49 @@
       "sha": "1c63cca6160620891accf841d60bfc4cdf6973179b7eee7a818b6d2145bb34d3"
     },
     {
+      "file": "com.rokartur.rscode.yml",
+      "minApp": "0.19.0",
+      "sha": "16be783cd46536051c013f3638426a2d7cb46f6745c7909c4e6365fe3d079288"
+    },
+    {
+      "file": "com.roldanjr.pomatez.yml",
+      "minApp": "0.0.0",
+      "sha": "8aab0f0b8586fa894b8d34c230904dc90c71972f9c86e6e5bae6db42f4d9b53a"
+    },
+    {
+      "file": "com.rotki.app.yml",
+      "minApp": "0.0.0",
+      "sha": "c36bc16d790ac66712f2f3530af7fd09cf671ce40ba3dc9497984701123976d5"
+    },
+    {
+      "file": "com.rowboat.app.yml",
+      "minApp": "0.19.0",
+      "sha": "f653a8fb279e2cce4831bd08f7b1024f2b9639bbb6888ca60361c5b5f933bd70"
+    },
+    {
+      "file": "com.rrd.ideashell.global.yml",
+      "minApp": "0.0.0",
+      "sha": "42d1d2cae6a10422b4d96db197e91583a727d895c3770599e474a51c507b1b11"
+    },
+    {
       "file": "com.runningwithcrayons.Alfred.yml",
       "minApp": "0.9.0",
       "sha": "e2cca6bb51369b3022f04b8bfc893796576c2f2926fe8a8c0711b50d246d197a"
     },
     {
+      "file": "com.s1dashu.quietmd.yml",
+      "minApp": "0.19.0",
+      "sha": "4c2bdb00cee2a13ee3ce5647689e192915386823aa61f2d86f4f6768a38a636d"
+    },
+    {
       "file": "com.sageframe.m4bmaker.yml",
       "minApp": "0.19.0",
       "sha": "25474821dec26870fd1ca87ce0376c990be3bc83022e814de164995f2763ae7c"
+    },
+    {
+      "file": "com.satyrn.app.yml",
+      "minApp": "0.0.0",
+      "sha": "7f93013c9466864b53c110bae376875a11ca912a15a28f3b5e92a3eb73ae53e8"
     },
     {
       "file": "com.sb.KokoroTTS.yml",
@@ -402,9 +1922,79 @@
       "sha": "9797796479c4470c8bb461d786b9bd5b1faef470b7be14242c406a994b5b0339"
     },
     {
+      "file": "com.semireg.LabelLIVE.yml",
+      "minApp": "0.9.0",
+      "sha": "0437d1aa4f6d0305138e3c6a132ad95c1e607158f57953d005ccaa7021206fa0"
+    },
+    {
+      "file": "com.shellrs.ShellRS.yml",
+      "minApp": "0.19.0",
+      "sha": "a188e9bd77cb0b23520d77169aeb65c4a43687fbd426d8c239491ab01e9b33bf"
+    },
+    {
+      "file": "com.shimo.desktop.main.yml",
+      "minApp": "0.9.0",
+      "sha": "5ccd07a6aea5a1ce349cbb2eaf9db07ab8f7f915db02cc17e2b2404b89908a46"
+    },
+    {
+      "file": "com.sidequestvr.app.yml",
+      "minApp": "0.0.0",
+      "sha": "9216b5556ee87d0f93bba42ce99bad763b4d06406b02aa457ead42d4d1d2f01e"
+    },
+    {
+      "file": "com.sipgate.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "d2083bdd7d619b2c0d5b812c5ad1b413da591b3c2dfc9124c439f1abcf938c2e"
+    },
+    {
+      "file": "com.slashy.email.yml",
+      "minApp": "0.0.0",
+      "sha": "7865808f188510698eed6657ff522c07a167ea26d9ba78e8783208e9b06c5d2c"
+    },
+    {
+      "file": "com.slidepad.slidepad.yml",
+      "minApp": "0.0.0",
+      "sha": "3faba54dd7a95506942055bfbb75737987e94640e40c8886d9edbb20bc1bb792"
+    },
+    {
+      "file": "com.slite.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "337657e62acaa077f25555c204dadd5fb9a4c5a6e3f40447e14f021d80f5d6ef"
+    },
+    {
+      "file": "com.smoothcsv.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "a86338b7a0fa74bf5b91b66d99cc2e86d49b40aab73c9939b28fac877e08dd85"
+    },
+    {
+      "file": "com.snapmaker.luban.yml",
+      "minApp": "0.0.0",
+      "sha": "ca0c0cd11f6932be28a8ab2af851e2b14e5574e6a73326054d443d11e411f1dd"
+    },
+    {
+      "file": "com.snapmaker.snapmaker-orca.yml",
+      "minApp": "0.19.0",
+      "sha": "9b7257755ba2b4fccef7f22aef9e28dabfd13b7567c0ff3c2733ada43a6fb264"
+    },
+    {
       "file": "com.srikanthnani.pluely.yml",
       "minApp": "0.0.0",
       "sha": "91535d859201d7a11e5f1bb20e623ca40c43cdfd19340afd41706a163b9cd4f3"
+    },
+    {
+      "file": "com.stashpad.app.yml",
+      "minApp": "0.0.0",
+      "sha": "5c8bd7560a1a3ae41d8ea756216b3f8257d78da792c9233f096d31e19c388080"
+    },
+    {
+      "file": "com.streamlabs.slobs.yml",
+      "minApp": "0.9.0",
+      "sha": "d3dc9603a2df4c029f1ff035422b65f67fb7876ddc2b7a95fc78648bf09a515d"
+    },
+    {
+      "file": "com.sublimemerge.yml",
+      "minApp": "0.0.0",
+      "sha": "fa23c49f9bccae87d2097a55cd18db12bcf5c1530c8d91b0b87a89342c61a849"
     },
     {
       "file": "com.sublimetext.4.yml",
@@ -412,14 +2002,94 @@
       "sha": "0f50fb5cd2f6330e81307678e4d838ac425e268d24a860dddc2afd104b124472"
     },
     {
+      "file": "com.supaterm.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "aba37c957be0622e5124ec8a31cf448796d835423bc2832935a69533410abf50"
+    },
+    {
+      "file": "com.super-productivity.app.yml",
+      "minApp": "0.0.0",
+      "sha": "0e314d636daf11cb37b38ad2aaef679c632690a90bef41fbd4ccc68280471f68"
+    },
+    {
+      "file": "com.superhuman.CodaApp.Desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "39b58d0e6d3bd024f3c5467feb74c6c2c703363c47193027a60250486f995c9c"
+    },
+    {
+      "file": "com.superhuman.electron.yml",
+      "minApp": "0.0.0",
+      "sha": "0399686ce620439885e1cae22d222a483580d3dda0bc3893fcdec50b2e026426"
+    },
+    {
+      "file": "com.superset.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "9c3325149e26a3ddd39463eb5e7ba01df706ecc1173d75db0fd2ed00f3496a31"
+    },
+    {
       "file": "com.t3tools.t3code.yml",
       "minApp": "0.0.0",
       "sha": "88b2262fdca2479aba3f6b2cd27cdec31d8c8378308fbbb571ce4ff3bd80713d"
     },
     {
+      "file": "com.taperlabs.shadow.yml",
+      "minApp": "0.9.0",
+      "sha": "b999cbe81f83c367b08ee5f59d7f38d0c746761a51e8707adc4cdbc482f412b4"
+    },
+    {
+      "file": "com.tappytaps.geotagphotosdesktop.yml",
+      "minApp": "0.0.0",
+      "sha": "f39a0d482fe86b6e8d948e23b7e6da90ca62b1a21eda9643abd7b91bb1b7bf74"
+    },
+    {
+      "file": "com.tauritavern.client.yml",
+      "minApp": "0.19.0",
+      "sha": "2f5f05053572d07375ef1a563683ffc8037fd402a4cfc4028ca74bb1cd95c068"
+    },
+    {
+      "file": "com.tdesktop.Telegram.yml",
+      "minApp": "0.9.0",
+      "sha": "68c24a10c081989918b77581adffe02a134297fe33af929c12896bbf7f91b0aa"
+    },
+    {
       "file": "com.teamviewer.TeamViewer.yml",
       "minApp": "0.0.0",
       "sha": "113592412f2367b13073da9304aae443c4fbd5bb73d8fbcccf0aa970cf886d85"
+    },
+    {
+      "file": "com.tencent.macNet.yml",
+      "minApp": "0.9.0",
+      "sha": "cb8e95398cc7bb3575419e29a80b22cadf281d341f55763eb01e8b43593cb825"
+    },
+    {
+      "file": "com.termius-dmg.mac.yml",
+      "minApp": "0.9.0",
+      "sha": "2e8b03881d38f8edf74844c14cf64cf0814afc9f235b1799bccf579b163fcf79"
+    },
+    {
+      "file": "com.texpile.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "26d6e4c1feeda669edb49d98e54c5cf7a6ec8c2c29c20b02e9cce4a81cd3478f"
+    },
+    {
+      "file": "com.thepandemoniuminstitute.botc-app.yml",
+      "minApp": "0.19.0",
+      "sha": "b8cee0e963ff79acafa3840a1c9e4e93d215beada0804078be69fdc1872d66ab"
+    },
+    {
+      "file": "com.thingm.blink1control2.yml",
+      "minApp": "0.19.0",
+      "sha": "c6cd9293e473054b1baa00435d2d859274aa3e55598fa9818ea69583f849fc6c"
+    },
+    {
+      "file": "com.tidal.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "99b982feb895322beddb7a785aee180553a83aa2f86671348ab34101627e47a7"
+    },
+    {
+      "file": "com.tikz.editor.yml",
+      "minApp": "0.19.0",
+      "sha": "ae197874d3d08b6f35fc1ace904aa2d5ef90e7005c80c9733d4f397e99a58378"
     },
     {
       "file": "com.tinycast.app.yml",
@@ -437,9 +2107,99 @@
       "sha": "4d23fb854abd4a10ea3e484bb1608158e296d97fbd0235a1f0edf10d9c9ba6a9"
     },
     {
+      "file": "com.tldraw.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "65bec8b4efd8b8e5f6f6521ebf3f7f99b8079cda575bd98cf866bdec07c79b7e"
+    },
+    {
       "file": "com.tmog.taskmanager.yml",
       "minApp": "0.0.0",
       "sha": "35e30201a0ae9c2ea93e96050bcfb58b873e69c85dad1982083192b30cb215cf"
+    },
+    {
+      "file": "com.tobysuggate.gitfiend.yml",
+      "minApp": "0.19.0",
+      "sha": "6fa6178b682970a990643cd3a60b60f485c065210ffbe5abca3b480d9fd7c990"
+    },
+    {
+      "file": "com.todesktop.201210b49whoa4k.yml",
+      "minApp": "0.9.0",
+      "sha": "b7484603fc15ba00abf015eb38d53c65af27d3079153f09451c837326dd90c2d"
+    },
+    {
+      "file": "com.todesktop.210203cqcj00tw1.yml",
+      "minApp": "0.9.0",
+      "sha": "d541702ca2502f0f1e4ac5ec76d2823fd282441bd4d4178babe9a57261290c78"
+    },
+    {
+      "file": "com.todesktop.210610elr9v3cm6.yml",
+      "minApp": "0.9.0",
+      "sha": "93a9c7d93e10a257f5108b3010f1831d61acc36fd7287a94ec75e4b1e42746c2"
+    },
+    {
+      "file": "com.todesktop.220930m1ahpjvoh.yml",
+      "minApp": "0.0.0",
+      "sha": "1557dc2befbd371ae86354b2179800a3056c6d11fcdde8bb199501994ae60eb9"
+    },
+    {
+      "file": "com.todesktop.230313mzl4w4u92.yml",
+      "minApp": "0.0.0",
+      "sha": "59e723744a22b32bc42eba7074118725618ce99cc6551cc4f130e34ce6d0ec6d"
+    },
+    {
+      "file": "com.todesktop.2304250k2av6yux.yml",
+      "minApp": "0.9.0",
+      "sha": "cc274c73a7e675940a08c117e54fc906e852b0ede95fad042026d1a020367cd2"
+    },
+    {
+      "file": "com.todesktop.240506tnendbebc.yml",
+      "minApp": "0.0.0",
+      "sha": "46a1df361e43f6ae6d7daf826b260c2087eea96ed3ee016947c5f9ee21d0389e"
+    },
+    {
+      "file": "com.todesktop.2405288gp0ar3qc.yml",
+      "minApp": "0.9.0",
+      "sha": "e26b580a8de906d864bee03ebf108f583ca0173f28d3918a58883cb81c6351e0"
+    },
+    {
+      "file": "com.todesktop.241012ess7yxs0e.yml",
+      "minApp": "0.9.0",
+      "sha": "dd375a3f2ba840318d0e2bdf431f8eabee32c184c2b902974a131dbadbb16781"
+    },
+    {
+      "file": "com.todesktop.2601167vjw8xe.yml",
+      "minApp": "0.9.0",
+      "sha": "a4460a65d016129db8d4b71a872bee257036007564bb205b44875a20d7767905"
+    },
+    {
+      "file": "com.todoist.mac.Todoist.yml",
+      "minApp": "0.0.0",
+      "sha": "c5e12a329b5dcee0d76a06f832b09dc56122e6ee8ed663b7fe5570e1aecb5fd0"
+    },
+    {
+      "file": "com.todotxt.sleek.yml",
+      "minApp": "0.0.0",
+      "sha": "a0075d717095fbdfd099ac4649c231c584f53d8356eedd0bc7372a5fceeac37e"
+    },
+    {
+      "file": "com.tomjwatson.breaktimer.yml",
+      "minApp": "0.0.0",
+      "sha": "358b5907e0995c08bb1e05fc2d068a4830c7afa051d6493ab7444960883ea665"
+    },
+    {
+      "file": "com.tony.znote.yml",
+      "minApp": "0.0.0",
+      "sha": "32576e4717a58885548b257a5b8de20d2d832c188c3b7ed233436118b9449729"
+    },
+    {
+      "file": "com.tradingview.tradingviewapp.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "5a43bf410862b402d015c0498250a4abff7ee1555dd616088c009ecb3496f29b"
+    },
+    {
+      "file": "com.treasy.hovrly.yml",
+      "minApp": "0.0.0",
+      "sha": "58f0c8ede7c502d5d41bdd198c20a3256312a597b238ac8466902fb4391be7d4"
     },
     {
       "file": "com.trueclose.app.yml",
@@ -450,6 +2210,16 @@
       "file": "com.trycua.driver.yml",
       "minApp": "0.0.0",
       "sha": "ff1f5ab582ab80d82044ab27b135fdaf7e0e68aa63785aa7040001199c4b8b1b"
+    },
+    {
+      "file": "com.tunein.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "5028ab55e48d39ceac7341a2adb1410bb6174f9a856bef41a979cf0a3a4150a4"
+    },
+    {
+      "file": "com.unity3d.unityhub.yml",
+      "minApp": "0.0.0",
+      "sha": "d3a7e6ea32041c4a55cece73f6b06a2e2473231952f6c0c30c097559bb1c9dd5"
     },
     {
       "file": "com.updater.app.yml",
@@ -467,9 +2237,39 @@
       "sha": "afdeefe6edafe42a3a9fb50de849428c7d64ab775b3e9f3ebab3ac959bf992ca"
     },
     {
+      "file": "com.valkey.admin.yml",
+      "minApp": "0.19.0",
+      "sha": "820f5df2e8ce79173fc305fc25d0a8996b659bbe5e93ce39f2ac5adea573b9e7"
+    },
+    {
+      "file": "com.vcg.meshlab.yml",
+      "minApp": "0.19.0",
+      "sha": "e3b2a2fc73aaf4ce0063617c40670fc7bbd064cb8ee9133c5b4cda8e959ef0f7"
+    },
+    {
+      "file": "com.vk.calls.native.1.yml",
+      "minApp": "0.0.0",
+      "sha": "9463fa773b5d688f7244f5fa34620877a679f8a0f42c7cca4b3bfd7c74a65b50"
+    },
+    {
+      "file": "com.vk.medesktop.yml",
+      "minApp": "0.9.0",
+      "sha": "ae770a2352cb16ba99ab019e0a0d4f325c882bc940e1075db9e91da9ba893382"
+    },
+    {
+      "file": "com.void.yml",
+      "minApp": "0.19.0",
+      "sha": "3318af5cc845f4f0f55f35cc71c48789d668dbe340ec93b215a4a5b94e4989ad"
+    },
+    {
       "file": "com.vorssaint.utils.yml",
       "minApp": "0.0.0",
       "sha": "c9375c3341a9096f4860da9663741eb2ecb5fb2e5f1268302669b0ba2da16e96"
+    },
+    {
+      "file": "com.voyagerx.vrew.yml",
+      "minApp": "0.9.0",
+      "sha": "12ba52faa98e7ac90d74a28de6bcc47290108195e9ba446f7878957e530cf7c9"
     },
     {
       "file": "com.vscodium.yml",
@@ -477,9 +2277,49 @@
       "sha": "7bfb512005516a3d524a9726d6afe2d91b38c21e991542cc37d86d09093e59e4"
     },
     {
+      "file": "com.wannabespace.tamery.yml",
+      "minApp": "0.9.0",
+      "sha": "27f1b513b897beceff243422037a0b6a8cf04650899389fcb9ec9f5506498740"
+    },
+    {
+      "file": "com.webcatalog.jordan.yml",
+      "minApp": "0.0.0",
+      "sha": "35ab111bef02c33491a2f0528fa79a49ea43132263205cd2446aa8cba55cef2f"
+    },
+    {
+      "file": "com.webcatalog.singlebox2.yml",
+      "minApp": "0.0.0",
+      "sha": "2fdfdb2696fd662e6af1c4b79c9f2e7aa29b6601a6abd95dfc70dc90c1cdde5c"
+    },
+    {
+      "file": "com.webcatalog.switchbar.yml",
+      "minApp": "0.0.0",
+      "sha": "9685c0ab657206bb2facc04888135887f9dd6f04b1fddef89239ed4ccc6ec58d"
+    },
+    {
+      "file": "com.webull.desktop.v1.yml",
+      "minApp": "0.0.0",
+      "sha": "5766dd8369c1840f4bb9c83376baee504ad3c6153d4327e6e2735a4451152e15"
+    },
+    {
+      "file": "com.wefonk.deepchat.yml",
+      "minApp": "0.9.0",
+      "sha": "744e061c6f540dc0428b5836dcbec90c296ab15026258d108a68d7e2ca9a6c8b"
+    },
+    {
       "file": "com.westbridge.stremio5-mac.yml",
       "minApp": "0.0.0",
       "sha": "e41fb30b762869cf898ece45eeec4e5fb641bfeb8e37c81d7661fae0c050fff3"
+    },
+    {
+      "file": "com.whimsical.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "96ca7450efb1c4327028d11271f089e2e19abbb9cbd6992e7b04ac71da66685a"
+    },
+    {
+      "file": "com.wiheads.paste-direct.yml",
+      "minApp": "0.9.0",
+      "sha": "ea155bedd6613abeea23805f653839c4d73698bf1306b8ab625553a8ce65cf22"
     },
     {
       "file": "com.wiztreemac.app.yml",
@@ -487,9 +2327,99 @@
       "sha": "ccd42a9d99d5c5c3370d00ad3bc6cfb153ac46dcbd6ba2c677d81c25c90ce871"
     },
     {
+      "file": "com.wooting.wootility.yml",
+      "minApp": "0.9.0",
+      "sha": "0a44d7c23bcf685974fa59a74d282d9329c2023740101a7a9d3fd6fd6938881a"
+    },
+    {
+      "file": "com.wulkano.kap.yml",
+      "minApp": "0.0.0",
+      "sha": "d84c3aa35c097f0a1acd3669ed71169ecc5b5adfaa27593cd0a4acdb4d47ae8c"
+    },
+    {
+      "file": "com.xkoji.altair.yml",
+      "minApp": "0.0.0",
+      "sha": "04fc8621f32f6f4558c616c18c184f4c9220b5978ab08a9bc14c32258e8f4e31"
+    },
+    {
+      "file": "com.xychr.ghostdownloader.yml",
+      "minApp": "0.19.0",
+      "sha": "e0fb553091171c0bed3cc7634428338558b4be57b68dbac203f12450d8484b90"
+    },
+    {
+      "file": "com.xzhpl.mykvm.yml",
+      "minApp": "0.9.0",
+      "sha": "e4d55e44c579fec2569485ee3333ae752577238f5157ae3acc1a55f8047bad2d"
+    },
+    {
+      "file": "com.yetone.alma.yml",
+      "minApp": "0.9.0",
+      "sha": "b966ee24eb98de6d8b8aaa64c80ea7d884b488fa904ac6efc9eedf90d5b4eb69"
+    },
+    {
+      "file": "com.yetone.magpie.yml",
+      "minApp": "0.19.0",
+      "sha": "cc248f10eb3fa04cc05e82c9abe3e025aa15efc17b301d869fec64aa755ad509"
+    },
+    {
       "file": "com.yourcompany.converseen.yml",
       "minApp": "0.0.0",
       "sha": "0c84da8be1349fc1a896ff1355ed22dc727ee05b836aae256d5b821f05809d13"
+    },
+    {
+      "file": "com.zafaco.breitbandmessung.yml",
+      "minApp": "0.0.0",
+      "sha": "b6409e082f0328ddab0561653858248e10cd811417e56a54541f64fdab315ff0"
+    },
+    {
+      "file": "com.zed-industries.delta.yml",
+      "minApp": "0.0.0",
+      "sha": "c7c8206f82dda65c48fa4c18753a865d484f7863df38a14a622db0c1bc9f89ac"
+    },
+    {
+      "file": "com.zettlr.app.yml",
+      "minApp": "0.19.0",
+      "sha": "9af9145605f1e6bb9942a4a3a5cfd5d1c03846ca495c79be32d13a0a24a742f5"
+    },
+    {
+      "file": "com.zhipu.chatglm.yml",
+      "minApp": "0.0.0",
+      "sha": "f21847d01fc0aecad8486c5bcea372a4496e8314948dd480dad253719e1e318a"
+    },
+    {
+      "file": "com.zive.kiwi.yml",
+      "minApp": "0.0.0",
+      "sha": "0e1a9cd1f3927f541bfc0b5c8499787e9ca24f8d96d552316bbf41084487f50d"
+    },
+    {
+      "file": "com.zoyi.channel.desk.osx.yml",
+      "minApp": "0.19.0",
+      "sha": "19d3b5e145a9c179606498f24dc7024c8ff3c87d46ca6a41fca226dd5e38ec4d"
+    },
+    {
+      "file": "computer.zo.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "93090150840a1d7a0afc8768eecf88586b57b431b510878b0f17dae33066a059"
+    },
+    {
+      "file": "de.amplussoftware.timescribe.yml",
+      "minApp": "0.0.0",
+      "sha": "ad19307fcaf462e855745899668d682e83cc753a1cb2485a199f20b265fbee72"
+    },
+    {
+      "file": "de.beyondco.helo.yml",
+      "minApp": "0.0.0",
+      "sha": "cf73279e8ebbf21a86772794ebc50a60b2aca597bcd3c6e5fd1c169e3ac11062"
+    },
+    {
+      "file": "de.beyondco.invoker.yml",
+      "minApp": "0.0.0",
+      "sha": "f8c8cb4f06a1557b5ab785b88db9056660d0dd8872298689fa10f74ca0ef66a5"
+    },
+    {
+      "file": "de.beyondco.tinkerwell.yml",
+      "minApp": "0.0.0",
+      "sha": "a4e2536d718116837af2c33623138f0952ef4a83836378556a900e29b00f7a33"
     },
     {
       "file": "de.clipgrab.ClipGrab.yml",
@@ -497,9 +2427,49 @@
       "sha": "9f214865796ffd08d4fb22fca5c3b471f3009c6ef60f18008db71a18af181d49"
     },
     {
+      "file": "de.tutao.tutanota.yml",
+      "minApp": "0.9.0",
+      "sha": "b182c5a2ed4bc8f6273ae5676fa8b00eca9f08892ea571b3adeeb0e44d6f7132"
+    },
+    {
+      "file": "de.yichuanshen.sabaki.yml",
+      "minApp": "0.19.0",
+      "sha": "37df7c48d2f047c1a1ee2e278d88323b982b0852aa9d316de515d16f973852eb"
+    },
+    {
+      "file": "desktop.op.gg.yml",
+      "minApp": "0.0.0",
+      "sha": "d60e3e536e81567f17608e23cd7d7ae9d83fc891de670973bcea7203229fe05b"
+    },
+    {
+      "file": "dev.archipelago.yml",
+      "minApp": "0.19.0",
+      "sha": "29179b3e2f246f8817fe868221a6d3cc03353e7880955375db52f50f3e2daae8"
+    },
+    {
       "file": "dev.archyne.app.yml",
       "minApp": "0.0.0",
       "sha": "0e6c8513033fba9b0c6d264effb5619696c75c931c1ca593a7ee00a5fb403e0f"
+    },
+    {
+      "file": "dev.bb.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "5610bbc86d1cbaa5e92ff326283d998374d5801dee398deb969bd19c4b679949"
+    },
+    {
+      "file": "dev.cloudash.cloudash.yml",
+      "minApp": "0.0.0",
+      "sha": "7d5e451d51c2db287a2b1b7d2a0c2244dec8cf2f37105c4827b73d4b162e193e"
+    },
+    {
+      "file": "dev.cloudpouch.cloudpouch.yml",
+      "minApp": "0.0.0",
+      "sha": "e622a01b41273a9c3193a25fa80df3428a91eb204a427cd91005d66007fb2b38"
+    },
+    {
+      "file": "dev.commandline.waveterm.yml",
+      "minApp": "0.0.0",
+      "sha": "02d37948b451fb87d495a63ccb6374eb365b067988c4b3148a9752fd8f08fc1e"
     },
     {
       "file": "dev.fka.textream.yml",
@@ -507,9 +2477,84 @@
       "sha": "acd5f5e5240dad633c20982bef1b569836d5721f51dc8bec7aebe8452766e8a2"
     },
     {
+      "file": "dev.foxglove.studio.yml",
+      "minApp": "0.0.0",
+      "sha": "c9f101e640520d080a57c25b556f6159ee9ca77bb4f1046b9747f135ff2db8f6"
+    },
+    {
+      "file": "dev.ftop.app.yml",
+      "minApp": "0.19.0",
+      "sha": "8b38c599d5ed7ffe89dfcb23db52795b512f37598b48ec6ed7bfa5e14ce2fb0f"
+    },
+    {
+      "file": "dev.githalo.app.yml",
+      "minApp": "0.19.0",
+      "sha": "f3462b9c68161096ded67a51eefeec9cae3e4ca3aec4cbab1d92b558657552b0"
+    },
+    {
+      "file": "dev.herdr.app.yml",
+      "minApp": "0.9.0",
+      "sha": "ef6d0683d0407da55e66388498542c756940c66618ac979d19af79360bea5a6d"
+    },
+    {
+      "file": "dev.josephadams.tallyarbiter.yml",
+      "minApp": "0.0.0",
+      "sha": "15c526299e83f94d39dddd9f3b1380686c4210c87bd5a8e1cf2e8fa9afb03264"
+    },
+    {
+      "file": "dev.kiri.app.yml",
+      "minApp": "0.19.0",
+      "sha": "ea94f1244157385a4032f9ca8e0b9d7237c5a3a10ea5bfb284c6ca1e93bede64"
+    },
+    {
+      "file": "dev.kiro.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "f07b3a925d0df6c6ebc4f09e768886840d8ed116e7ad2ce935ba2e7a6838399c"
+    },
+    {
       "file": "dev.mandre.rquickshare.yml",
       "minApp": "0.0.0",
       "sha": "6be35f10dd2f67c4e3792252933731ff7fa24f46a8863158a647a859ec252c01"
+    },
+    {
+      "file": "dev.nod.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "d4bf89d79ae6a630727acb45c764b67ecc6bf366d2d4796390be82526c4815ef"
+    },
+    {
+      "file": "dev.openchamber.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "da25c51d1e2c6c2cb198f26531b6e26153963690532e82115826b4152e27cdfa"
+    },
+    {
+      "file": "dev.pencil.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "05995acfd1f1eb6494e3df867a164bffcdbe58cb72dbd6b541a726837113243b"
+    },
+    {
+      "file": "dev.psysonic.player.yml",
+      "minApp": "0.19.0",
+      "sha": "e4663c60317dd73e78a8d827aca3a4f21e96af79bc0a2b8205a02c671a8acf0a"
+    },
+    {
+      "file": "dev.pulsar-edit.pulsar.yml",
+      "minApp": "0.19.0",
+      "sha": "d492fa229362a392892083cfaf551022d5515ad940f477cfe0ea1f556efab78e"
+    },
+    {
+      "file": "dev.recordly.app.yml",
+      "minApp": "0.0.0",
+      "sha": "127bd43bde18a95152cb109bd1e6755dde20c035c3c973c32b5034ccf2001b6a"
+    },
+    {
+      "file": "dev.steffey.atemOSC.yml",
+      "minApp": "0.0.0",
+      "sha": "42580a60363a3e475b8388dde765b514cf4091aecd610c07a8cca1699ffaa8f0"
+    },
+    {
+      "file": "dev.vencord.vesktop.yml",
+      "minApp": "0.9.0",
+      "sha": "1f123b6fcc45cfab8df42dae4c8b54f4add1ce177df739226a3987c839dc48c0"
     },
     {
       "file": "dev.warp.Warp-Stable.yml",
@@ -517,9 +2562,44 @@
       "sha": "0fed0e7d0cb73e3183ee89d5c3c9c55f785932364dd7d4a3c8b71d8a19383568"
     },
     {
+      "file": "dev.weftcut.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "8483cf8e7137020cd64bc5d6359a4248f13e843a7a57d58f7dbdd24c2671e6f7"
+    },
+    {
       "file": "dev.zed.Zed.yml",
       "minApp": "0.19.0",
       "sha": "60d4f745f68ae26708447c44fa17f055b38c8551fa9528c5d0cfc0f6b87068e8"
+    },
+    {
+      "file": "dev.zoo.modeling-app.yml",
+      "minApp": "0.0.0",
+      "sha": "a4860ec51feb3652768c40ca6ed76dc64f7ab66102d010e7a07f7ad575e07331"
+    },
+    {
+      "file": "digital.twisted.noTunes.yml",
+      "minApp": "0.19.0",
+      "sha": "c27856130d8a478038b066c02da6f4ad00da20b56638ba0457c8727a08c8f31c"
+    },
+    {
+      "file": "eclipse.theia.yml",
+      "minApp": "0.9.0",
+      "sha": "5894c4275f8741947a70383735da40405e11d5e96cd6b2e09e619c2673c6a1ff"
+    },
+    {
+      "file": "edu.mit.scratch.scratch-desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "2d4389b3767f7396c0cc4c934c32cfe5d489a27dc25d10553da3f9d04d10bde3"
+    },
+    {
+      "file": "email.paperweight.yml",
+      "minApp": "0.0.0",
+      "sha": "814b4c60ad1441fbe0cd38981720cd70d582010a9eff291360056b5b64af2a9b"
+    },
+    {
+      "file": "es.intef.exelearning.yml",
+      "minApp": "0.0.0",
+      "sha": "e571c9d943d0a56331a299cd8bdbe864a99f0122022d340670959e90f470eb28"
     },
     {
       "file": "eu.exelban.Stats.yml",
@@ -527,9 +2607,109 @@
       "sha": "a8ad928a33ee46446b4eb99fc723d384ea797af5c75d6bb20cbbf4b8b6e27543"
     },
     {
+      "file": "eu.magiksoft.aiderdesk.yml",
+      "minApp": "0.0.0",
+      "sha": "a44d2a77c8a24819aefa7b4671fcb4c3cf2ad2394754b355d2be89ebf7d867b1"
+    },
+    {
+      "file": "eu.vcmi.vcmi.yml",
+      "minApp": "0.19.0",
+      "sha": "4649ae560f753ff1cd670eebdd98d42b188821602d144c7067f12b369e46ac41"
+    },
+    {
+      "file": "fm.qmk.toolbox.yml",
+      "minApp": "0.19.0",
+      "sha": "1cfc31b056238ccbb7a49722f821e831c3dc37d5c18232b69d5948bedc106a82"
+    },
+    {
+      "file": "fun.tw93.kaku.yml",
+      "minApp": "0.19.0",
+      "sha": "1dfdc70dde48d631a9fbbeb29aa95de7879b9328964dc66c1a8181377c6f898b"
+    },
+    {
+      "file": "garden.chiri.Chiri.yml",
+      "minApp": "0.19.0",
+      "sha": "4dde11a5cda4a05a0c224d1026c4710da82e6da27564fdc85873818937ac6d31"
+    },
+    {
+      "file": "gl.cables.standalone.yml",
+      "minApp": "0.19.0",
+      "sha": "a2729519da0b14e9593c9c92688e6189a706e458ac3a03a49000fe0c70d839da"
+    },
+    {
+      "file": "global.longbridge.app.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "3cf1a58fe381d5dd3b203cf50ca51a198873d86e7d7c49775cc6f7e7dcade0ab"
+    },
+    {
+      "file": "hr.envox.eez.studio.yml",
+      "minApp": "0.19.0",
+      "sha": "e33bda76c52a63ea1b8c58b2d7b07ac3dc465898cb44a17a800a87ff0667e80a"
+    },
+    {
+      "file": "im.allinone.messenger.yml",
+      "minApp": "0.9.0",
+      "sha": "f958089c98201bdd338e3e24f707def3e15f0bf0ba1b181e36fa4e1c1780776e"
+    },
+    {
+      "file": "im.manus.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "6542a941716f0275ed5ad1a1d09f34eff32b8a2c88525229a9d91aec4dff9cf0"
+    },
+    {
+      "file": "im.riot.app.yml",
+      "minApp": "0.0.0",
+      "sha": "c2cca6283282d945d4b3df44d1b6b4b43a2cd44fa6ad09f19eee7f915d55b4af"
+    },
+    {
+      "file": "inc.tana.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "ba06ae050ceebcfd5f30224d080f7decd02ca4ff29ee82ae662ff2d66b343b18"
+    },
+    {
+      "file": "info.pkpk.inkdrop.yml",
+      "minApp": "0.0.0",
+      "sha": "237cb2119ff81547decd261718ab688f566ae43447bf58c2c4e5ce660d7bd6e2"
+    },
+    {
+      "file": "io.astrofox.app.yml",
+      "minApp": "0.0.0",
+      "sha": "6ebf5a405838ca44abc1c6ad5aa793aeb74bd08b6b0ee1f3e40e85a82eb190d8"
+    },
+    {
       "file": "io.balena.etcher.yml",
       "minApp": "0.0.0",
       "sha": "27bf1b2ae508ec3bc4bf25573d0401142523d6862e5bfeb870cf344e22c42f3f"
+    },
+    {
+      "file": "io.bdash.yml",
+      "minApp": "0.0.0",
+      "sha": "12c9fadee0bb90e932f14b52330afcbf37049fa33318754b3f3c4045d4ffc2f3"
+    },
+    {
+      "file": "io.beekeeperstudio.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "7050f6d75c4e4dd7bbf1fb0e4e1db1c8f0a973a4a406ac1b5f7a9cbc9f10f51f"
+    },
+    {
+      "file": "io.brimdata.zui.yml",
+      "minApp": "0.0.0",
+      "sha": "f330cd2b992472c53f3814fbb73e3719b429485bd7c7d21cfd8692be760a9668"
+    },
+    {
+      "file": "io.capacities.app.yml",
+      "minApp": "0.0.0",
+      "sha": "7bfe486e3caf49b6a77ff67aa111dc5dd2f7dbc3f1236afa8425ff969f310f59"
+    },
+    {
+      "file": "io.chatcut.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "8977dc9b9438ae1852e2f2f690381b9aee1054c771e9c74862d3d229d102cfb5"
+    },
+    {
+      "file": "io.cozy.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "b1b2da60f79bc4097524582507f6bdbabe57a8cdc9602f46829b634e6f6aa0a3"
     },
     {
       "file": "io.danqing.Pinch.yml",
@@ -537,9 +2717,54 @@
       "sha": "881996f7774617ebec200bb15c6a530daf4311510a85e512cd7dada5511e5d14"
     },
     {
+      "file": "io.dbcode.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "66097fdd4c1cef0908a886bbda5cee207aed5007f40ba37e8904e2cf37b27dea"
+    },
+    {
+      "file": "io.dcloud.HBuilderX.yml",
+      "minApp": "0.0.0",
+      "sha": "3f51da123520a4791a509b21b6388ed9c2f431233552e1e9c86ceeb599277d8f"
+    },
+    {
+      "file": "io.ente.bhari-frame.yml",
+      "minApp": "0.0.0",
+      "sha": "dac64a252994d6a896ed4a5c132623dc25083bdc70613806f97ef7cabd4349d5"
+    },
+    {
+      "file": "io.esphome.builder.yml",
+      "minApp": "0.19.0",
+      "sha": "5c1b852d312488047c9624e40d8340d4706d1af0f6c0ea3a69e8b1a8136c296e"
+    },
+    {
+      "file": "io.filen.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "09d977d967eaa97dfdffc006fff02b53ef158e4c2896912372296fcff447f98e"
+    },
+    {
       "file": "io.ganeshrvel.openmtp.yml",
       "minApp": "0.0.0",
       "sha": "688cd2df1f244c7545ce7192af4f8e96ec468f56d7af7780f72c745e585e9f75"
+    },
+    {
+      "file": "io.github.aandrewme.ytdn.yml",
+      "minApp": "0.19.0",
+      "sha": "7be018844683e0664f58c85372aad5070758eb0b9b903ecbb8db8303d31d13d0"
+    },
+    {
+      "file": "io.github.chenxiachan.thoughtdag.yml",
+      "minApp": "0.0.0",
+      "sha": "8587b496d6c7e5261f0d7c5ad097e81905f6c59bf4e4c7737e91b09bb7848e99"
+    },
+    {
+      "file": "io.github.clash-verge-rev.clash-verge-rev.yml",
+      "minApp": "0.19.0",
+      "sha": "936cc15bebf4b9470fe1ff9cf23e035ec494abe26fb807f6a59e89e698fd124a"
+    },
+    {
+      "file": "io.github.fballiano.drivecraft.yml",
+      "minApp": "0.19.0",
+      "sha": "1aa21456b9b2728001511778c0e90154dd794f3f0566971fdb66eb2b36e5b424"
     },
     {
       "file": "io.github.henrydennis.petal.yml",
@@ -547,9 +2772,54 @@
       "sha": "2e5fe2b4d688b1b6b9484809c7926d497d5c021878cd5713432349aff100ba37"
     },
     {
+      "file": "io.github.jackotom.hongguo-drama-mac.yml",
+      "minApp": "0.0.0",
+      "sha": "215230da6cd8487c5a03b94f428b454924e5446add4d24c78384ed3a066eda8e"
+    },
+    {
       "file": "io.github.jblcontrol.yml",
       "minApp": "0.0.0",
       "sha": "e6d3785c88d78ec1ab1e96afb1a5d912b654d962f09155d82abb6bb823e2fc03"
+    },
+    {
+      "file": "io.github.phalladar.MacDirStat.yml",
+      "minApp": "0.19.0",
+      "sha": "a85c4d1a69811cc6381f3a3d0f0bc1514aea6a447d9beb120e8e0b8812263036"
+    },
+    {
+      "file": "io.github.zenolab124.monet.yml",
+      "minApp": "0.9.0",
+      "sha": "d9568e6e344328f22c1928b409996a367aa2d9a8fdc01cd3f9e6949f5f7ffde5"
+    },
+    {
+      "file": "io.httpie.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "4cf8f7fd62a447cccbbff6743ff2d2b1aec818c43451e7d34bdf9bc433654e6a"
+    },
+    {
+      "file": "io.hypertools.Dropbox-Dash.yml",
+      "minApp": "0.9.0",
+      "sha": "c40cbbc4d9553f1381d2ab7c5e4291cd20d7cf062914ede75c3f291aa49d63b4"
+    },
+    {
+      "file": "io.iconset.app.yml",
+      "minApp": "0.0.0",
+      "sha": "74d9aec954545b1ff8e031c83069d58e8175a7f96cfb7f3649da7f7d2248f92b"
+    },
+    {
+      "file": "io.kopia.ui.yml",
+      "minApp": "0.0.0",
+      "sha": "1796b4d2468e01eb50c0228fae3337e8413050c930e8429b123b222a03ec42fe"
+    },
+    {
+      "file": "io.kubeshop.monokle.yml",
+      "minApp": "0.0.0",
+      "sha": "5a5856b030a64a56394e8aa908a16b7bcda2082c8c0c625b01d9f9dd9257408e"
+    },
+    {
+      "file": "io.masscode.app.yml",
+      "minApp": "0.0.0",
+      "sha": "524285ff1beb84b538047065107dba2141b19496815ec7f475cd917a3bce0bad"
     },
     {
       "file": "io.mpv.yml",
@@ -557,9 +2827,69 @@
       "sha": "d716fff47904e15a7fccadd351cba8df768c988ae9a8cabaa05c61f711bb27d6"
     },
     {
+      "file": "io.overflow.mac.app.yml",
+      "minApp": "0.9.0",
+      "sha": "52c123b19c7a4564b8d4195bc0f1360917bde6f89a1b745574be39ddd693bd61"
+    },
+    {
+      "file": "io.phcode.yml",
+      "minApp": "0.19.0",
+      "sha": "09a929aae7d07883ec1b3515c9edf432c27f8f7a429dbc67d3cfb8be8c359a74"
+    },
+    {
+      "file": "io.podmandesktop.PodmanDesktop.yml",
+      "minApp": "0.0.0",
+      "sha": "5d309d899d18887ca6491db6edfb5dbc9a19e55d65a90395825566e77ae1f627"
+    },
+    {
+      "file": "io.productive.yml",
+      "minApp": "0.9.0",
+      "sha": "e3f1b89fb66499855c3b1659019709d51204ee4c302f007f8a2d66c4e4500bef"
+    },
+    {
+      "file": "io.protopie.yml",
+      "minApp": "0.9.0",
+      "sha": "d794445325b2d69b8df32e3873dc4a61860f424a73d9117bd5009de4fcc22710"
+    },
+    {
+      "file": "io.raindrop.macapp.yml",
+      "minApp": "0.0.0",
+      "sha": "18338c60158ba893b919deab83d25535045d00a43569d4ac998a20875834cdbd"
+    },
+    {
+      "file": "io.rancherdesktop.app.yml",
+      "minApp": "0.19.0",
+      "sha": "a0130587b176127c6a59c762a4ee095ef552f16d784b03c7092419496a151be4"
+    },
+    {
+      "file": "io.scottlabs.reManager.yml",
+      "minApp": "0.19.0",
+      "sha": "5a08bdf339c204dcb3b55416089fbb22a575e181fa7dd44db142953b57625bdd"
+    },
+    {
+      "file": "io.solidtime.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "a0a71bf3d2d7842cf8ed7c5944f5be9a1c37d08b96d1b2980be2e8645056e165"
+    },
+    {
+      "file": "io.staruml.staruml.yml",
+      "minApp": "0.9.0",
+      "sha": "3ef8c460f3e15e66de1d62ea68198ff8ceebb6d922fb8259924c5c0e423b1e4b"
+    },
+    {
       "file": "io.tailscale.ipn.macsys.yml",
       "minApp": "0.0.0",
       "sha": "e3859ff0eb44a9aa3b0bbf43d79c16333443a6109221037ea60377a89263d92b"
+    },
+    {
+      "file": "io.tldv.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "f33d0fffe7e737185415839ae699c9fce171e87718ad2b649187390880b298f9"
+    },
+    {
+      "file": "io.trezor.TrezorSuite.yml",
+      "minApp": "0.0.0",
+      "sha": "4badc4c63cd622971bc870aa75e981d7ff1983b1259c79939be2306a7bedcba4"
     },
     {
       "file": "io.ungoogled-software.ungoogled-chromium.yml",
@@ -567,9 +2897,84 @@
       "sha": "25a954ba3386ea34310c583b9d0a83601eadd93d6f6972c460e14c526d84e002"
     },
     {
+      "file": "io.wowup.jliddev.yml",
+      "minApp": "0.0.0",
+      "sha": "c38a2e6eccecebfc1f8fff817ca3725abad8c156411408d46121535384ac5153"
+    },
+    {
+      "file": "io.wowupcf.jliddev.yml",
+      "minApp": "0.0.0",
+      "sha": "3f74af35b4da3b9862f0bf119171f856d94cf4dd76eaed49c07329123d2fc9b0"
+    },
+    {
+      "file": "io.zeplin.osx.yml",
+      "minApp": "0.0.0",
+      "sha": "af93fc4c37602f9d35332b14d3fbdeb56c74fc021cb512b69c65be2964f8adb5"
+    },
+    {
+      "file": "it.focusense.input-app.yml",
+      "minApp": "0.0.0",
+      "sha": "272e3e7c6cae3bbaaacb2b27b84d525213b3e004ecd8b3fa2881ad5263307252"
+    },
+    {
+      "file": "jan.ai.app.yml",
+      "minApp": "0.19.0",
+      "sha": "9291e1be956888c726641dd965bfa9feaa6f4d187e6e2d5fc42c29ff01d3c2cb"
+    },
+    {
+      "file": "jp.kiok.nani.yml",
+      "minApp": "0.0.0",
+      "sha": "7521d10f79cb1b0cbfb8e368e4c61f6e5e117328ccaa68553a87026293b6b7f9"
+    },
+    {
+      "file": "kiwi.p2p.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "7df5f862c64cab7afa09c98b5420cafaf5bb8de2e77926088438bf9682fb1f54"
+    },
+    {
+      "file": "kontur.talk.yml",
+      "minApp": "0.0.0",
+      "sha": "e32a715bcc45cf73e927d85e1f72686900be410a33280794982b99361cf6764e"
+    },
+    {
+      "file": "mathcha.com.mathnotebook.yml",
+      "minApp": "0.0.0",
+      "sha": "1d4813c586aa740808533a60346cc5fb3444a4c81b0af4d5c30a67cf9b1047d0"
+    },
+    {
+      "file": "md.nota.macos.yml",
+      "minApp": "0.19.0",
+      "sha": "37fb240b9245e7bfbefbd61e7ec99f00621122306fa3d9a1e8135f6775224689"
+    },
+    {
       "file": "md.obsidian.yml",
       "minApp": "0.19.0",
       "sha": "a13f785a92e3b8da357d791fafa3666ba57bfe338731fc96765b0e5287c01c5a"
+    },
+    {
+      "file": "me.lukehaas.runjs.yml",
+      "minApp": "0.0.0",
+      "sha": "f5b6834f1fd0a7908aef3358599b3bd739f6cc023ca006aa6534600ee9700f13"
+    },
+    {
+      "file": "me.nanoleaf.desktop-app.yml",
+      "minApp": "0.0.0",
+      "sha": "a49110b44b944aa947f5d60acaa63ca21a7a4b6db58f8c342878f1a5ce69abd0"
+    },
+    {
+      "file": "me.proton.lumo-app.yml",
+      "minApp": "0.0.0",
+      "sha": "8367bab21c247bf238bfb7671725f89b9d2429e7326666c24984de9bfb91aca8"
+    },
+    {
+      "file": "me.proton.pass.electron.yml",
+      "minApp": "0.0.0",
+      "sha": "743e191c2443fc93091d58e47284300309f85563cbfb66fb703ba83b4fdce60d"
+    },
+    {
+      "file": "me.qii404.another-redis-desktop-manager.yml",
+      "minApp": "0.0.0",
+      "sha": "9801f7d2d8c5ebc9ed8dbfc5e8563b78eca35b535cfaa91fd5ce7c3dadcc2334"
     },
     {
       "file": "mm.skylum.luminarneo.yml",
@@ -582,9 +2987,59 @@
       "sha": "906f5837c74fa735444c495b48437b8443683ee186dfa5a32cc953f2c80d8b5f"
     },
     {
+      "file": "moe.sable.client.yml",
+      "minApp": "0.9.0",
+      "sha": "5159ed7c9526af255c3283f98dc2154b263504407afb8cf52417d46aeaf0b890"
+    },
+    {
+      "file": "moe.tls.pixivbiu.yml",
+      "minApp": "0.0.0",
+      "sha": "c643c50c43d029d37f712557f68737981dfcfc0bdfa622fad43c1d3931bfd5d1"
+    },
+    {
+      "file": "net.PenguinLabs.Cacher.yml",
+      "minApp": "0.0.0",
+      "sha": "0f3015e31ccc960915a026ebabf0cafa17b94dcd6f3263d13266c1db5e7cf4ff"
+    },
+    {
+      "file": "net.ankiweb.anki.yml",
+      "minApp": "0.19.0",
+      "sha": "d42f591b4cd495fe850c5b6b7b70869094687411ca390b20267de450f1c248b1"
+    },
+    {
+      "file": "net.antelle.keeweb.yml",
+      "minApp": "0.19.0",
+      "sha": "b6b52ce2a22e10104a6cfa4408914fdf5b200789bd483e23ef7f624de9204fbd"
+    },
+    {
+      "file": "net.badlion.client.yml",
+      "minApp": "0.0.0",
+      "sha": "257311ab31f1fcb0e5ddb61e48e868bdeb4c5208aec04da697e1615b04a2c35e"
+    },
+    {
+      "file": "net.cozic.joplin-desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "96d7d69e992d9b18f6368416309b61eab478ca6075fab268317159901c3eabfc"
+    },
+    {
+      "file": "net.flexoptix.flexoptix.app.yml",
+      "minApp": "0.9.0",
+      "sha": "c0858a751d2d7ef9097bdae842a22968ec1d5d84dd1919c7031e77d96be9fe29"
+    },
+    {
+      "file": "net.galliumdigital.Modern-CSV.yml",
+      "minApp": "0.9.0",
+      "sha": "439701baba07c548b3fc57f56d4576393871f0e1ab391dc6eb53bbd38b943c84"
+    },
+    {
       "file": "net.kovidgoyal.calibre.yml",
       "minApp": "0.0.0",
       "sha": "e01b4c827b292f6913739542d157a053c04bcad9970c52287295b876aafde85b"
+    },
+    {
+      "file": "net.kovidgoyal.kitty.yml",
+      "minApp": "0.19.0",
+      "sha": "819ff978e5fef8562080f12bb23baf23d5c4cf60de37ad315168188dde661b95"
     },
     {
       "file": "net.runelite.launcher.yml",
@@ -597,14 +3052,74 @@
       "sha": "034714ce55123c4f61504e6271b15a66641c651b707c0191be2bb24ea75d6eea"
     },
     {
+      "file": "net.sourceforge.sqlitebrowser.yml",
+      "minApp": "0.19.0",
+      "sha": "8b828a80a92c1efd84ceac4c5c63241998ba21236a1c3ecd37273c93ee65402f"
+    },
+    {
+      "file": "net.webrecorder.archivewebpage.yml",
+      "minApp": "0.0.0",
+      "sha": "2c081ec0462460bf9646fce2fa70277a1f911e28f14e87fec223f35deb205204"
+    },
+    {
+      "file": "network.mysterium.mysterium-vpn-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "fb613b7ea8fb7dce6acb2a0707d2ad7c3a24234cbd74342634055af6e1d47fc6"
+    },
+    {
       "file": "nl.ultimaker.cura_UltiMaker_Cura.yml",
       "minApp": "0.0.0",
       "sha": "48b177813a3e96b156b9da3c746f3d149ebe6d9d96c69eab4a3db74ac3966c2c"
     },
     {
+      "file": "no.lightdev.ontime.yml",
+      "minApp": "0.19.0",
+      "sha": "29523d36002b818668a150dd9f850fe948f8fd86335e9ccedbf63e93296ceac5"
+    },
+    {
+      "file": "no.mifi.losslesscut-mac.yml",
+      "minApp": "0.0.0",
+      "sha": "b069834a4145021c686b984a558162aeaf945b958f52233eb8bd7382a8dd5039"
+    },
+    {
+      "file": "notion.id.yml",
+      "minApp": "0.9.0",
+      "sha": "f755e30af618b61651581537de13517a8e2209b0d325c3d57f737e25efcccaa8"
+    },
+    {
+      "file": "notion.mail.id.yml",
+      "minApp": "0.9.0",
+      "sha": "bb1f47d25473e875244215905abf9f70eca17f3d7a26ebaee878dfccc32e8c46"
+    },
+    {
+      "file": "now.typeless.desktop.yml",
+      "minApp": "0.9.0",
+      "sha": "61b63af61b853037182aa4a787cd07e1c18474de6a0e581c338c37bf038b1308"
+    },
+    {
+      "file": "opcode.asterisk.so.yml",
+      "minApp": "0.19.0",
+      "sha": "b3ead4baadc1797718f26453320b9d5344ca15ab66d53e5703b12c7ae5e9cc8f"
+    },
+    {
       "file": "org.R-project.R.yml",
       "minApp": "0.0.0",
       "sha": "9c2ee1053c2e5a5b8bdb297016bb03338d59747e7060d46036439a48a8458902"
+    },
+    {
+      "file": "org.RedisLabs.RedisInsight-V2.yml",
+      "minApp": "0.0.0",
+      "sha": "67a19237fbcdef737b2e3fb1debec8d445be5c586bd94cc42b7693999cf0572f"
+    },
+    {
+      "file": "org.agentseal.codeburn-desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "7adf32ed401cd839ea7993edd9dd9b69cc74408a7f37301794c3e75ea9cd0e41"
+    },
+    {
+      "file": "org.alichtman.deadbolt.yml",
+      "minApp": "0.19.0",
+      "sha": "da4284717d36faf175a46106481dd4c110f593bc892e5c37ffa3b8e6ccd85e51"
     },
     {
       "file": "org.aseprite.Aseprite.yml",
@@ -622,9 +3137,49 @@
       "sha": "caf2e16de2029b7b45abf0773501c65df2d2b842cd4a6b5d06ad7d72e4952826"
     },
     {
+      "file": "org.b3log.siyuan.yml",
+      "minApp": "0.19.0",
+      "sha": "8d82e1e596852254fc53cf76283b2ff63f657e1ee405187a58dc06734994cc47"
+    },
+    {
+      "file": "org.blave.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "8e2a9f780d6d23d8ba577334b71a10ca8f3b1cef9881a10c9f43d1ffc703d2ab"
+    },
+    {
       "file": "org.blenderfoundation.blender.yml",
       "minApp": "0.0.0",
       "sha": "310c778d75acb6a550570eae0b5f078f556374fce4091c625f90734f8511d4ce"
+    },
+    {
+      "file": "org.coscreen.CoScreen.yml",
+      "minApp": "0.0.0",
+      "sha": "287fbbd7e36af4f18ddb0c517005371d3975b27d1ab62b84ac0f17cbaa3e7ff1"
+    },
+    {
+      "file": "org.cryptomator.yml",
+      "minApp": "0.0.0",
+      "sha": "7530a2ef3fbb8b7cf5dd1994901095b0936f53e23e5a7c3d70d1e8e45eb3d115"
+    },
+    {
+      "file": "org.dash.Dash-Qt.yml",
+      "minApp": "0.19.0",
+      "sha": "0d7b54d08d52c4acbabde18251586ce43456d3f49b78638f60ebd84ab09acee8"
+    },
+    {
+      "file": "org.dbgate.yml",
+      "minApp": "0.0.0",
+      "sha": "d0ffe1eb5d8f81b8bf8a35bea12b87afc33ee451819aac97fc5b145d014ce007"
+    },
+    {
+      "file": "org.equicord.equibop.yml",
+      "minApp": "0.9.0",
+      "sha": "9eeee304dc5e41084020c008172abe87a8eb5b05be2d3413fad22f7977f517ca"
+    },
+    {
+      "file": "org.ferdium.ferdium-app.yml",
+      "minApp": "0.0.0",
+      "sha": "c56061357efeae671f42f8921d399f4afca751b82819bfcc990ae522c546494f"
     },
     {
       "file": "org.filezilla-project.filezilla.yml",
@@ -637,14 +3192,39 @@
       "sha": "77515f0138d07c2c72abf909bc01baaa90cb2e7e5ff57d0a436957c8beaec485"
     },
     {
+      "file": "org.geolibre.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "4915b4e63f8c466befbdb089fdda1574d3ebe8b07968a9664e7f1f35dcc9761a"
+    },
+    {
+      "file": "org.gimp.gimp.yml",
+      "minApp": "0.0.0",
+      "sha": "bc1b5f976d24a677daea3460962aee3889ec8f31b13c5a24a5d68949a4803b09"
+    },
+    {
       "file": "org.godotengine.godot.yml",
       "minApp": "0.0.0",
       "sha": "b9700e21a1b0af7ea85bf61b94ff14cefacf268a9336626056394829d45525dd"
     },
     {
+      "file": "org.greycard.greycard.yml",
+      "minApp": "0.19.0",
+      "sha": "3b7310aa5ef0984e2b34bfb80a12f1a6ece85e0fef19b42d5005babf22814b68"
+    },
+    {
+      "file": "org.gridtracker.GridTracker2.yml",
+      "minApp": "0.0.0",
+      "sha": "20bb99ab598e4bde704558ee16f8539131421ee3c16a22c35a669c555c32ffd1"
+    },
+    {
       "file": "org.inkscape.Inkscape.yml",
       "minApp": "0.9.0",
       "sha": "b77dd96156b39ae3a9c6bc952b7b0a566c2ae43c4245cb17b56a9df4e7d6f136"
+    },
+    {
+      "file": "org.jkiss.dbeaver.core.product.yml",
+      "minApp": "0.0.0",
+      "sha": "11469ab2f94f30caa88b771b4fbe456556ab5f4d5b9258230fca137a8c8f32d6"
     },
     {
       "file": "org.kde.kdeconnect.yml",
@@ -657,9 +3237,54 @@
       "sha": "35460e4a8eeec2feb971eb909a72f8ec39bb73ad3086ccd133a66f7749cd4a07"
     },
     {
+      "file": "org.kinsta.DevKinsta.yml",
+      "minApp": "0.0.0",
+      "sha": "503fd450e2d98f40f39ce79021cd56c4dff30264250fe3af7d4fad8fbcb51a16"
+    },
+    {
+      "file": "org.kse.keystore-explorer.yml",
+      "minApp": "0.19.0",
+      "sha": "4bc6b554e13619ff1953d9e14879ea2a27f3314df7e707598964fae271465ed3"
+    },
+    {
+      "file": "org.leolabs.ableset.yml",
+      "minApp": "0.0.0",
+      "sha": "d845fca97d315a31a9c8b2fc2d6fcef547a70ba3efe9226f9dcfc562ebfaa870"
+    },
+    {
+      "file": "org.letos.Letos.yml",
+      "minApp": "0.19.0",
+      "sha": "afa459ecfd93a2517d3ebdd14f95b7c258a8cd775a998fb4c010f0f0ece5197e"
+    },
+    {
       "file": "org.libreoffice.script.yml",
       "minApp": "0.0.0",
       "sha": "f45e4c171b61dfff467647329c3ce9ce019f0e73d2e0214d2594c95b48399213"
+    },
+    {
+      "file": "org.littletonrobotics.advantagescope.yml",
+      "minApp": "0.19.0",
+      "sha": "520920f12d95e0e856b4add38c15f2660edbf05389c846a4bb210acfbf1569ff"
+    },
+    {
+      "file": "org.local.studio.t3.yml",
+      "minApp": "0.19.0",
+      "sha": "7312fd021a9d4f345f79cecc3427f8b5c6c751ac319c2c6bf3a1e9b7f63b92f0"
+    },
+    {
+      "file": "org.localsend.localsendApp.yml",
+      "minApp": "0.19.0",
+      "sha": "2e44cab0cc107870091015d3ee7849721a80449e3a44b670f843694259c7dd60"
+    },
+    {
+      "file": "org.memlabs.Mem.yml",
+      "minApp": "0.0.0",
+      "sha": "d99e895c12c7da137b83f7b80cc568ab6d45811eae8228f47fcc5bd8f557cd7b"
+    },
+    {
+      "file": "org.minizinc.MiniZincIDE.yml",
+      "minApp": "0.19.0",
+      "sha": "d78a10e5c2cce51fbd8a2874698d6fe31261b020b25e0ec1b5057dda62684506"
     },
     {
       "file": "org.mozilla.firefox.yml",
@@ -672,9 +3297,24 @@
       "sha": "fec30a7705a25397a4d44916df1530e9e78c6405743e109c57284b340ce13ae3"
     },
     {
+      "file": "org.opencomic.app.yml",
+      "minApp": "0.19.0",
+      "sha": "16a7bbc0d3df62ae2c7b3752632b868f3a1f062a9565b28ec808f353b8cd97b2"
+    },
+    {
       "file": "org.openlogi.openlogi.yml",
       "minApp": "0.0.0",
       "sha": "cf99bfc6824b8d0836673226f02c7ec9f1b066ab1eeca23216048f6ef64e5112"
+    },
+    {
+      "file": "org.owasp.threatdragon.yml",
+      "minApp": "0.0.0",
+      "sha": "76876b726c529070abac2d5f157f5a1adc75d74d5ef9e3ab33ed47f77c1422b2"
+    },
+    {
+      "file": "org.pgadmin.pgadmin4.yml",
+      "minApp": "0.0.0",
+      "sha": "a776fe47d6ee46a3e39c3f086890dd3cde19da6990c97945017f186f44ecc8a1"
     },
     {
       "file": "org.qbittorrent.qBittorrent.yml",
@@ -692,6 +3332,31 @@
       "sha": "70f969d339ac914e59e9ae7a6e7c09a15dc1745a6007f2c37f374857b87905b8"
     },
     {
+      "file": "org.speedcrunch.yml",
+      "minApp": "0.19.0",
+      "sha": "baea35db2fa40a9ab8935ca5b69e2caba6bf0b3c06de583e4309b4fba00ef187"
+    },
+    {
+      "file": "org.streetwriters.notesnook.yml",
+      "minApp": "0.0.0",
+      "sha": "7cde90d78e087d9f694914c613d25fd2c68631c6ab0d182fc19e3f663583ddc1"
+    },
+    {
+      "file": "org.tabby.yml",
+      "minApp": "0.19.0",
+      "sha": "2153aaf078a198aa33df0ce9b6b2294e28099cf52a532fa3a5a4d69d4665d7e4"
+    },
+    {
+      "file": "org.tagspaces.desktopapp.yml",
+      "minApp": "0.19.0",
+      "sha": "0a637a7aa304d91732955ff736f2ae2f2330e9098e3eb2f4391f86624bb8127b"
+    },
+    {
+      "file": "org.telegram.TelegramA.yml",
+      "minApp": "0.19.0",
+      "sha": "1556210963d44c0270a76b5e3f7525b9beb53e9fdf64312217ce23339a65f0d2"
+    },
+    {
       "file": "org.tempel.findanyfile.yml",
       "minApp": "0.0.0",
       "sha": "e2a50e09fc7ddb166e11d97860f57889c2bb61a98045cea6f5d604fab526a147"
@@ -702,9 +3367,24 @@
       "sha": "fc21c0024c0076390e241966314c495f40480c20ddf4ec00a90c6828ecf556c6"
     },
     {
+      "file": "org.tropy.tropy.yml",
+      "minApp": "0.19.0",
+      "sha": "f0fb4e737e03c45cafd146d04500db2a74bcfcf4e6ee57ac24563407885c4a61"
+    },
+    {
+      "file": "org.upscayl.Upscayl.yml",
+      "minApp": "0.0.0",
+      "sha": "604a3eea1babb15f8c57d09feb5d809b321e54342a08f85c2366b09c264d988a"
+    },
+    {
       "file": "org.videolan.vlc.yml",
       "minApp": "0.0.0",
       "sha": "6fc5e62170fcd139150429d96ff5ac205cb645c16698c1bf785e3f7e2c7042a2"
+    },
+    {
+      "file": "org.whispersystems.signal-desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "058e65edc2d38769c456ab8e863ca630227f6179d26d85d656c4064a99b51114"
     },
     {
       "file": "org.wireshark.Wireshark.yml",
@@ -712,9 +3392,154 @@
       "sha": "d2bab80b9bd2e3a0c88835d26b73ff0944cb2ae83e0b7357b31b0c27f276a431"
     },
     {
+      "file": "org.zotero.zotero.yml",
+      "minApp": "0.9.0",
+      "sha": "23c68f71e6c484093aec3b11b0563689f034cad863e497a1664ee8a3d480f304"
+    },
+    {
+      "file": "org.zulip.zulip-electron.yml",
+      "minApp": "0.0.0",
+      "sha": "6aaa8644c4f1c13c97b33ba9d3b663f47bf70b45a370ec003c507bc3783ba9dc"
+    },
+    {
+      "file": "page.tine.Tine.yml",
+      "minApp": "0.19.0",
+      "sha": "1afc241729cf5f7d5237db85e11c863870532bd602b43bd72b6bed7a974d7659"
+    },
+    {
+      "file": "phpstudy.xpfme.com.yml",
+      "minApp": "0.0.0",
+      "sha": "8d5186388341fe3624d2bdb399fdf0c7dc36b5ab8838bb73782e3e967b2238e4"
+    },
+    {
+      "file": "pile.un.ms.yml",
+      "minApp": "0.0.0",
+      "sha": "90048fb336540dbfebd99823a3e2a65edb552ab2e79fd888a4fbbd2c0709a39f"
+    },
+    {
+      "file": "pro.affine.app.yml",
+      "minApp": "0.19.0",
+      "sha": "b57daa39cb56a856b0c2ff592a386b0355dc98c3568f9608cc589b39ad715a3a"
+    },
+    {
+      "file": "re.rizin.cutter.yml",
+      "minApp": "0.19.0",
+      "sha": "b1a69c6e763340fcc8cf9a2e03909c3dba9225fc0c28a0f86ff363858e01da51"
+    },
+    {
+      "file": "rocks.pretzel.yml",
+      "minApp": "0.0.0",
+      "sha": "d21fd9646f5bfed991513da5972619cfa341cc7ca6ea5e1d8bc4747115ebfa8e"
+    },
+    {
+      "file": "ru.tfinance.itsa-orcs.messenger.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "4538f709aebd940775c3e623ca52e33de2361f1549daae9fabe354e67674b469"
+    },
+    {
+      "file": "ru.yandex.desktop.music.yml",
+      "minApp": "0.0.0",
+      "sha": "d218b1512acf22e4cc94d154e9224851069f3fc6f391f15180f6858457a810ba"
+    },
+    {
       "file": "sh.brew.app.yml",
       "minApp": "0.19.0",
       "sha": "fdd67e91c9f633d9dc5330c688c9e7a79cca5608a5c42dbe84cbb4ec3bcca100"
+    },
+    {
+      "file": "sh.executor.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "0bc63f77321c612933361b8d17d3a7d1b841320bd6d53068b798c8fbdd703964"
+    },
+    {
+      "file": "sh.kettu.app.yml",
+      "minApp": "0.0.0",
+      "sha": "5a8ae6ed9be40e71ac2ec828ac0fabd8069d25faea2140ae1bbc0ef85e99e861"
+    },
+    {
+      "file": "sh.loft.devpod.yml",
+      "minApp": "0.9.0",
+      "sha": "96968dcc1f089980431f7d7ac9f4541f93346bd4d6c817bd8b6b37c21b2a00a9"
+    },
+    {
+      "file": "sh.paseo.desktop.yml",
+      "minApp": "0.0.0",
+      "sha": "6d113d0a4bc2242cfc95ed4db1b481517adef6ea33de56436a3103679fd315e8"
+    },
+    {
+      "file": "sh.tutti.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "292f5d622a73ccd102c34b34968a4cc48387091ad9d82146c331fb5358616fd2"
+    },
+    {
+      "file": "sh.zoid.meru.yml",
+      "minApp": "0.0.0",
+      "sha": "8ba29f9ebc5db097867e564bcd2fa6312b86a94502baefb7ab95ae00636d6dbb"
+    },
+    {
+      "file": "so.amie.electron-app.yml",
+      "minApp": "0.0.0",
+      "sha": "ceaa8acd81a69861d0f3944a85003c0e343704c10841f8445fa1c56c3a7dd3a2"
+    },
+    {
+      "file": "so.onekey.wallet.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "2270357a7610d3827a570d45727e6b3fbe416c9dfe2e07070fe11b1eeb4ddb67"
+    },
+    {
+      "file": "so.yogurt.app.yml",
+      "minApp": "0.0.0",
+      "sha": "40428c19525517b80a75733aeff619124071c568c4d13724d0eb90521d7214bd"
+    },
+    {
+      "file": "social.whalebird.app.yml",
+      "minApp": "0.19.0",
+      "sha": "036deb7508c2f0e1b4c2e44018ebadccccb8ff6dd6cf6ae7131d82bef645dafc"
+    },
+    {
+      "file": "socialstream.electron.yml",
+      "minApp": "0.19.0",
+      "sha": "7af1b201933c3f254d75ee9f11072b987fc1aa13f7d99a05e18c517d8e2f71bd"
+    },
+    {
+      "file": "stirling.pdf.dev.yml",
+      "minApp": "0.19.0",
+      "sha": "934dbb12d2e447080b29da541341d591a490e9b36c99c22de1cc0f5f50652cc8"
+    },
+    {
+      "file": "tabularis.yml",
+      "minApp": "0.19.0",
+      "sha": "933082d95775201cde29607aef69986c6de3ffbf61ef613e5b12e0faaa7911e1"
+    },
+    {
+      "file": "tandem.app.yml",
+      "minApp": "0.9.0",
+      "sha": "71f3f9cdca9716aa28f97594c5f8946da9a556f353c37787d4e21fea851ff447"
+    },
+    {
+      "file": "tech.dongdongbh.mindwtr.yml",
+      "minApp": "0.19.0",
+      "sha": "44d9d861bf72dc67bc4addb6ee7c519a511f0fb53f21ec549fecbd4346c180ab"
+    },
+    {
+      "file": "tech.httptoolkit.desktop.yml",
+      "minApp": "0.19.0",
+      "sha": "07ac3332eb1dedc9ffec4f34802c77acb5aa47076238bfe2a30e4e066dd721c7"
+    },
+    {
+      "file": "tight.studio.yml",
+      "minApp": "0.9.0",
+      "sha": "7ae9047a65873f8e468d8e1513a0a987ec19d886135e5d17d26ac4d3c20b4fde"
+    },
+    {
+      "file": "tv.medal.highlight.yml",
+      "minApp": "0.9.0",
+      "sha": "ab046dbf9ab281bcfb1fb778805de8043c76f2b74f391209765a320cf4f56c04"
+    },
+    {
+      "file": "tv.plex.plexamp.yml",
+      "minApp": "0.9.0",
+      "sha": "ca02dbd92eb6a937bdd607cc849be52ddcc7dd01617d6580b5c12c0b9a3e1c72"
     },
     {
       "file": "uk.whatcable.whatcable.yml",
@@ -725,6 +3550,31 @@
       "file": "us.zoom.xos.yml",
       "minApp": "0.0.0",
       "sha": "55b0354f5b396df7c12de8de22f46f2f0689ab067469759fc29e92bbe5fa0edf"
+    },
+    {
+      "file": "xemu.app.0.yml",
+      "minApp": "0.19.0",
+      "sha": "b208d4390f763fc50b55591ca53409b35631458f60d72430f09f80608a0fbe9c"
+    },
+    {
+      "file": "xyz.block.buzz.app.yml",
+      "minApp": "0.19.0",
+      "sha": "3a0105d720076f88d9d2b444bb04f24ba2b4e33aa1fc65a48abf3ee39b52b51f"
+    },
+    {
+      "file": "xyz.chatboxapp.app.yml",
+      "minApp": "0.0.0",
+      "sha": "8bdfcc4d47cd96e202ff4c4ee236257716316d3179bfcba49a887cf030af991c"
+    },
+    {
+      "file": "xyz.klinker.messenger.yml",
+      "minApp": "0.19.0",
+      "sha": "ffab677ad843138b6e43f2280ccc1ea3ba6b7ee10784938d5a3d6a1d542245f3"
+    },
+    {
+      "file": "xyz.tea.gui.yml",
+      "minApp": "0.0.0",
+      "sha": "8e937a9ea38501df9eb6c1b2a995419b76cd3a84a60829ee2861def70b3508cd"
     }
   ],
   "schema": 1
